@@ -32,7 +32,7 @@
     "origNum": "5",
     "title": "简答题 第5题",
     "problem": "什么叫年最大负荷利用小时？什么叫年最大负荷和年平均负荷？什么叫负荷系数？",
-    "solution": "年最大负荷利用小时是指负荷以年最大负荷<img src=\"images/img_005.png\" alt=\"公式\" class=\"inline-formula\" loading=\"lazy\" data-w=\"51\" data-h=\"43\">持续运行一段时间后，消耗的电能恰好等于该电力负荷全年实际消耗的电能，这段时间就是最大负荷利用小时。<br>年最大负荷<img src=\"images/img_006.png\" alt=\"公式\" class=\"inline-formula\" loading=\"lazy\" data-w=\"51\" data-h=\"43\">指全年中负荷最大的工作班内（为防偶然性，这样的工作班至少要在负荷最大的月份出现2～3次）30分钟平均功率的最大值，因此年最大负荷有时也称为30分钟最大负荷<img src=\"images/img_007.png\" alt=\"公式\" class=\"inline-formula\" loading=\"lazy\" data-w=\"38\" data-h=\"43\">。<br>负荷系数<img src=\"images/img_008.png\" alt=\"公式\" class=\"inline-formula\" loading=\"lazy\" data-w=\"40\" data-h=\"43\">是指平均负荷与最大负荷的比值。"
+    "solution": "年最大负荷利用小时是指负荷以年最大负荷P<sub>max</sub>持续运行一段时间后，消耗的电能恰好等于该电力负荷全年实际消耗的电能，这段时间就是最大负荷利用小时。<br>年最大负荷P<sub>max</sub>指全年中负荷最大的工作班内（为防偶然性，这样的工作班至少要在负荷最大的月份出现2～3次）30分钟平均功率的最大值，因此年最大负荷有时也称为30分钟最大负荷P<sub>30</sub>。<br>负荷系数K<sub>L</sub>是指平均负荷与最大负荷的比值。"
   },
   {
     "id": 6,
