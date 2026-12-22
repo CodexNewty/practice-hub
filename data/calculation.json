@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "origNum": "1",
+    "title": "计算题 第1题",
+    "problem": "试确定图所示供电系统中发电机G和变压器1T，2T和3T的额定电压。<br><img src=\"images/img_009.jpg\" alt=\"配图\" class=\"question-figure\" loading=\"lazy\" data-w=\"545\" data-h=\"190\">",
+    "solution": "发电机的额定电压U = 1.05×10KV = 10.5kV;<br>变压器1T的额定电压一次侧 U = 10.5kV；<br>二次侧 U = 1.1×35kV= 38.5kV；<br>变压器2T 的额定电压一次侧 U = 35kV；<br>二次侧 U = 1.05×10kV= 10.5kV；<br>变压器 3T 的额定电压一次侧 U= 10kV；<br>二次侧 U= 1.05×0.38= 0.399kV；"
+  },
+  {
+    "id": 2,
+    "origNum": "2",
+    "title": "计算题 第2题",
+    "problem": "已知有一汽车拖拉机厂每年生产拖拉机2400台，汽车1200辆，试用估算法求该厂的计算负荷。（查询资料得知，生产拖拉机的单位产品耗电量为5000～8000kWh，这里估算取6500kWh/台；生产汽车的单位产品耗电量为1500～2500kWh，这里估算取2000kWh/辆。年最大负荷利用小时数取4960h。）",
+    "solution": "<img src=\"images/img_010.png\" alt=\"公式推导\" class=\"formula-block\" loading=\"lazy\" data-w=\"520\" data-h=\"44\"><br><img src=\"images/img_011.png\" alt=\"公式推导\" class=\"formula-block\" loading=\"lazy\" data-w=\"515\" data-h=\"44\"><br><img src=\"images/img_012.png\" alt=\"配图\" class=\"question-figure\" loading=\"lazy\" data-w=\"631\" data-h=\"84\">"
+  },
+  {
+    "id": 3,
+    "origNum": "3",
+    "title": "计算题 第3题",
+    "problem": "某车间采用一台10/0.4kV变压器供电，低压负荷有生产用通风机5台共60kW，点焊机（<img src=\"images/img_013.png\" alt=\"公式\" class=\"inline-formula\" loading=\"lazy\" data-w=\"24\" data-h=\"25\">=65%）3台共10.5kW，有连锁的连续运输机械8台共40kW，5.1kW的行车（<img src=\"images/img_013.png\" alt=\"公式\" class=\"inline-formula\" loading=\"lazy\" data-w=\"24\" data-h=\"25\">=15%）2台。设有功功率和无功功率同时系数均取0.9，试确定该车间变电所低压侧的计算负荷。（查表得：通风机：K<sub>d1</sub>=0.8，cosφ<sub>1</sub>=0.8，tanφ<sub>1</sub>=0.75；点焊机K<sub>d2</sub>=0.35，cosφ<sub>2</sub>=0.6，tanφ<sub>2</sub>=1.33；有连锁的连续运输机械：K<sub>d3</sub>=0.7，cosφ<sub>3</sub>=0.75，tanφ<sub>3</sub>=0.88；行车：K<sub>d4</sub>=0.15，cosφ<sub>4</sub>=0.5，tanφ<sub>4</sub>=1.73）",
+    "solution": "通风机<img src=\"images/img_014.png\" alt=\"公式推导\" class=\"formula-block\" loading=\"lazy\" data-w=\"396\" data-h=\"43\"><br><img src=\"images/img_015.png\" alt=\"配图\" class=\"question-figure\" loading=\"lazy\" data-w=\"493\" data-h=\"84\"><br>点焊机<img src=\"images/img_016.png\" alt=\"公式推导\" class=\"formula-block\" loading=\"lazy\" data-w=\"418\" data-h=\"43\"><br><img src=\"images/img_017.png\" alt=\"配图\" class=\"question-figure\" loading=\"lazy\" data-w=\"509\" data-h=\"135\"><br>有连锁的连续运输机械<img src=\"images/img_018.png\" alt=\"公式推导\" class=\"formula-block\" loading=\"lazy\" data-w=\"418\" data-h=\"43\"><br><img src=\"images/img_019.png\" alt=\"配图\" class=\"question-figure\" loading=\"lazy\" data-w=\"502\" data-h=\"84\"><br>行车<img src=\"images/img_020.png\" alt=\"公式推导\" class=\"formula-block\" loading=\"lazy\" data-w=\"418\" data-h=\"43\"><br><img src=\"images/img_021.png\" alt=\"配图\" class=\"question-figure\" loading=\"lazy\" data-w=\"506\" data-h=\"135\"><br>同时系数取<img src=\"images/img_022.png\" alt=\"公式\" class=\"inline-formula\" loading=\"lazy\" data-w=\"176\" data-h=\"44\"><br>车间计算负荷为：<br><img src=\"images/img_023.png\" alt=\"配图\" class=\"question-figure\" loading=\"lazy\" data-w=\"783\" data-h=\"233\">"
+  },
+  {
+    "id": 4,
+    "origNum": "4",
+    "title": "计算题 第4题",
+    "problem": "某工厂35/6kV总降压变电所，分别供电给1～4号车间变电所及6台冷却水泵用的高压电动机。1～4号车间变电所的计算负荷分别为：P<sub>c1</sub>=840kW，Q<sub>c1</sub>=680kvar；P<sub>c2</sub>=920 kw，Q<sub>c2</sub>=750 kvar；P<sub>c3</sub>=850 kw，Q<sub>c3</sub>=700 kvar； P<sub>c4</sub>=900 kw，Q<sub>c4</sub>=720 kvar。高压电动机每台容量为300 kW，试计算该总降压变电所总的计算负荷（忽略线损）。",
+    "solution": "由题意可知：水泵用的高压电动机 假设同时系数K=0.9<br><img src=\"images/img_024.png\" alt=\"公式推导\" class=\"formula-block\" loading=\"lazy\" data-w=\"476\" data-h=\"42\"><br><img src=\"images/img_025.png\" alt=\"公式推导\" class=\"formula-block\" loading=\"lazy\" data-w=\"434\" data-h=\"42\"><br><img src=\"images/img_026.png\" alt=\"公式推导\" class=\"formula-block\" loading=\"lazy\" data-w=\"530\" data-h=\"42\"><br><img src=\"images/img_027.png\" alt=\"配图\" class=\"question-figure\" loading=\"lazy\" data-w=\"980\" data-h=\"47\"><img src=\"images/img_028.png\" alt=\"配图\" class=\"question-figure\" loading=\"lazy\" data-w=\"1048\" data-h=\"47\"><img src=\"images/img_029.png\" alt=\"配图\" class=\"question-figure\" loading=\"lazy\" data-w=\"588\" data-h=\"44\"><br><img src=\"images/img_030.png\" alt=\"公式\" class=\"inline-formula\" loading=\"lazy\" data-w=\"21\" data-h=\"33\"><img src=\"images/img_031.png\" alt=\"配图\" class=\"question-figure\" loading=\"lazy\" data-w=\"527\" data-h=\"75\"><br>高压侧<img src=\"images/img_032.png\" alt=\"公式推导\" class=\"formula-block\" loading=\"lazy\" data-w=\"362\" data-h=\"42\"><br>高压侧<img src=\"images/img_030.png\" alt=\"公式\" class=\"inline-formula\" loading=\"lazy\" data-w=\"21\" data-h=\"33\"><img src=\"images/img_030.png\" alt=\"公式\" class=\"inline-formula\" loading=\"lazy\" data-w=\"21\" data-h=\"33\"><img src=\"images/img_033.png\" alt=\"配图\" class=\"question-figure\" loading=\"lazy\" data-w=\"362\" data-h=\"93\"><br><img src=\"images/img_034.png\" alt=\"配图\" class=\"question-figure\" loading=\"lazy\" data-w=\"303\" data-h=\"75\">"
+  },
+  {
+    "id": 5,
+    "origNum": "5",
+    "title": "计算题 第5题",
+    "problem": "某厂10kV母线上的有功计算负荷为320kW，平均功率因数为0.67。如果要使平均功率因数提高到0.9，在10kV母线上固定补偿，则需要装设BW-10.5-10-1型并联电容器的总容量是多少？并选择电容器的型号和个数。",
+    "solution": "<img src=\"images/img_035.png\" alt=\"公式推导\" class=\"formula-block\" loading=\"lazy\" data-w=\"397\" data-h=\"42\"><br><img src=\"images/img_036.png\" alt=\"公式推导\" class=\"formula-block\" loading=\"lazy\" data-w=\"385\" data-h=\"42\"><br><img src=\"images/img_037.png\" alt=\"配图\" class=\"question-figure\" loading=\"lazy\" data-w=\"390\" data-h=\"210\"><br>考虑到三相均衡分配，每相装设5个，此时并联电容器的实际补偿容量为150kvar。选择BW-10.5-10-1型电容器15个。"
+  },
+  {
+    "id": 6,
+    "origNum": "6",
+    "title": "计算题 第6题",
+    "problem": "如某一工厂的计算负荷为2400kW，平均功率因数为0.67。要使其平均功率因数提高到0.9（在10kV侧固定补偿），问需要装设多大容量的并联电容器？如果采用BWF-10.5-40-1型电容器，需装设多少个？",
+    "solution": "<img src=\"images/img_038.png\" alt=\"公式推导\" class=\"formula-block\" loading=\"lazy\" data-w=\"399\" data-h=\"49\"><br><img src=\"images/img_039.png\" alt=\"公式推导\" class=\"formula-block\" loading=\"lazy\" data-w=\"399\" data-h=\"50\"><br><img src=\"images/img_040.png\" alt=\"配图\" class=\"question-figure\" loading=\"lazy\" data-w=\"373\" data-h=\"124\"><br><img src=\"images/img_041.png\" alt=\"公式推导\" class=\"formula-block\" loading=\"lazy\" data-w=\"369\" data-h=\"42\">个<br>考虑三相均衡分配，应装设30个，每相10个，此时并联电容器的实际值为30×40=1200kvar，此时的实际平均功率因数为<br><img src=\"images/img_042.png\" alt=\"配图\" class=\"question-figure\" loading=\"lazy\" data-w=\"551\" data-h=\"226\"><br>满足要求。"
+  },
+  {
+    "id": 7,
+    "origNum": "7",
+    "title": "计算题 第7题",
+    "problem": "试求图下所示供电系统中K<sub>1</sub>和K<sub>2</sub>点分别发生三相短路时的短路电流、冲击短路电流和短路容量？<br><img src=\"images/img_043.jpg\" alt=\"配图\" class=\"question-figure\" loading=\"lazy\" data-w=\"547\" data-h=\"209\">",
+    "solution": "取基准容量S<sub>d</sub>=100MVA，基准电压U<sub>d</sub>=U<sub>av</sub>，两个电压基准电压分别是U<sub>d1</sub>=37kV，U<sub>d2</sub>=6.3kV。<br>各元件标幺值为：<br>线路1WL <img src=\"images/img_044.png\" alt=\"配图\" class=\"question-figure\" loading=\"lazy\" data-w=\"431\" data-h=\"79\"><br>变压器T <img src=\"images/img_045.png\" alt=\"配图\" class=\"question-figure\" loading=\"lazy\" data-w=\"361\" data-h=\"79\"><br>（1）K<sub>1</sub>点三相短路时<br><img src=\"images/img_046.png\" alt=\"配图\" class=\"question-figure\" loading=\"lazy\" data-w=\"478\" data-h=\"387\"><br>（2）K<sub>2</sub>点三相短路时<br><img src=\"images/img_047.png\" alt=\"配图\" class=\"question-figure\" loading=\"lazy\" data-w=\"445\" data-h=\"382\">"
+  },
+  {
+    "id": 8,
+    "origNum": "8",
+    "title": "计算题 第8题",
+    "problem": "已知LJ-70：R<sub>0</sub>=0.46Ω/km，X<sub>0</sub>=0.369Ω/km；LJ-95：R<sub>0</sub>=0.34Ω/km，X<sub>0</sub>=0.36Ω/km，线路1WL的型号为LJ-95，线路2WL、3WL的型号为LJ-70，试计算如图的10kV供电系统的电压损失。<br><img src=\"images/img_048.png\" alt=\"配图\" class=\"question-figure\" loading=\"lazy\" data-w=\"472\" data-h=\"236\">",
+    "solution": "(1)计算每段干线的计算负荷<br><img src=\"images/img_049.jpg\" alt=\"配图\" class=\"question-figure\" loading=\"lazy\" data-w=\"908\" data-h=\"270\"><br>(2)计算各干线的电阻和电抗<br><img src=\"images/img_050.jpg\" alt=\"配图\" class=\"question-figure\" loading=\"lazy\" data-w=\"901\" data-h=\"120\"><br>(3) 计算l0kV供电系统的电压损失<br><img src=\"images/img_051.jpg\" alt=\"配图\" class=\"question-figure\" loading=\"lazy\" data-w=\"972\" data-h=\"156\">"
+  },
+  {
+    "id": 9,
+    "origNum": "9",
+    "title": "计算题 第9题",
+    "problem": "有一供电线路，电压为380/220，已知线路的计算负荷为84.5kVA，现用BV型铜心绝缘线穿硬塑料管敷设，试按允许流量选择该线路的相线和PEN线的截面及穿线管的直径。（安装地点的环境温度为25℃）查表A-13-2得，4根单芯线穿钢管敷设的每相芯线截面为120<img src=\"images/img_052.png\" alt=\"公式\" class=\"inline-formula\" loading=\"lazy\" data-w=\"60\" data-h=\"38\">的BV型导线，在环境温度为25℃时的允许载流量为230A。",
+    "solution": "线路中电流的计算<br><img src=\"images/img_053.png\" alt=\"配图\" class=\"question-figure\" loading=\"lazy\" data-w=\"410\" data-h=\"82\"><br>要满足<img src=\"images/img_054.png\" alt=\"公式\" class=\"inline-formula\" loading=\"lazy\" data-w=\"89\" data-h=\"43\">，当选择三相四线制线路时，查表A-13-2得，4根单芯线穿钢管敷设的每相芯线截面为120<img src=\"images/img_055.png\" alt=\"公式\" class=\"inline-formula\" loading=\"lazy\" data-w=\"60\" data-h=\"38\">的BV型导线，在环境温度为25℃时的允许载流量为230A。<br>温度校正系数为<br><img src=\"images/img_056.png\" alt=\"配图\" class=\"question-figure\" loading=\"lazy\" data-w=\"357\" data-h=\"89\"><br>导线的实际允许载流量为<br><img src=\"images/img_057.png\" alt=\"公式推导\" class=\"formula-block\" loading=\"lazy\" data-w=\"325\" data-h=\"43\">，所以<img src=\"images/img_058.png\" alt=\"公式\" class=\"inline-formula\" loading=\"lazy\" data-w=\"157\" data-h=\"46\">满足允许载流量的要求。<br>按<img src=\"images/img_059.png\" alt=\"公式\" class=\"inline-formula\" loading=\"lazy\" data-w=\"140\" data-h=\"44\">要求，选<img src=\"images/img_060.png\" alt=\"公式\" class=\"inline-formula\" loading=\"lazy\" data-w=\"157\" data-h=\"43\">"
+  },
+  {
+    "id": 10,
+    "origNum": "10",
+    "title": "计算题 第10题",
+    "problem": "广州某厂有一座第二类防雷建筑物，高为8m，其屋顶最远一角距离高为40m的水塔18m，水搭上中央装一根2.5m的接闪杆。试问此接闪杆能否保护该建筑物？（查表得二类防雷建筑物滚球半径为45m）",
+    "solution": "接闪杆顶端高度h=40+2.5=42.5m，被保护物高度h<sub>x</sub>=8m，得接闪杆保护半径为<br><img src=\"images/img_061.png\" alt=\"公式推导\" class=\"formula-block\" loading=\"lazy\" data-w=\"364\" data-h=\"49\"><br><img src=\"images/img_062.png\" alt=\"公式推导\" class=\"formula-block\" loading=\"lazy\" data-w=\"476\" data-h=\"46\">=44.93-25.61=19.32m<br>该建筑物屋顶最远一角距离接闪杆的水平距离为r =18m &lt; r<sub>x</sub>，所以此接闪杆能保护该建筑物。"
+  }
+]

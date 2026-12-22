@@ -1,0 +1,1082 @@
+[
+  {
+    "id": 1,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "1",
+    "question": "工厂的高压配电电压一般选用____kV。",
+    "answers": [
+      "10"
+    ],
+    "displayAnswerText": "工厂的高压配电电压一般选用<span class=\"fill-answer-highlight\">10</span>kV。"
+  },
+  {
+    "id": 2,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "2",
+    "question": "一般110kV以上电力系统均采用中性点____的运行方式。",
+    "answers": [
+      "直接接地"
+    ],
+    "displayAnswerText": "一般110kV以上电力系统均采用中性点<span class=\"fill-answer-highlight\">直接接地</span>的运行方式。"
+  },
+  {
+    "id": 3,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "3",
+    "question": "我国规定的“工频”是50Hz,频率偏差正负____，电压偏差正负____。",
+    "answers": [
+      "0.2Hz",
+      "5%"
+    ],
+    "displayAnswerText": "我国规定的“工频”是50Hz,频率偏差正负<span class=\"fill-answer-highlight\">0.2Hz</span>，电压偏差正负<span class=\"fill-answer-highlight\">5%</span>。"
+  },
+  {
+    "id": 4,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "4",
+    "question": "衡量电能质量的指标主要有电压、____和波形。",
+    "answers": [
+      "频率"
+    ],
+    "displayAnswerText": "衡量电能质量的指标主要有电压、<span class=\"fill-answer-highlight\">频率</span>和波形。"
+  },
+  {
+    "id": 5,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "5",
+    "question": "一级负荷中特别重要的负荷，除由____个独立电源供电外，还应设____，并严禁其他负荷接入。",
+    "answers": [
+      "两",
+      "应急电源"
+    ],
+    "displayAnswerText": "一级负荷中特别重要的负荷，除由<span class=\"fill-answer-highlight\">两</span>个独立电源供电外，还应设<span class=\"fill-answer-highlight\">应急电源</span>，并严禁其他负荷接入。"
+  },
+  {
+    "id": 6,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "6",
+    "question": "我国目前采用的中性点接地方式主要有三种：____，____和____。",
+    "answers": [
+      "不接地",
+      "经消弧线圈接地",
+      "直接接地"
+    ],
+    "displayAnswerText": "我国目前采用的中性点接地方式主要有三种：<span class=\"fill-answer-highlight\">不接地</span>，<span class=\"fill-answer-highlight\">经消弧线圈接地</span>和<span class=\"fill-answer-highlight\">直接接地</span>。"
+  },
+  {
+    "id": 7,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "7",
+    "question": "工厂供电的基本要求是____、____、____、____。",
+    "answers": [
+      "安全",
+      "可靠",
+      "优质",
+      "经济"
+    ],
+    "displayAnswerText": "工厂供电的基本要求是<span class=\"fill-answer-highlight\">安全</span>、<span class=\"fill-answer-highlight\">可靠</span>、<span class=\"fill-answer-highlight\">优质</span>、<span class=\"fill-answer-highlight\">经济</span>。"
+  },
+  {
+    "id": 8,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "8",
+    "question": "在我国电力系统中，110kV以上高压系统多采用____运行方式。",
+    "answers": [
+      "中性点直接接地"
+    ],
+    "displayAnswerText": "在我国电力系统中，110kV以上高压系统多采用<span class=\"fill-answer-highlight\">中性点直接接地</span>运行方式。"
+  },
+  {
+    "id": 9,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "9",
+    "question": "在我国电力系统中，3-63kV中压系统一般采用____运行方式。",
+    "answers": [
+      "中性点不接地"
+    ],
+    "displayAnswerText": "在我国电力系统中，3-63kV中压系统一般采用<span class=\"fill-answer-highlight\">中性点不接地</span>运行方式。"
+  },
+  {
+    "id": 10,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "10",
+    "question": "电能质量的基本指标是____和____，我国采用的工业频率是____HZ。",
+    "answers": [
+      "电压",
+      "频率",
+      "50"
+    ],
+    "displayAnswerText": "电能质量的基本指标是<span class=\"fill-answer-highlight\">电压</span>和<span class=\"fill-answer-highlight\">频率</span>，我国采用的工业频率是<span class=\"fill-answer-highlight\">50</span>HZ。"
+  },
+  {
+    "id": 11,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "11",
+    "question": "三相交流电力系统中，作为供电电源的发电机和变压器的中性点有三种运行方式：一种是电源中性点____，一种是中性点____，再有一种是中性点____。我国220/380V低压配电系统广泛采用中性点____运行方式。",
+    "answers": [
+      "不接地",
+      "经阻抗接地",
+      "直接接地",
+      "直接接地"
+    ],
+    "displayAnswerText": "三相交流电力系统中，作为供电电源的发电机和变压器的中性点有三种运行方式：一种是电源中性点<span class=\"fill-answer-highlight\">不接地</span>，一种是中性点<span class=\"fill-answer-highlight\">经阻抗接地</span>，再有一种是中性点<span class=\"fill-answer-highlight\">直接接地</span>。我国220/380V低压配电系统广泛采用中性点<span class=\"fill-answer-highlight\">直接接地</span>运行方式。"
+  },
+  {
+    "id": 12,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "12",
+    "question": "发电机额定电压规定高于____。",
+    "answers": [
+      "同级电网额定电压 5%"
+    ],
+    "displayAnswerText": "发电机额定电压规定高于<span class=\"fill-answer-highlight\">同级电网额定电压 5%</span>。"
+  },
+  {
+    "id": 13,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "13",
+    "question": "当变压器直接与发电机相连时，其一次绕组额定电压应____。",
+    "answers": [
+      "与发电机额定电压相等"
+    ],
+    "displayAnswerText": "当变压器直接与发电机相连时，其一次绕组额定电压应<span class=\"fill-answer-highlight\">与发电机额定电压相等</span>。"
+  },
+  {
+    "id": 14,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "14",
+    "question": "当变压器连接在线路上时，其一次绕组额定电压应____。",
+    "answers": [
+      "与电网额定电压相等"
+    ],
+    "displayAnswerText": "当变压器连接在线路上时，其一次绕组额定电压应<span class=\"fill-answer-highlight\">与电网额定电压相等</span>。"
+  },
+  {
+    "id": 15,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "15",
+    "question": "电力负荷按其工作制分为____，____，____。",
+    "answers": [
+      "连续工作制",
+      "短时工作制",
+      "反复短时工作制"
+    ],
+    "displayAnswerText": "电力负荷按其工作制分为<span class=\"fill-answer-highlight\">连续工作制</span>，<span class=\"fill-answer-highlight\">短时工作制</span>，<span class=\"fill-answer-highlight\">反复短时工作制</span>。"
+  },
+  {
+    "id": 16,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "16",
+    "question": "电力系统是指由____、____、____和 ____组成的整体。",
+    "answers": [
+      "发电厂",
+      "变电所",
+      "电力线路",
+      "电能用户"
+    ],
+    "displayAnswerText": "电力系统是指由<span class=\"fill-answer-highlight\">发电厂</span>、<span class=\"fill-answer-highlight\">变电所</span>、<span class=\"fill-answer-highlight\">电力线路</span>和 <span class=\"fill-answer-highlight\">电能用户</span>组成的整体。"
+  },
+  {
+    "id": 17,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "17",
+    "question": "工厂供配电系统由____、____、____、____和 ____组成。",
+    "answers": [
+      "总降压变电所电厂",
+      "高压配电所",
+      "配电线路",
+      "车间变电所或建筑物变电所",
+      "用电设备"
+    ],
+    "displayAnswerText": "工厂供配电系统由<span class=\"fill-answer-highlight\">总降压变电所电厂</span>、<span class=\"fill-answer-highlight\">高压配电所</span>、<span class=\"fill-answer-highlight\">配电线路</span>、<span class=\"fill-answer-highlight\">车间变电所或建筑物变电所</span>和 <span class=\"fill-answer-highlight\">用电设备</span>组成。"
+  },
+  {
+    "id": 18,
+    "chapter": "第2章 负荷计算",
+    "origNum": "1",
+    "question": "负荷曲线按负荷的功率性质不同，分____和____。",
+    "answers": [
+      "有功负荷曲线",
+      "无功负荷曲线"
+    ],
+    "displayAnswerText": "负荷曲线按负荷的功率性质不同，分<span class=\"fill-answer-highlight\">有功负荷曲线</span>和<span class=\"fill-answer-highlight\">无功负荷曲线</span>。"
+  },
+  {
+    "id": 19,
+    "chapter": "第2章 负荷计算",
+    "origNum": "2",
+    "question": "计算负荷的方法一般有____、____、____法等。",
+    "answers": [
+      "估算法",
+      "需要系数法",
+      "二项式"
+    ],
+    "displayAnswerText": "计算负荷的方法一般有<span class=\"fill-answer-highlight\">估算法</span>、<span class=\"fill-answer-highlight\">需要系数法</span>、<span class=\"fill-answer-highlight\">二项式</span>法等。"
+  },
+  {
+    "id": 20,
+    "chapter": "第2章 负荷计算",
+    "origNum": "3",
+    "question": "尖峰电流是指____的电流。",
+    "answers": [
+      "单台或多台用电设备持续1~2s 的短时最大负荷"
+    ],
+    "displayAnswerText": "尖峰电流是指<span class=\"fill-answer-highlight\">单台或多台用电设备持续1~2s 的短时最大负荷</span>的电流。"
+  },
+  {
+    "id": 21,
+    "chapter": "第2章 负荷计算",
+    "origNum": "4",
+    "question": "功率因数不满足要求时，首先应____，然后再进行____。",
+    "answers": [
+      "提高自然功率因素",
+      "人工补偿"
+    ],
+    "displayAnswerText": "功率因数不满足要求时，首先应<span class=\"fill-answer-highlight\">提高自然功率因素</span>，然后再进行<span class=\"fill-answer-highlight\">人工补偿</span>。"
+  },
+  {
+    "id": 22,
+    "chapter": "第2章 负荷计算",
+    "origNum": "5",
+    "question": "人工补偿最广泛采用的方法是____。",
+    "answers": [
+      "并联电力电容器"
+    ],
+    "displayAnswerText": "人工补偿最广泛采用的方法是<span class=\"fill-answer-highlight\">并联电力电容器</span>。"
+  },
+  {
+    "id": 23,
+    "chapter": "第2章 负荷计算",
+    "origNum": "6",
+    "question": "变压器在额定电压下，二次侧空载时，变压器____所产生的损耗叫空载损耗，又称铁损。",
+    "answers": [
+      "铁心"
+    ],
+    "displayAnswerText": "变压器在额定电压下，二次侧空载时，变压器<span class=\"fill-answer-highlight\">铁心</span>所产生的损耗叫空载损耗，又称铁损。"
+  },
+  {
+    "id": 24,
+    "chapter": "第2章 负荷计算",
+    "origNum": "7",
+    "question": "工厂主要采用____的方法来提高功率因数。",
+    "answers": [
+      "并联电力电容器"
+    ],
+    "displayAnswerText": "工厂主要采用<span class=\"fill-answer-highlight\">并联电力电容器</span>的方法来提高功率因数。"
+  },
+  {
+    "id": 25,
+    "chapter": "第2章 负荷计算",
+    "origNum": "8",
+    "question": "负荷曲线是表征电力负荷随 ____变化情况的一种图形。",
+    "answers": [
+      "时间"
+    ],
+    "displayAnswerText": "负荷曲线是表征电力负荷随 <span class=\"fill-answer-highlight\">时间</span>变化情况的一种图形。"
+  },
+  {
+    "id": 26,
+    "chapter": "第2章 负荷计算",
+    "origNum": "9",
+    "question": "计算负荷的常用计算方法有____和____等。",
+    "answers": [
+      "需要系数法",
+      "二项式法"
+    ],
+    "displayAnswerText": "计算负荷的常用计算方法有<span class=\"fill-answer-highlight\">需要系数法</span>和<span class=\"fill-answer-highlight\">二项式法</span>等。"
+  },
+  {
+    "id": 27,
+    "chapter": "第2章 负荷计算",
+    "origNum": "10",
+    "question": "按并联电容器在供电系统中的装设位置，并联电容器的补偿方式有____，____，____三种方式。",
+    "answers": [
+      "高压集中补偿",
+      "低压集中补偿",
+      "单独就地补偿"
+    ],
+    "displayAnswerText": "按并联电容器在供电系统中的装设位置，并联电容器的补偿方式有<span class=\"fill-answer-highlight\">高压集中补偿</span>，<span class=\"fill-answer-highlight\">低压集中补偿</span>，<span class=\"fill-answer-highlight\">单独就地补偿</span>三种方式。"
+  },
+  {
+    "id": 28,
+    "chapter": "第2章 负荷计算",
+    "origNum": "11",
+    "question": "供电部门征收电费将用户的____做为一项重要的经济指标。",
+    "answers": [
+      "功率因数"
+    ],
+    "displayAnswerText": "供电部门征收电费将用户的<span class=\"fill-answer-highlight\">功率因数</span>做为一项重要的经济指标。"
+  },
+  {
+    "id": 29,
+    "chapter": "第2章 负荷计算",
+    "origNum": "12",
+    "question": "提高自然功率因数的方法就是采用降低备用电设备所需的____以改善其功率因数的措施。",
+    "answers": [
+      "无功功率"
+    ],
+    "displayAnswerText": "提高自然功率因数的方法就是采用降低备用电设备所需的<span class=\"fill-answer-highlight\">无功功率</span>以改善其功率因数的措施。"
+  },
+  {
+    "id": 30,
+    "chapter": "第2章 负荷计算",
+    "origNum": "13",
+    "question": "提高功率因数的方法是____、____、____、____等。",
+    "answers": [
+      "合理选择电动机的规格型号",
+      "防止电动机长时间空载运行",
+      "保证电动机的检修质量",
+      "合理选择变压器容量"
+    ],
+    "displayAnswerText": "提高功率因数的方法是<span class=\"fill-answer-highlight\">合理选择电动机的规格型号</span>、<span class=\"fill-answer-highlight\">防止电动机长时间空载运行</span>、<span class=\"fill-answer-highlight\">保证电动机的检修质量</span>、<span class=\"fill-answer-highlight\">合理选择变压器容量</span>等。"
+  },
+  {
+    "id": 31,
+    "chapter": "第2章 负荷计算",
+    "origNum": "14",
+    "question": "负荷曲线按时间单位的不同，分成 ____ 和 ____。",
+    "answers": [
+      "日负荷曲线",
+      "年负荷曲线"
+    ],
+    "displayAnswerText": "负荷曲线按时间单位的不同，分成 <span class=\"fill-answer-highlight\">日负荷曲线</span> 和 <span class=\"fill-answer-highlight\">年负荷曲线</span>。"
+  },
+  {
+    "id": 32,
+    "chapter": "第3章 短路电流计算",
+    "origNum": "1",
+    "question": "短路的种类有____、____、____、____。",
+    "answers": [
+      "三相短路",
+      "两相短路",
+      "单相接地短路",
+      "两相接地短路"
+    ],
+    "displayAnswerText": "短路的种类有<span class=\"fill-answer-highlight\">三相短路</span>、<span class=\"fill-answer-highlight\">两相短路</span>、<span class=\"fill-answer-highlight\">单相接地短路</span>、<span class=\"fill-answer-highlight\">两相接地短路</span>。"
+  },
+  {
+    "id": 33,
+    "chapter": "第3章 短路电流计算",
+    "origNum": "2",
+    "question": "短路的原因有____、____、____。",
+    "answers": [
+      "电力系统中电气设备载流导体的绝缘损坏",
+      "运行人员不遵守操作规程发生的误操作",
+      "鸟兽跨越在裸露导体上"
+    ],
+    "displayAnswerText": "短路的原因有<span class=\"fill-answer-highlight\">电力系统中电气设备载流导体的绝缘损坏</span>、<span class=\"fill-answer-highlight\">运行人员不遵守操作规程发生的误操作</span>、<span class=\"fill-answer-highlight\">鸟兽跨越在裸露导体上</span>。"
+  },
+  {
+    "id": 34,
+    "chapter": "第3章 短路电流计算",
+    "origNum": "3",
+    "question": "无限大功率电源的特征是____、____、____。",
+    "answers": [
+      "端电压保持恒定",
+      "没有内部阻抗",
+      "功率无限大"
+    ],
+    "displayAnswerText": "无限大功率电源的特征是<span class=\"fill-answer-highlight\">端电压保持恒定</span>、<span class=\"fill-answer-highlight\">没有内部阻抗</span>、<span class=\"fill-answer-highlight\">功率无限大</span>。"
+  },
+  {
+    "id": 35,
+    "chapter": "第3章 短路电流计算",
+    "origNum": "4",
+    "question": "____称为标幺值。",
+    "answers": [
+      "任意一个物理量的有名值与基准值的比值"
+    ],
+    "displayAnswerText": "<span class=\"fill-answer-highlight\">任意一个物理量的有名值与基准值的比值</span>称为标幺值。"
+  },
+  {
+    "id": 36,
+    "chapter": "第3章 短路电流计算",
+    "origNum": "5",
+    "question": "最严重三相短路电流的条件是____、____ 、____。",
+    "answers": [
+      "短路前电路空载或cosφ=1",
+      "短路瞬间电流过零",
+      "短路回路纯电感"
+    ],
+    "displayAnswerText": "最严重三相短路电流的条件是<span class=\"fill-answer-highlight\">短路前电路空载或cosφ=1</span>、<span class=\"fill-answer-highlight\">短路瞬间电流过零</span> 、<span class=\"fill-answer-highlight\">短路回路纯电感</span>。"
+  },
+  {
+    "id": 37,
+    "chapter": "第3章 短路电流计算",
+    "origNum": "6",
+    "question": "短路电流通过导体或电气设备，会产生很大的电动力和很高的温度，称为短路电流的____和____。",
+    "answers": [
+      "电动力效应",
+      "热效应"
+    ],
+    "displayAnswerText": "短路电流通过导体或电气设备，会产生很大的电动力和很高的温度，称为短路电流的<span class=\"fill-answer-highlight\">电动力效应</span>和<span class=\"fill-answer-highlight\">热效应</span>。"
+  },
+  {
+    "id": 38,
+    "chapter": "第3章 短路电流计算",
+    "origNum": "7",
+    "question": "无限大容量系统中，若短路次暂态电流I″=20kA，则短路稳态电流I∞为<br>____。",
+    "answers": [
+      "20kA"
+    ],
+    "displayAnswerText": "无限大容量系统中，若短路次暂态电流I″=20kA，则短路稳态电流I∞为<br><span class=\"fill-answer-highlight\">20kA</span>。"
+  },
+  {
+    "id": 39,
+    "chapter": "第3章 短路电流计算",
+    "origNum": "8",
+    "question": "短路的形式有： 三相短路，两相短路，单相短路。发生____ 短路可能性最大。____短路的短路电流最大，因此造成的危害最大。",
+    "answers": [
+      "单相",
+      "三相"
+    ],
+    "displayAnswerText": "短路的形式有： 三相短路，两相短路，单相短路。发生<span class=\"fill-answer-highlight\">单相</span> 短路可能性最大。<span class=\"fill-answer-highlight\">三相</span>短路的短路电流最大，因此造成的危害最大。"
+  },
+  {
+    "id": 40,
+    "chapter": "第3章 短路电流计算",
+    "origNum": "9",
+    "question": "导体通过短路电流时产生的热量全部用于____",
+    "answers": [
+      "使导体温度升高。"
+    ],
+    "displayAnswerText": "导体通过短路电流时产生的热量全部用于<span class=\"fill-answer-highlight\">使导体温度升高。</span>"
+  },
+  {
+    "id": 41,
+    "chapter": "第3章 短路电流计算",
+    "origNum": "10",
+    "question": "在三相短路电流常用的计算方法中，____适用于多个电压等级的供电系统。",
+    "answers": [
+      "标幺制法"
+    ],
+    "displayAnswerText": "在三相短路电流常用的计算方法中，<span class=\"fill-answer-highlight\">标幺制法</span>适用于多个电压等级的供电系统。"
+  },
+  {
+    "id": 42,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "1",
+    "question": "电流互感器的二次绕组的额定电流一般为____。",
+    "answers": [
+      "5 A或1A"
+    ],
+    "displayAnswerText": "电流互感器的二次绕组的额定电流一般为<span class=\"fill-answer-highlight\">5 A或1A</span>。"
+  },
+  {
+    "id": 43,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "2",
+    "question": "变电所的主要高压电气设备有____、____、____、____、____、____、____。",
+    "answers": [
+      "高压断路器",
+      "高压隔离开关",
+      "高压负荷开关",
+      "高压熔断器",
+      "互感器",
+      "避雷器",
+      "高压开关柜"
+    ],
+    "displayAnswerText": "变电所的主要高压电气设备有<span class=\"fill-answer-highlight\">高压断路器</span>、<span class=\"fill-answer-highlight\">高压隔离开关</span>、<span class=\"fill-answer-highlight\">高压负荷开关</span>、<span class=\"fill-answer-highlight\">高压熔断器</span>、<span class=\"fill-answer-highlight\">互感器</span>、<span class=\"fill-answer-highlight\">避雷器</span>、<span class=\"fill-answer-highlight\">高压开关柜</span>。"
+  },
+  {
+    "id": 44,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "3",
+    "question": "变电所主接线的要求是____、____、____、____。",
+    "answers": [
+      "安全",
+      "可靠",
+      "灵活",
+      "经济"
+    ],
+    "displayAnswerText": "变电所主接线的要求是<span class=\"fill-answer-highlight\">安全</span>、<span class=\"fill-answer-highlight\">可靠</span>、<span class=\"fill-answer-highlight\">灵活</span>、<span class=\"fill-answer-highlight\">经济</span>。"
+  },
+  {
+    "id": 45,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "4",
+    "question": "变电所常用的主接线分____、____、____三种。",
+    "answers": [
+      "线路—变压器组接线",
+      "单母线接线",
+      "桥式接线"
+    ],
+    "displayAnswerText": "变电所常用的主接线分<span class=\"fill-answer-highlight\">线路—变压器组接线</span>、<span class=\"fill-answer-highlight\">单母线接线</span>、<span class=\"fill-answer-highlight\">桥式接线</span>三种。"
+  },
+  {
+    "id": 46,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "5",
+    "question": "电压互感器使用时二次侧不得____，电流互感器使用时不得____。",
+    "answers": [
+      "短路",
+      "开路"
+    ],
+    "displayAnswerText": "电压互感器使用时二次侧不得<span class=\"fill-answer-highlight\">短路</span>，电流互感器使用时不得<span class=\"fill-answer-highlight\">开路</span>。"
+  },
+  {
+    "id": 47,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "6",
+    "question": "高压断路器具有能熄灭电弧的装置，不仅能用来切断和接通电路中____，而且能断开电路中____。",
+    "answers": [
+      "正常工作电流",
+      "短路电流"
+    ],
+    "displayAnswerText": "高压断路器具有能熄灭电弧的装置，不仅能用来切断和接通电路中<span class=\"fill-answer-highlight\">正常工作电流</span>，而且能断开电路中<span class=\"fill-answer-highlight\">短路电流</span>。"
+  },
+  {
+    "id": 48,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "7",
+    "question": "电压互感器能将____变为便于测量的____V电压，使仪表等与高压隔离。",
+    "answers": [
+      "高压",
+      "100"
+    ],
+    "displayAnswerText": "电压互感器能将<span class=\"fill-answer-highlight\">高压</span>变为便于测量的<span class=\"fill-answer-highlight\">100</span>V电压，使仪表等与高压隔离。"
+  },
+  {
+    "id": 49,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "8",
+    "question": "隔离开关只能通断一定的____电流，负荷开关能通断____电流，断路器能通断____。",
+    "answers": [
+      "小",
+      "负荷",
+      "短路电流"
+    ],
+    "displayAnswerText": "隔离开关只能通断一定的<span class=\"fill-answer-highlight\">小</span>电流，负荷开关能通断<span class=\"fill-answer-highlight\">负荷</span>电流，断路器能通断<span class=\"fill-answer-highlight\">短路电流</span>。"
+  },
+  {
+    "id": 50,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "9",
+    "question": "送电的顺序是____。",
+    "answers": [
+      "先合隔离开关，后合负荷开关"
+    ],
+    "displayAnswerText": "送电的顺序是<span class=\"fill-answer-highlight\">先合隔离开关，后合负荷开关</span>。"
+  },
+  {
+    "id": 51,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "10",
+    "question": "隔离开关应注意的操作顺序：____先拉线路侧隔离开关、____先合母线侧隔离开关。",
+    "answers": [
+      "切断电路时",
+      "接通电路时"
+    ],
+    "displayAnswerText": "隔离开关应注意的操作顺序：<span class=\"fill-answer-highlight\">切断电路时</span>先拉线路侧隔离开关、<span class=\"fill-answer-highlight\">接通电路时</span>先合母线侧隔离开关。"
+  },
+  {
+    "id": 52,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "11",
+    "question": "隔离开关没有专门的灭弧装置，不能断开____和____。",
+    "answers": [
+      "负荷电流",
+      "短路电流"
+    ],
+    "displayAnswerText": "隔离开关没有专门的灭弧装置，不能断开<span class=\"fill-answer-highlight\">负荷电流</span>和<span class=\"fill-answer-highlight\">短路电流</span>。"
+  },
+  {
+    "id": 53,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "12",
+    "question": "电流互感器一次线圈____于一次电路内，二次线圈与测量仪表或继电器的电流线圈____。其工作时，二次回路接近于____状态。在使用时应注意____、____和____。",
+    "answers": [
+      "串联",
+      "串联",
+      "短路",
+      "二次侧不得开路",
+      "二次侧一端必须接地",
+      "接线时注意端子极性"
+    ],
+    "displayAnswerText": "电流互感器一次线圈<span class=\"fill-answer-highlight\">串联</span>于一次电路内，二次线圈与测量仪表或继电器的电流线圈<span class=\"fill-answer-highlight\">串联</span>。其工作时，二次回路接近于<span class=\"fill-answer-highlight\">短路</span>状态。在使用时应注意<span class=\"fill-answer-highlight\">二次侧不得开路</span>、<span class=\"fill-answer-highlight\">二次侧一端必须接地</span>和<span class=\"fill-answer-highlight\">接线时注意端子极性</span>。"
+  },
+  {
+    "id": 54,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "13",
+    "question": "各种高低压开关属____次设备。",
+    "answers": [
+      "一"
+    ],
+    "displayAnswerText": "各种高低压开关属<span class=\"fill-answer-highlight\">一</span>次设备。"
+  },
+  {
+    "id": 55,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "14",
+    "question": "____断路器适用于频繁操作、安全要求较高的场所。",
+    "answers": [
+      "真空"
+    ],
+    "displayAnswerText": "<span class=\"fill-answer-highlight\">真空</span>断路器适用于频繁操作、安全要求较高的场所。"
+  },
+  {
+    "id": 56,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "15",
+    "question": "供配电系统中承担____和____电能任务的电路，称为一次电路。",
+    "answers": [
+      "输送",
+      "分配"
+    ],
+    "displayAnswerText": "供配电系统中承担<span class=\"fill-answer-highlight\">输送</span>和<span class=\"fill-answer-highlight\">分配</span>电能任务的电路，称为一次电路。"
+  },
+  {
+    "id": 57,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "16",
+    "question": "工业企业变电所主要有____、____、____。",
+    "answers": [
+      "总降压变电所",
+      "10KV变电所",
+      "车间变电所"
+    ],
+    "displayAnswerText": "工业企业变电所主要有<span class=\"fill-answer-highlight\">总降压变电所</span>、<span class=\"fill-answer-highlight\">10KV变电所</span>、<span class=\"fill-answer-highlight\">车间变电所</span>。"
+  },
+  {
+    "id": 58,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "17",
+    "question": "变压器的台数与____有关",
+    "answers": [
+      "用电负荷对可靠性的要求"
+    ],
+    "displayAnswerText": "变压器的台数与<span class=\"fill-answer-highlight\">用电负荷对可靠性的要求</span>有关"
+  },
+  {
+    "id": 59,
+    "chapter": "第5章 电气设备的选择",
+    "origNum": "1",
+    "question": "根据____选择电气设备的型号。P104",
+    "answers": [
+      "工作要求和环境条件"
+    ],
+    "displayAnswerText": "根据<span class=\"fill-answer-highlight\">工作要求和环境条件</span>选择电气设备的型号。P104"
+  },
+  {
+    "id": 60,
+    "chapter": "第5章 电气设备的选择",
+    "origNum": "2",
+    "question": "按____选择电气设备的额定电压和额定电流。P104",
+    "answers": [
+      "正常工作条件"
+    ],
+    "displayAnswerText": "按<span class=\"fill-answer-highlight\">正常工作条件</span>选择电气设备的额定电压和额定电流。P104"
+  },
+  {
+    "id": 61,
+    "chapter": "第5章 电气设备的选择",
+    "origNum": "3",
+    "question": "按短路条件校验电气设备的动稳定和热稳定，如____、____、____、____等电气设备。P105表5-2",
+    "answers": [
+      "高压断路器",
+      "高压隔离开关",
+      "高压负荷开关",
+      "电流互感器"
+    ],
+    "displayAnswerText": "按短路条件校验电气设备的动稳定和热稳定，如<span class=\"fill-answer-highlight\">高压断路器</span>、<span class=\"fill-answer-highlight\">高压隔离开关</span>、<span class=\"fill-answer-highlight\">高压负荷开关</span>、<span class=\"fill-answer-highlight\">电流互感器</span>等电气设备。P105表5-2"
+  },
+  {
+    "id": 62,
+    "chapter": "第5章 电气设备的选择",
+    "origNum": "4",
+    "question": "电缆只需校验____，支柱绝缘子只需校验____。P105表5-2",
+    "answers": [
+      "热稳定",
+      "动稳定"
+    ],
+    "displayAnswerText": "电缆只需校验<span class=\"fill-answer-highlight\">热稳定</span>，支柱绝缘子只需校验<span class=\"fill-answer-highlight\">动稳定</span>。P105表5-2"
+  },
+  {
+    "id": 63,
+    "chapter": "第5章 电气设备的选择",
+    "origNum": "5",
+    "question": "断路器既要校验____和____，也要校验____。P105表5-2",
+    "answers": [
+      "热稳定",
+      "动稳定",
+      "断流能力"
+    ],
+    "displayAnswerText": "断路器既要校验<span class=\"fill-answer-highlight\">热稳定</span>和<span class=\"fill-answer-highlight\">动稳定</span>，也要校验<span class=\"fill-answer-highlight\">断流能力</span>。P105表5-2"
+  },
+  {
+    "id": 64,
+    "chapter": "第5章 电气设备的选择",
+    "origNum": "6",
+    "question": "高压开关柜回路方案号根据____选择。P115",
+    "answers": [
+      "主接线方案"
+    ],
+    "displayAnswerText": "高压开关柜回路方案号根据<span class=\"fill-answer-highlight\">主接线方案</span>选择。P115"
+  },
+  {
+    "id": 65,
+    "chapter": "第5章 电气设备的选择",
+    "origNum": "7",
+    "question": "35kV及以下电压等级的断路器宜选用____或____，66kV和110kV电压等级的断路器宜选用____。",
+    "answers": [
+      "真空断路器",
+      "SF6断路器",
+      "SF6断路器"
+    ],
+    "displayAnswerText": "35kV及以下电压等级的断路器宜选用<span class=\"fill-answer-highlight\">真空断路器</span>或<span class=\"fill-answer-highlight\">SF6断路器</span>，66kV和110kV电压等级的断路器宜选用<span class=\"fill-answer-highlight\">SF6断路器</span>。"
+  },
+  {
+    "id": 66,
+    "chapter": "第5章 电气设备的选择",
+    "origNum": "8",
+    "question": "母线的种类有____和____。",
+    "answers": [
+      "矩形母线",
+      "管型母线"
+    ],
+    "displayAnswerText": "母线的种类有<span class=\"fill-answer-highlight\">矩形母线</span>和<span class=\"fill-answer-highlight\">管型母线</span>。"
+  },
+  {
+    "id": 67,
+    "chapter": "第5章 电气设备的选择",
+    "origNum": "9",
+    "question": "____用的电压互感器的准确度应选0.2-0.5级，____用的准确度应选0.5-1.0级，____用的准确度为3级。",
+    "answers": [
+      "计量",
+      "测量",
+      "保护"
+    ],
+    "displayAnswerText": "<span class=\"fill-answer-highlight\">计量</span>用的电压互感器的准确度应选0.2-0.5级，<span class=\"fill-answer-highlight\">测量</span>用的准确度应选0.5-1.0级，<span class=\"fill-answer-highlight\">保护</span>用的准确度为3级。"
+  },
+  {
+    "id": 68,
+    "chapter": "第6章 电力线路",
+    "origNum": "1",
+    "question": "电力线路按结构形式分，有 ____和 ____以及 ____等。P122",
+    "answers": [
+      "架空线路",
+      "电缆线路",
+      "室内（车间）线路"
+    ],
+    "displayAnswerText": "电力线路按结构形式分，有 <span class=\"fill-answer-highlight\">架空线路</span>和 <span class=\"fill-answer-highlight\">电缆线路</span>以及 <span class=\"fill-answer-highlight\">室内（车间）线路</span>等。P122"
+  },
+  {
+    "id": 69,
+    "chapter": "第6章 电力线路",
+    "origNum": "2",
+    "question": "电力线路常用的接线方式有____、____、____等。P122",
+    "answers": [
+      "放射式",
+      "树干式",
+      "环式"
+    ],
+    "displayAnswerText": "电力线路常用的接线方式有<span class=\"fill-answer-highlight\">放射式</span>、<span class=\"fill-answer-highlight\">树干式</span>、<span class=\"fill-answer-highlight\">环式</span>等。P122"
+  },
+  {
+    "id": 70,
+    "chapter": "第6章 电力线路",
+    "origNum": "3",
+    "question": "导线和电缆的选择包括两方面内容：____、____。P124",
+    "answers": [
+      "型号选择",
+      "截面选择"
+    ],
+    "displayAnswerText": "导线和电缆的选择包括两方面内容：<span class=\"fill-answer-highlight\">型号选择</span>、<span class=\"fill-answer-highlight\">截面选择</span>。P124"
+  },
+  {
+    "id": 71,
+    "chapter": "第6章 电力线路",
+    "origNum": "4",
+    "question": "架空线路在电杆上的排列方式，一般为____、____、____等。P135",
+    "answers": [
+      "三角形排列",
+      "水平排列",
+      "垂直排列"
+    ],
+    "displayAnswerText": "架空线路在电杆上的排列方式，一般为<span class=\"fill-answer-highlight\">三角形排列</span>、<span class=\"fill-answer-highlight\">水平排列</span>、<span class=\"fill-answer-highlight\">垂直排列</span>等。P135"
+  },
+  {
+    "id": 72,
+    "chapter": "第6章 电力线路",
+    "origNum": "5",
+    "question": "电缆线路常用的敷设方式有：____、____、____、____、____敷设。P137- P138",
+    "answers": [
+      "直接埋地",
+      "电缆沟",
+      "电缆排管",
+      "电缆沿墙",
+      "电缆架桥"
+    ],
+    "displayAnswerText": "电缆线路常用的敷设方式有：<span class=\"fill-answer-highlight\">直接埋地</span>、<span class=\"fill-answer-highlight\">电缆沟</span>、<span class=\"fill-answer-highlight\">电缆排管</span>、<span class=\"fill-answer-highlight\">电缆沿墙</span>、<span class=\"fill-answer-highlight\">电缆架桥</span>敷设。P137- P138"
+  },
+  {
+    "id": 73,
+    "chapter": "第6章 电力线路",
+    "origNum": "6",
+    "question": "高压配电线路的允许电压损耗不得超过线路额定电压的____%。P129",
+    "answers": [
+      "5"
+    ],
+    "displayAnswerText": "高压配电线路的允许电压损耗不得超过线路额定电压的<span class=\"fill-answer-highlight\">5</span>%。P129"
+  },
+  {
+    "id": 74,
+    "chapter": "第6章 电力线路",
+    "origNum": "7",
+    "question": "电力线路的导线一般采用：____、____。P135",
+    "answers": [
+      "铝绞线(LJ)",
+      "钢芯铝绞线(LGJ)"
+    ],
+    "displayAnswerText": "电力线路的导线一般采用：<span class=\"fill-answer-highlight\">铝绞线(LJ)</span>、<span class=\"fill-answer-highlight\">钢芯铝绞线(LGJ)</span>。P135"
+  },
+  {
+    "id": 75,
+    "chapter": "第6章 电力线路",
+    "origNum": "8",
+    "question": "经济电流密度：线路年运行费用接近于最小，而有适当考虑有色金属节约的____。P134",
+    "answers": [
+      "电缆截面"
+    ],
+    "displayAnswerText": "经济电流密度：线路年运行费用接近于最小，而有适当考虑有色金属节约的<span class=\"fill-answer-highlight\">电缆截面</span>。P134"
+  },
+  {
+    "id": 76,
+    "chapter": "第6章 电力线路",
+    "origNum": "9",
+    "question": "电力电缆由____、____和____3部分组成。P136",
+    "answers": [
+      "导体",
+      "绝缘层",
+      "保护层"
+    ],
+    "displayAnswerText": "电力电缆由<span class=\"fill-answer-highlight\">导体</span>、<span class=\"fill-answer-highlight\">绝缘层</span>和<span class=\"fill-answer-highlight\">保护层</span>3部分组成。P136"
+  },
+  {
+    "id": 77,
+    "chapter": "第6章 电力线路",
+    "origNum": "10",
+    "question": "直埋地电缆埋地深度不得小于____m。P139",
+    "answers": [
+      "（0.7）"
+    ],
+    "displayAnswerText": "直埋地电缆埋地深度不得小于<span class=\"fill-answer-highlight\">（0.7）</span>m。P139"
+  },
+  {
+    "id": 78,
+    "chapter": "第6章 电力线路",
+    "origNum": "11",
+    "question": "架空线路采用____架设在杆塔上。",
+    "answers": [
+      "裸导线"
+    ],
+    "displayAnswerText": "架空线路采用<span class=\"fill-answer-highlight\">裸导线</span>架设在杆塔上。"
+  },
+  {
+    "id": 79,
+    "chapter": "第6章 电力线路",
+    "origNum": "12",
+    "question": "电缆头包括电缆____接头和____接头。P136",
+    "answers": [
+      "中间",
+      "终端"
+    ],
+    "displayAnswerText": "电缆头包括电缆<span class=\"fill-answer-highlight\">中间</span>接头和<span class=\"fill-answer-highlight\">终端</span>接头。P136"
+  },
+  {
+    "id": 80,
+    "chapter": "第6章 电力线路",
+    "origNum": "13",
+    "question": "电力线路的敷设方式包括____和____。P137",
+    "answers": [
+      "架空线路的敷设",
+      "电缆线路的敷设"
+    ],
+    "displayAnswerText": "电力线路的敷设方式包括<span class=\"fill-answer-highlight\">架空线路的敷设</span>和<span class=\"fill-answer-highlight\">电缆线路的敷设</span>。P137"
+  },
+  {
+    "id": 81,
+    "chapter": "第6章 电力线路",
+    "origNum": "14",
+    "question": "导体和电缆截面的选择原则包括下列条件：____、____、____、____。P126",
+    "answers": [
+      "按允许载流量",
+      "电压损失",
+      "经济电流密度",
+      "机械强度 等"
+    ],
+    "displayAnswerText": "导体和电缆截面的选择原则包括下列条件：<span class=\"fill-answer-highlight\">按允许载流量</span>、<span class=\"fill-answer-highlight\">电压损失</span>、<span class=\"fill-answer-highlight\">经济电流密度</span>、<span class=\"fill-answer-highlight\">机械强度 等</span>。P126"
+  },
+  {
+    "id": 82,
+    "chapter": "第9章 电气安全、防雷和接地",
+    "origNum": "1",
+    "question": "电气安全包括____和____两个方面。P231",
+    "answers": [
+      "人身安全",
+      "设备安全"
+    ],
+    "displayAnswerText": "电气安全包括<span class=\"fill-answer-highlight\">人身安全</span>和<span class=\"fill-answer-highlight\">设备安全</span>两个方面。P231"
+  },
+  {
+    "id": 83,
+    "chapter": "第9章 电气安全、防雷和接地",
+    "origNum": "2",
+    "question": "外部防雷装置由____、____和____组成。P235",
+    "answers": [
+      "接闪器",
+      "引下线",
+      "接地装置"
+    ],
+    "displayAnswerText": "外部防雷装置由<span class=\"fill-answer-highlight\">接闪器</span>、<span class=\"fill-answer-highlight\">引下线</span>和<span class=\"fill-answer-highlight\">接地装置</span>组成。P235"
+  },
+  {
+    "id": 84,
+    "chapter": "第9章 电气安全、防雷和接地",
+    "origNum": "3",
+    "question": "我国通称这种保护中性线为“零线”，俗称“地线”，即字母：____。P249",
+    "answers": [
+      "PEN"
+    ],
+    "displayAnswerText": "我国通称这种保护中性线为“零线”，俗称“地线”，即字母：<span class=\"fill-answer-highlight\">PEN</span>。P249"
+  },
+  {
+    "id": 85,
+    "chapter": "第9章 电气安全、防雷和接地",
+    "origNum": "4",
+    "question": "电力变压器中性点接地属于____接地。P249",
+    "answers": [
+      "工作"
+    ],
+    "displayAnswerText": "电力变压器中性点接地属于<span class=\"fill-answer-highlight\">工作</span>接地。P249"
+  },
+  {
+    "id": 86,
+    "chapter": "第9章 电气安全、防雷和接地",
+    "origNum": "5",
+    "question": "在线路故障点附近行走，两脚之间出现的电位差称为____。P248",
+    "answers": [
+      "跨步电压"
+    ],
+    "displayAnswerText": "在线路故障点附近行走，两脚之间出现的电位差称为<span class=\"fill-answer-highlight\">跨步电压</span>。P248"
+  },
+  {
+    "id": 87,
+    "chapter": "第9章 电气安全、防雷和接地",
+    "origNum": "6",
+    "question": "过电压按产生原因可分为 ____和 ____两种。P233",
+    "answers": [
+      "内部过电压",
+      "雷电过电压"
+    ],
+    "displayAnswerText": "过电压按产生原因可分为 <span class=\"fill-answer-highlight\">内部过电压</span>和 <span class=\"fill-answer-highlight\">雷电过电压</span>两种。P233"
+  },
+  {
+    "id": 88,
+    "chapter": "第9章 电气安全、防雷和接地",
+    "origNum": "7",
+    "question": "保护接地分为三种____、____、____P250",
+    "answers": [
+      "TN系统",
+      "TT系统",
+      "IT系统 。"
+    ],
+    "displayAnswerText": "保护接地分为三种<span class=\"fill-answer-highlight\">TN系统</span>、<span class=\"fill-answer-highlight\">TT系统</span>、<span class=\"fill-answer-highlight\">IT系统 。</span>P250"
+  },
+  {
+    "id": 89,
+    "chapter": "第9章 电气安全、防雷和接地",
+    "origNum": "8",
+    "question": "按接地的目的不同，接地可分为____、____和____。系统中性点接地属____接地，电气设备正常不带电金属外壳接地属____接地，防雷设备接地属____接地。P249",
+    "answers": [
+      "工作接地",
+      "保护接地",
+      "重复接地",
+      "工作",
+      "保护",
+      "工作"
+    ],
+    "displayAnswerText": "按接地的目的不同，接地可分为<span class=\"fill-answer-highlight\">工作接地</span>、<span class=\"fill-answer-highlight\">保护接地</span>和<span class=\"fill-answer-highlight\">重复接地</span>。系统中性点接地属<span class=\"fill-answer-highlight\">工作</span>接地，电气设备正常不带电金属外壳接地属<span class=\"fill-answer-highlight\">保护</span>接地，防雷设备接地属<span class=\"fill-answer-highlight\">工作</span>接地。P249"
+  },
+  {
+    "id": 90,
+    "chapter": "第9章 电气安全、防雷和接地",
+    "origNum": "9",
+    "question": "雷电可分为____、____和____。P234",
+    "answers": [
+      "直击雷",
+      "感应雷",
+      "雷电侵入波"
+    ],
+    "displayAnswerText": "雷电可分为<span class=\"fill-answer-highlight\">直击雷</span>、<span class=\"fill-answer-highlight\">感应雷</span>和<span class=\"fill-answer-highlight\">雷电侵入波</span>。P234"
+  },
+  {
+    "id": 91,
+    "chapter": "第9章 电气安全、防雷和接地",
+    "origNum": "10",
+    "question": "防雷装置所有接闪器都必须经过____与____相连。P235",
+    "answers": [
+      "引下线",
+      "接地装置"
+    ],
+    "displayAnswerText": "防雷装置所有接闪器都必须经过<span class=\"fill-answer-highlight\">引下线</span>与<span class=\"fill-answer-highlight\">接地装置</span>相连。P235"
+  },
+  {
+    "id": 92,
+    "chapter": "第9章 电气安全、防雷和接地",
+    "origNum": "11",
+    "question": "接地体就是 ____。<br>接地线就是____ 。<br>接地装置就是____。P247",
+    "answers": [
+      "埋入地中并直接与大地接触的金属导体",
+      "连接接地体与设备、装置接地部分的金属导体",
+      "接地线与接地体"
+    ],
+    "displayAnswerText": "接地体就是 <span class=\"fill-answer-highlight\">埋入地中并直接与大地接触的金属导体</span>。<br>接地线就是<span class=\"fill-answer-highlight\">连接接地体与设备、装置接地部分的金属导体</span> 。<br>接地装置就是<span class=\"fill-answer-highlight\">接地线与接地体</span>。P247"
+  },
+  {
+    "id": 93,
+    "chapter": "第9章 电气安全、防雷和接地",
+    "origNum": "12",
+    "question": "接地体的屏蔽效应就是____。<br>电气上的“地”或“大地”是指____。P248",
+    "answers": [
+      "影响入地电流流散的作用",
+      "散流电阻趋近零，电位为零的地方"
+    ],
+    "displayAnswerText": "接地体的屏蔽效应就是<span class=\"fill-answer-highlight\">影响入地电流流散的作用</span>。<br>电气上的“地”或“大地”是指<span class=\"fill-answer-highlight\">散流电阻趋近零，电位为零的地方</span>。P248"
+  },
+  {
+    "id": 94,
+    "chapter": "第9章 电气安全、防雷和接地",
+    "origNum": "13",
+    "question": "____等电位联结是指为了安全目的进行的等电位联结，____等电位联结是指为保证正常运行进行的等电位联结。P258",
+    "answers": [
+      "保护",
+      "功能"
+    ],
+    "displayAnswerText": "<span class=\"fill-answer-highlight\">保护</span>等电位联结是指为了安全目的进行的等电位联结，<span class=\"fill-answer-highlight\">功能</span>等电位联结是指为保证正常运行进行的等电位联结。P258"
+  },
+  {
+    "id": 95,
+    "chapter": "第10章 电气照明",
+    "origNum": "1",
+    "question": "常用的气体放电电光源有____，____和____等。",
+    "answers": [
+      "荧光灯",
+      "高压钠灯",
+      "金属卤化物灯"
+    ],
+    "displayAnswerText": "常用的气体放电电光源有<span class=\"fill-answer-highlight\">荧光灯</span>，<span class=\"fill-answer-highlight\">高压钠灯</span>和<span class=\"fill-answer-highlight\">金属卤化物灯</span>等。"
+  },
+  {
+    "id": 96,
+    "chapter": "第10章 电气照明",
+    "origNum": "2",
+    "question": "常用的照明光源可分为____和 ____两大类。",
+    "answers": [
+      "固体发光光源",
+      "气体放电发光光源"
+    ],
+    "displayAnswerText": "常用的照明光源可分为<span class=\"fill-answer-highlight\">固体发光光源</span>和 <span class=\"fill-answer-highlight\">气体放电发光光源</span>两大类。"
+  }
+]

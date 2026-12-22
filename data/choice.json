@@ -1,0 +1,2032 @@
+[
+  {
+    "id": 1,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "1",
+    "question": "电能的质量指标是（ ）。",
+    "options": [
+      "电压、频率、波形",
+      "电压、电流、频率",
+      "电压、电流、波形",
+      "电压、电流、功率因数"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 2,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "2",
+    "question": "国家标准GB/T12325-2008《电能质量•供电电压允许偏差》规定：10kV及以下三相供电电压允许偏差为（ ）。",
+    "options": [
+      "±10%",
+      "±7%",
+      "±5%",
+      "＋7%，-10%"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 3,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "3",
+    "question": "中性点不接地的电力系统当发生单相接地时，正常相对地电压（ ）。",
+    "options": [
+      "升高为原来的3倍",
+      "降低为原来的3倍",
+      "降低为原来的<img src=\"images/img_001.png\" alt=\"公式\" class=\"inline-formula\" loading=\"lazy\" data-w=\"24\" data-h=\"24\">倍",
+      "升高为原来的<img src=\"images/img_001.png\" alt=\"公式\" class=\"inline-formula\" loading=\"lazy\" data-w=\"24\" data-h=\"24\">倍"
+    ],
+    "correctAnswer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 4,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "4",
+    "question": "如果中断供电将在政治、经济上造成较大损失的称为（ ）。",
+    "options": [
+      "一级负荷",
+      "二级负荷",
+      "三级负荷",
+      "保安负荷"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 5,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "5",
+    "question": "负荷持续率表示（ ）设备的工作特性。",
+    "options": [
+      "连续工作制",
+      "短时工作制",
+      "反复短时工作制",
+      "长期工作制"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 6,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "6",
+    "question": "大电流接地系统指（ ）。",
+    "options": [
+      "中性点直接接地系统",
+      "中性点经消弧线圈接地",
+      "中性点经消电阻接地",
+      "中性点不接地"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 7,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "7",
+    "question": "中性点不接地的系统发生单相接地故障时不变的数据（ ）。",
+    "options": [
+      "线间电压",
+      "非故障相对地电压",
+      "故障相对地电流",
+      "故障相对地电压"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 8,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "8",
+    "question": "当电源中性点不接地的系统发生单相接地时，三相用电设备（ ）。",
+    "options": [
+      "正常工作关系受到影响",
+      "不能照常运行",
+      "仍能照常运行",
+      "内部立即短路"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 9,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "9",
+    "question": "中性点不接地系统，当一相故障直接接地，另外两相对地电压为原有电压的（ ）倍。",
+    "options": [
+      "1倍",
+      "<img src=\"images/img_002.png\" alt=\"公式\" class=\"inline-formula\" loading=\"lazy\" data-w=\"44\" data-h=\"40\">倍",
+      "<img src=\"images/img_003.png\" alt=\"公式\" class=\"inline-formula\" loading=\"lazy\" data-w=\"42\" data-h=\"42\">倍",
+      "2倍"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 10,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "14",
+    "question": "中性点不接地系统相接地事故、接地极对地电压为零，非接地极对地电压升高（ ）倍。",
+    "options": [
+      "3",
+      "2",
+      "<img src=\"images/img_003.png\" alt=\"公式\" class=\"inline-formula\" loading=\"lazy\" data-w=\"42\" data-h=\"42\">",
+      "1"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 11,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "10",
+    "question": "中性点不接地的电力系统，发生单相接地故障时，非故障相电压（ ）。",
+    "options": [
+      "不变",
+      "升高<img src=\"images/img_002.png\" alt=\"公式\" class=\"inline-formula\" loading=\"lazy\" data-w=\"44\" data-h=\"40\">倍",
+      "升高<img src=\"images/img_004.png\" alt=\"公式\" class=\"inline-formula\" loading=\"lazy\" data-w=\"42\" data-h=\"42\">倍",
+      "升高2倍"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 12,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "11",
+    "question": "某工厂一台10kV，500kW备用发电机组，该发电机的额定电压是（ ）。",
+    "options": [
+      "10kV",
+      "9.5kV",
+      "11kV",
+      "10.5kV"
+    ],
+    "correctAnswer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 13,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "12",
+    "question": "中性点不接地的电力系统，发生单相接地故障时，规定可以继续运行（ ）小时。",
+    "options": [
+      "0.5小时",
+      "1小时",
+      "2小时",
+      "4小时。"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 14,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "13",
+    "question": "工厂供电系统对第一类负荷供电的要求是（ ）。",
+    "options": [
+      "要有两个电源供电",
+      "必须有两个独立电源供电",
+      "必须要有一台备用发电机供电",
+      "必须要有两台变压器供电"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 15,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "14",
+    "question": "用电设备的额定电压一般与所接网络的额定电压（ ）。",
+    "options": [
+      "高5%",
+      "相同",
+      "低5%",
+      "低10%"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 16,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "15",
+    "question": "发电机额定电压高于所供电网额定电压的（ ）。",
+    "options": [
+      "7%",
+      "2%",
+      "5%",
+      "10%"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 17,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "16",
+    "question": "变压器直接与发电机相连，则其一次绕组额定电压应与发电机额定电压（ ）。",
+    "options": [
+      "高5%",
+      "相同",
+      "高7%",
+      "高10%"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 18,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "17",
+    "question": "对一类负荷，多由（ ）以上独立电源供电，以保证供电的连续性。",
+    "options": [
+      "两个",
+      "一个",
+      "三个",
+      "两个并联"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 19,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "18",
+    "question": "中断供电将造成人身伤亡，政治、经济上造成重大损失，重大设备损失、重大产品报废、用重要原料生产的产品报废的电力负荷是（ ）。",
+    "options": [
+      "一级负荷",
+      "二级负荷",
+      "三级负荷",
+      "四级负荷"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 20,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "19",
+    "question": "220V单相供电电压允许偏差为（ ）。",
+    "options": [
+      "+7%~-10%",
+      "+5%~-10%",
+      "+7%~-5%",
+      "+5%~-5%"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 21,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "20",
+    "question": "在正常运行情况下，电动机端子处电压偏差允许值（以额定电压百分数表示）下列哪一项符合规定？（ ）",
+    "options": [
+      "+10%，-10%",
+      "+10%，-5%",
+      "-5%，-10%",
+      "+5%， -5%"
+    ],
+    "correctAnswer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 22,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "21",
+    "question": "电力负荷应根据下列哪一项要求划分级别？（ ）",
+    "options": [
+      "电力系统运行稳定性",
+      "供电的可靠性和重要性",
+      "供电和运行经济性",
+      "供电质量要求"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 23,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "22",
+    "question": "中断供电将造成主要设备损坏、大量产品报废时，该负荷应属于（ ）。",
+    "options": [
+      "一级负荷",
+      "二级负荷",
+      "三级负荷",
+      "一级负荷中特别重要"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 24,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "23",
+    "question": "下列电力负荷分级原则中哪一项是正确的？（ ）",
+    "options": [
+      "根据对供电可靠性的要求及中断供电在政治、经济上所造成损失或影响的程度",
+      "根据中断供电后，对恢复供电的时间要求",
+      "根据场所内人员密集程度",
+      "根据对正常工作和生活影响程度"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 25,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "24",
+    "question": "下列哪一项为供配电系统中高次谐波的主要来源？（ ）",
+    "options": [
+      "工矿企业中各种非线性用电设备",
+      "60Hz的用电设备",
+      "运行在非饱和段的铁芯电抗器",
+      "静补装置中的容性无功设备"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 26,
+    "chapter": "第1章 电力系统概论",
+    "origNum": "25",
+    "question": "照明灯具电源的额定电压为AC220V，在一般工作场所，规范允许的灯具端电压波动范围为下列哪一项？（ ）",
+    "options": [
+      "185~220V",
+      "195~240V",
+      "210~230V",
+      "230~240V"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 27,
+    "chapter": "第2章 负荷计算",
+    "origNum": "1",
+    "question": "南方某厂的夏日负荷曲线上P1占的时间为10h，冬日负荷曲线上P1占的时间为2h，则年负荷曲线上P1占的时间为（ ）。",
+    "options": [
+      "12h",
+      "2330h",
+      "2050h",
+      "4380h"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 28,
+    "chapter": "第2章 负荷计算",
+    "origNum": "2",
+    "question": "某厂的年最大负荷为1752kW，Tmax为4000h则年平均负荷为（ ）。",
+    "options": [
+      "800kW",
+      "19200kW",
+      "1752kW",
+      "159.87kW"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 29,
+    "chapter": "第2章 负荷计算",
+    "origNum": "3",
+    "question": "某电焊变压器铭牌额定容量S<sub>N</sub>=42kVA，暂载率ε<sub>N%</sub>=60%，功率因数cosφ=0.62，η<sub>N </sub>=0.85，给该电焊变压器供电的支线负荷P<sub>C</sub>为 （ ）。",
+    "options": [
+      "20.2kW",
+      "40.34kW",
+      "23.73kW",
+      "47.46kW"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 30,
+    "chapter": "第2章 负荷计算",
+    "origNum": "4",
+    "question": "某工厂全年用电量为：有功电度6000万度，无功电度7480万度，则该厂的平均功率因数为（ ）。",
+    "options": [
+      "0.78",
+      "0.63",
+      "0.56",
+      "0.44"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 31,
+    "chapter": "第2章 负荷计算",
+    "origNum": "5",
+    "question": "某厂全年用电量为800×10<sup>4</sup>kW.h，原功率因数为0.67，现欲补偿到0.9，则装设BW 10.5-14-1型电容器个数为（ ）。",
+    "options": [
+      "41个",
+      "35.6个",
+      "36个",
+      "42个"
+    ],
+    "correctAnswer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 32,
+    "chapter": "第2章 负荷计算",
+    "origNum": "6",
+    "question": "变压器的有功功率损耗由（ ）两部分组成。",
+    "options": [
+      "有功损耗和无功损耗",
+      "铁损和铜损",
+      "电阻损耗和电抗损耗",
+      "以上都不对"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 33,
+    "chapter": "第2章 负荷计算",
+    "origNum": "7",
+    "question": "满负荷的负荷指的是（ ）。",
+    "options": [
+      "动力负荷",
+      "耗用电能的用电设备",
+      "耗用电能的用电单位",
+      "用电设备所耗用的电功率"
+    ],
+    "correctAnswer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 34,
+    "chapter": "第2章 负荷计算",
+    "origNum": "8",
+    "question": "尖峰电流是指持续时间为（ ）的短时最大负荷电流。",
+    "options": [
+      "1～2s",
+      "2～5s",
+      "5～10s",
+      "10～15s"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 35,
+    "chapter": "第2章 负荷计算",
+    "origNum": "9",
+    "question": "变压器铜损是随（ ）而变化。",
+    "options": [
+      "电压",
+      "阻抗",
+      "电流",
+      "电流平方"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 36,
+    "chapter": "第2章 负荷计算",
+    "origNum": "10",
+    "question": "在配电设计中，通常采用（ ）的最大平均负荷作为按发热条件选择电器或导体的依据。",
+    "options": [
+      "20min",
+      "30min",
+      "60min",
+      "90min"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 37,
+    "chapter": "第2章 负荷计算",
+    "origNum": "11",
+    "question": "尖峰电流指单台或多台用电设备持续时间为（ ）左右的最大负荷电流。",
+    "options": [
+      "1～2s",
+      "5～6s",
+      "15～20s",
+      "30～40s"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 38,
+    "chapter": "第2章 负荷计算",
+    "origNum": "12",
+    "question": "在求计算负荷P30时，我们常将工厂用电设备按工作情况分为（ ）。",
+    "options": [
+      "金属加工机床类，通风机类，电阻炉类",
+      "电焊机类，通风机类，电阻炉类",
+      "连续运行工作制，短时工作制，反复短时工作制",
+      "以上都不对"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 39,
+    "chapter": "第2章 负荷计算",
+    "origNum": "13",
+    "question": "电焊机的设备功率是指将额定功率换算到负载持续率为（ ）时的有功功率。",
+    "options": [
+      "15％",
+      "25％",
+      "50％",
+      "100％"
+    ],
+    "correctAnswer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 40,
+    "chapter": "第2章 负荷计算",
+    "origNum": "14",
+    "question": "吊车电动机组的功率是将额定功率换算到负载持续率为（ ）时的有功功率。",
+    "options": [
+      "15％",
+      "25％",
+      "50％",
+      "100％"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 41,
+    "chapter": "第2章 负荷计算",
+    "origNum": "15",
+    "question": "用电设备台数较少，各台设备容量相差悬殊时，宜采用（ ），一般用于干线、配变电所的负荷计算。",
+    "options": [
+      "二项式法",
+      "单位面积功率法",
+      "需要系数法",
+      "变值需要系数法"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 42,
+    "chapter": "第2章 负荷计算",
+    "origNum": "16",
+    "question": "用电设备台数较多，各台设备容量相差不悬殊时，国际上普遍采用（ ）来确定计算负荷。",
+    "options": [
+      "二项式法",
+      "单位面积功率法",
+      "需要系数法",
+      "变值需要系数法"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 43,
+    "chapter": "第2章 负荷计算",
+    "origNum": "17",
+    "question": "某车间起重机的额定容量为48.6kW，暂载率ε=60%，该起重机的设备容量为（ ）。",
+    "options": [
+      "48.6kW",
+      "59.53kW",
+      "75.29kW",
+      "37.64kW"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 44,
+    "chapter": "第2章 负荷计算",
+    "origNum": "18",
+    "question": "供电部门要求用户用电时，功率因数是（ ）。",
+    "options": [
+      "0.9以上",
+      "0.9及以上",
+      "1",
+      "0.9以下"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 45,
+    "chapter": "第2章 负荷计算",
+    "origNum": "19",
+    "question": "无功补偿从技术合理方面来讲应该采取（ ）方式。",
+    "options": [
+      "就地补偿",
+      "集中补偿",
+      "分组补偿",
+      "车间补偿"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 46,
+    "chapter": "第2章 负荷计算",
+    "origNum": "20",
+    "question": "单相负荷均衡分配到三相，当单项负荷的总计算容量小于计算范围内三相对称负荷总计算容量的百分之多少时，应全部按三相对称负荷计算？（ ）",
+    "options": [
+      "10%",
+      "15%",
+      "20%",
+      "25%"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 47,
+    "chapter": "第2章 负荷计算",
+    "origNum": "21",
+    "question": "断续或短时工作制电动机的设备功率，当采用需要系数法计算负荷时，应将额定功率统一换算到下列哪一项负载持续率的有功功率?（ ）",
+    "options": [
+      "ε=25%",
+      "ε=50%",
+      "ε=75%",
+      "ε=100%"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 48,
+    "chapter": "第3章 短路电流计算",
+    "origNum": "1",
+    "question": "下列哪项不是造成短路的原因 （ ）。",
+    "options": [
+      "不同电位的导电部分之间的低阻性短接",
+      "电气设备载流导体的绝缘损坏",
+      "运行人员误操作",
+      "鸟兽跨越在裸露导体上"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 49,
+    "chapter": "第3章 短路电流计算",
+    "origNum": "2",
+    "question": "下列说法不正确的是（ ）。",
+    "options": [
+      "短路时电压要骤降",
+      "短路时要产生很大的电动力",
+      "短路要影响电力系统运行稳定性",
+      "三相短路将产生较强的不平衡交变磁场"
+    ],
+    "correctAnswer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 50,
+    "chapter": "第3章 短路电流计算",
+    "origNum": "3",
+    "question": "下列为对称性短路的是（ ）。",
+    "options": [
+      "三相短路",
+      "两相短路",
+      "单相短路",
+      "两相接地短路"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 51,
+    "chapter": "第3章 短路电流计算",
+    "origNum": "4",
+    "question": "无限大功率电源的特点是（ ）。",
+    "options": [
+      "功率为无限大",
+      "端电压保持恒定",
+      "内部阻抗为零",
+      "以上都对"
+    ],
+    "correctAnswer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 52,
+    "chapter": "第3章 短路电流计算",
+    "origNum": "5",
+    "question": "不是产生最大短路电流的条件是（ ）。",
+    "options": [
+      "短路回路为纯感性",
+      "短路前电路满载",
+      "短路瞬间电压正好过零",
+      "短路前电路空载"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 53,
+    "chapter": "第3章 短路电流计算",
+    "origNum": "6",
+    "question": "工程设计中，基准容量S<sub>d</sub>通常取（ ）。",
+    "options": [
+      "100kVA",
+      "100MVA",
+      "1000kVA",
+      "1000MVA"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 54,
+    "chapter": "第3章 短路电流计算",
+    "origNum": "7",
+    "question": "无限大容量系统中发生短路时，短路假想时间t<sub>ima</sub>一般可近似地的按（ ）来计算。",
+    "options": [
+      "短路持续时间",
+      "继电保护动作时间",
+      "短路持续时间再加0.05s",
+      "继电保护动作时间再加0.05s"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 55,
+    "chapter": "第3章 短路电流计算",
+    "origNum": "8",
+    "question": "短路电流计算中，基准电压取（ ）。",
+    "options": [
+      "额定电压",
+      "平均额定电压",
+      "冲击电压",
+      "短路电压"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 56,
+    "chapter": "第3章 短路电流计算",
+    "origNum": "9",
+    "question": "短路的形式有单相短路、两相短路和三相短路，其中（ ）短路最严重。",
+    "options": [
+      "单相",
+      "两相",
+      "三相",
+      "无法确定"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 57,
+    "chapter": "第3章 短路电流计算",
+    "origNum": "10",
+    "question": "对称短路是电力系统中（ ）短路。",
+    "options": [
+      "三相",
+      "二相",
+      "单相",
+      "两极接地"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 58,
+    "chapter": "第3章 短路电流计算",
+    "origNum": "11",
+    "question": "三相短路时其最大瞬时冲击值发生在短路后的（ ）时间。",
+    "options": [
+      "0.01秒",
+      "0.2秒",
+      "0.5秒",
+      "1秒"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 59,
+    "chapter": "第3章 短路电流计算",
+    "origNum": "12",
+    "question": "电力线路发生短路时一般会产生危害效应有（ ）。",
+    "options": [
+      "电磁效应、集肤效应",
+      "集肤效应、热效应",
+      "电动效应、热效应",
+      "电动效应、电磁效应"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 60,
+    "chapter": "第3章 短路电流计算",
+    "origNum": "13",
+    "question": "在电气设备选择校验中，短路种类一般按（ ）验算。",
+    "options": [
+      "三相短路",
+      "两相短路",
+      "单相短路",
+      "两相接地短路"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 61,
+    "chapter": "第3章 短路电流计算",
+    "origNum": "14",
+    "question": "在短路计算中，短路计算电压取为比线路额定电压高（ ）。",
+    "options": [
+      "2%",
+      "5%",
+      "10%",
+      "15%"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 62,
+    "chapter": "第3章 短路电流计算",
+    "origNum": "15",
+    "question": "短路热稳定的计算时间是指（ ）。",
+    "options": [
+      "继电保护时间加上断路器固有分闸时间",
+      "继电保护时间加上断路器全开断时间",
+      "熄弧时间加上燃弧时间",
+      "断路器固有分闸时间加上燃弧时间"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 63,
+    "chapter": "第3章 短路电流计算",
+    "origNum": "16",
+    "question": "三相平行导体中，最大电动力发生在（ ）。",
+    "options": [
+      "A相",
+      "B相",
+      "C相",
+      "任意相"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 64,
+    "chapter": "第3章 短路电流计算",
+    "origNum": "17",
+    "question": "当基准容量为100MV·A时，系统电抗标幺值为0. 02；当基准容量取1000MV·A时，系统电抗标幺值应为下列哪一项数值? （ ）",
+    "options": [
+      "20",
+      "5",
+      "0.2",
+      "0.002"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 65,
+    "chapter": "第3章 短路电流计算",
+    "origNum": "18",
+    "question": "一台额定电压为10.5kV，额定电流为2000A的限流电抗器，其阻抗电压X<sub>k</sub>%=8，则该电抗器电抗标幺值应为下列哪项数值?( Sj =100MV·A，Uj=10.5kV) （ ）",
+    "options": [
+      "0.0002",
+      "0.0004",
+      "0.2199",
+      "0.3810"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 66,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "1",
+    "question": "下列属于二次设备的是（ ）。",
+    "options": [
+      "电压互感器",
+      "继电器",
+      "熔断器",
+      "变压器"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 67,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "2",
+    "question": "下列属于保护设备的是（ ）。",
+    "options": [
+      "变压器",
+      "避雷器",
+      "并联电容器",
+      "高压开关柜"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 68,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "3",
+    "question": "车间变电所中，单台变压器容量不宜超过（ ）。",
+    "options": [
+      "500kVA",
+      "100kVA",
+      "5000kVA",
+      "1000kVA"
+    ],
+    "correctAnswer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 69,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "4",
+    "question": "某10/0.4kV变电所，总计算负荷为1400kV.A，其中一、二级负荷730kVA，主变压器的台数和容量宜怎样选择（ ）。",
+    "options": [
+      "一台2000kVA",
+      "两台800kVA",
+      "两台1000kVA",
+      "两台700kVA"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 70,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "5",
+    "question": "电流互感器的接线方式有四种，在负荷不平衡的三相系统中一般采用（ ）接线。",
+    "options": [
+      "一相式",
+      "两相式",
+      "两相电流差",
+      "、三相星形"
+    ],
+    "correctAnswer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 71,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "6",
+    "question": "倒闸操作时，正确的顺序是（ ）。",
+    "options": [
+      "先合QS，再合QF；先断QS，再断QF",
+      "先合QS，再合QF；先断QF，再断QS",
+      "先合QF，再合QS；先断QF，再断QS",
+      "先合QF，再合QS；先断QS，再断QF"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 72,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "7",
+    "question": "变配电所主接线的基本要求是（ ）。",
+    "options": [
+      "安全 简单 可靠 稳定",
+      "安全 可靠 灵活 经济",
+      "简单 稳定 灵活 经济",
+      "可靠 灵活 简单 稳定"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 73,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "8",
+    "question": "下面说法正确的确是（ ）。",
+    "options": [
+      "高压断路器只起开关作用，不具有保护做用。",
+      "高压隔离开关能用来开断负荷电流和短路电流。",
+      "高压负荷开关可以带负荷分、合电路的控制。",
+      "高压熔断器是开关电器。"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 74,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "9",
+    "question": "电流互感器在使用过程中必需（ ）。",
+    "options": [
+      "二次侧不得开路",
+      "二次回路装设熔断器",
+      "对于已安装而没有使用的电流互感器不必作处理",
+      "断电保护和测量使用时合用一只"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 75,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "10",
+    "question": "三相绕组电压互感器的辅助二次绕组接线是（ ）。",
+    "options": [
+      "三角形",
+      "星形",
+      "曲折接线",
+      "开口三角形。"
+    ],
+    "correctAnswer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 76,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "11",
+    "question": "电压互感器在使用过程中必需（ ）。",
+    "options": [
+      "二次侧不得短路",
+      "二次侧不得接地",
+      "电压互感器端子没的极性",
+      "只能用在计量装置中"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 77,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "12",
+    "question": "电流互感器的二次侧额定电流为（ ），使用时要注意二次侧不能（ ）。",
+    "options": [
+      "50A；短路",
+      "5A；开路",
+      "5A；短路",
+      "50A；开路"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 78,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "13",
+    "question": "不是电气主接线的基本要求（ ）。",
+    "options": [
+      "可靠性",
+      "灵活性",
+      "经济性",
+      "紧凑性"
+    ],
+    "correctAnswer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 79,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "14",
+    "question": "熔断器与导线各电缆配合保护时，在短路条件下其熔体的额定电流应（ ）。",
+    "options": [
+      "大于等于线路的正常负荷电流",
+      "大于等于线路的最大负荷电流",
+      "小于等于线路的最大允许电流",
+      "小于等于线路的过负荷电流"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 80,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "15",
+    "question": "真空断路器适用于（ ）。",
+    "options": [
+      "频繁开断感性负载和容性负载",
+      "频繁开断变压器",
+      "频繁开断变压电动机",
+      "频繁操作容性负载"
+    ],
+    "correctAnswer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 81,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "16",
+    "question": "母线起的作用（ ）。",
+    "options": [
+      "分开线路",
+      "支撑线路",
+      "过渡电源",
+      "汇集和分配电能"
+    ],
+    "correctAnswer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 82,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "17",
+    "question": "常见的高压开关设备有：（ ）、（ ）和（ ）；其中（ ）必须和高压熔断器配合来切除短路故障。",
+    "options": [
+      "高压隔离开关，高压负荷开关，高压断路器，高压负荷开关",
+      "高压断路器，高压负荷开关，自动空气开关，高压断路器",
+      "自动空气开关，刀闸开关，高压负荷开关，高压负荷开关",
+      "自动空气开关，高压负荷开关，高压隔离开关，高压隔离开关"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 83,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "18",
+    "question": "电压互感器的二次侧额定电压为（ ），使用时要注意二次侧不能（ ）。",
+    "options": [
+      "50V ，短路",
+      "100V，开",
+      "100V ，短路",
+      "50V，开路"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 84,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "19",
+    "question": "电流互感器的二次侧额定电流为（ ），使用时要注意二次侧不能（ ）。",
+    "options": [
+      "50A ，短路",
+      "5A，开路",
+      "5A ，短路",
+      "50A，开路"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 85,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "20",
+    "question": "35kV变电所主接线一般有单母线分段、单母线、外桥、内桥、线路变压器组几种形式，下列哪种情况宜采用内桥接线?（ ）",
+    "options": [
+      "变电所有两回电源线路和两台变压器，供电线路较短或需经常切换变压器",
+      "变电所有两回电源线路和两台变压器，供电线路较长或不需经常切换变压器",
+      "变电所有两回电源线路和两台变压器，且35kV配电装置有一至二回转送负荷的线路",
+      "变电所有一回电源线路和一台变压器，且35kV配电装置有一至二回转送负荷的线路"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 86,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "21",
+    "question": "容量为2000kVA的油浸变压器安装于变压器室内，请问变压器的外轮廓与变压器室后壁、侧壁的最小净距是下列哪一项数值? （ ）",
+    "options": [
+      "600mm",
+      "800mm",
+      "1000mm",
+      "1200mm"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 87,
+    "chapter": "第4章 变配电所及其一次系统",
+    "origNum": "22",
+    "question": "下列有关互感器二次回路的规定哪一项是正确的?（ ）",
+    "options": [
+      "互感器二次回路中允许接入的负荷与互感器精确度等级有关",
+      "电流互感器二次回路不允许短路",
+      "电压互感器二次回路不允许开路",
+      "1.0级及2.0级的电度表处电压降，不得大于电压互二感器额定二次电压的1.0%"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 88,
+    "chapter": "第5章 电气设备的选择",
+    "origNum": "1",
+    "question": "高压断路器的额定开断电流是指断路器（ ）。",
+    "options": [
+      "开断正常运行的最大负荷电流",
+      "开断最大短路电流",
+      "在规定条件下能开断的最大短路电流有效值",
+      "额定电流的峰值"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 89,
+    "chapter": "第5章 电气设备的选择",
+    "origNum": "2",
+    "question": "一台35/0. 4kV变压器，容量为1000kV A，其高压侧用熔断器保护，可靠系数取2，其高压熔断器熔体的额定电流应选择下列哪一项? （ ）",
+    "options": [
+      "15A",
+      "20A",
+      "30A",
+      "40A"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 90,
+    "chapter": "第5章 电气设备的选择",
+    "origNum": "3",
+    "question": "某远离发电厂的变电所l0kV母线最大三相短路电流为7kA，请指出l0kA开关柜中的隔离开关的动稳定电流，选用下列哪一项最合理? （ ）",
+    "options": [
+      "16kA",
+      "20kA",
+      "31.5kA",
+      "40kA"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 91,
+    "chapter": "第5章 电气设备的选择",
+    "origNum": "4",
+    "question": "在设计远离发电厂的110/10kV变电所时，校验l0kV断路器分断能力(断路器开断时间为0. 15s)，应采用下列哪一项? （ ）",
+    "options": [
+      "三相短路电流第一周期全电流峰值",
+      "三相短路电流第一周期全电流有效值",
+      "三相短路电流周期分量最大瞬时值",
+      "三相短路电流周期分量稳态值"
+    ],
+    "correctAnswer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 92,
+    "chapter": "第5章 电气设备的选择",
+    "origNum": "5",
+    "question": "开关电器必须校验其断流能力，其额定短路开断电流（ ）安装地点最大三相短路电流。P105",
+    "options": [
+      "大于",
+      "小于",
+      "不小于",
+      "等于"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 93,
+    "chapter": "第5章 电气设备的选择",
+    "origNum": "6",
+    "question": "电气设备的额定峰值耐受电流（ ）设备安装处最大冲击短路电流。P106",
+    "options": [
+      "大于",
+      "小于",
+      "不小于",
+      "等于"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 94,
+    "chapter": "第5章 电气设备的选择",
+    "origNum": "7",
+    "question": "电气设备允许的短时发热应（ ）设备安装处的最大短路发热。P106",
+    "options": [
+      "大于",
+      "小于",
+      "不小于",
+      "等于"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 95,
+    "chapter": "第5章 电气设备的选择",
+    "origNum": "8",
+    "question": "隔离开关能通断（ ）。",
+    "options": [
+      "短路电流",
+      "小电流",
+      "正常负荷电流",
+      "过负荷电流"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 96,
+    "chapter": "第5章 电气设备的选择",
+    "origNum": "9",
+    "question": "目前变电所的母线大电流采用（ ）。",
+    "options": [
+      "铜母线",
+      "铝母线",
+      "复合导体",
+      "其他母线"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 97,
+    "chapter": "第5章 电气设备的选择",
+    "origNum": "10",
+    "question": "目前变电所的母线一般尽量采用（ ）。",
+    "options": [
+      "铜母线",
+      "铝母线",
+      "复合导体",
+      "其他母线"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 98,
+    "chapter": "第6章 电力线路",
+    "origNum": "1",
+    "question": "高压配电系统中选择接线方式时，如果不考虑经济性，则优先考虑的是（ ）。P122",
+    "options": [
+      "放射式",
+      "树干式",
+      "环式",
+      "混合式"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 99,
+    "chapter": "第6章 电力线路",
+    "origNum": "2",
+    "question": "按规范要求，高压配电线路的电压损失一般不超过线路额定电压的（ ）。P129",
+    "options": [
+      "5％",
+      "4％",
+      "2 ～3％",
+      "以上都不对"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 100,
+    "chapter": "第6章 电力线路",
+    "origNum": "3",
+    "question": "供电系统的电压损失一般可用电压降的（ ）计算。P129",
+    "options": [
+      "横分量",
+      "纵分量",
+      "有功分量",
+      "无功分量"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 101,
+    "chapter": "第6章 电力线路",
+    "origNum": "4",
+    "question": "对于三次谐波电流相当突出的三相四线制线路，中性线截面应为（ ）。P128",
+    "options": [
+      "S<sub>0</sub>≥0.5 Sφ",
+      "S<sub>0</sub>= Sφ",
+      "S<sub>0</sub>≥Sφ",
+      "S<sub>0</sub>=0.5 Sφ"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 102,
+    "chapter": "第6章 电力线路",
+    "origNum": "5",
+    "question": "线路电压损失是指线路首末两端电压的（ ）。P129",
+    "options": [
+      "相量差",
+      "代数差",
+      "相量和",
+      "代数和"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 103,
+    "chapter": "第6章 电力线路",
+    "origNum": "6",
+    "question": "某一动力平面图上，若设备旁标注有43/(7.5+0.125)其中43表示（ ）。P140",
+    "options": [
+      "设备容量",
+      "设备编号",
+      "设备额定电流",
+      "标高"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 104,
+    "chapter": "第6章 电力线路",
+    "origNum": "7",
+    "question": "按允许载流量选择导线截面，一般厂房及建筑物实际环境温度一般取（ ）。P127",
+    "options": [
+      "埋深处的最热月平均温度",
+      "最热月的平均温度",
+      "最热月的日最高温度平均值加5℃",
+      "最热月的日最高温度平均值"
+    ],
+    "correctAnswer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 105,
+    "chapter": "第6章 电力线路",
+    "origNum": "8",
+    "question": "BLV正确的叫法为（ ）。P126",
+    "options": [
+      "塑料绝缘铜心线",
+      "塑料绝缘铝心线",
+      "塑料绝缘塑料护套铝心线",
+      "塑料绝缘铜心软线"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 106,
+    "chapter": "第6章 电力线路",
+    "origNum": "9",
+    "question": "合理选择导体和电缆截面在技术上和经济上都是必要的，导线截面选择过大则会出现（ ）。",
+    "options": [
+      "运行时会产生过大的电压损耗和电能损耗。",
+      "难以保证供电质量和增加运行费用。",
+      "可能会出现接头温度过高而引起事故。",
+      "有色金属的消耗量增加，初始投资显著增加。"
+    ],
+    "correctAnswer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 107,
+    "chapter": "第6章 电力线路",
+    "origNum": "10",
+    "question": "变配电所母线上引出配电干线上，沿线支接了几个车间变电所或用电设备的接线方式。低压（ ）接线有放射树干式、干线树干式和链式等几种。P126",
+    "options": [
+      "放射式接线",
+      "树干式接线",
+      "环状式接线",
+      "开环式接线"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 108,
+    "chapter": "第6章 电力线路",
+    "origNum": "11",
+    "question": "根据经验，10kV以下的低压动力线选择（ ）。P127",
+    "options": [
+      "先按允许载流量选择截面",
+      "先校验电压损失",
+      "先校验机械强度",
+      "都不对"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 109,
+    "chapter": "第6章 电力线路",
+    "origNum": "12",
+    "question": "按经济电流密度选择导线截面是从什么角度出发的（ ）。P134",
+    "options": [
+      "导线的允许温升",
+      "投资费用最小",
+      "年运行费用最小",
+      "投资与运行费用最小"
+    ],
+    "correctAnswer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 110,
+    "chapter": "第6章 电力线路",
+    "origNum": "13",
+    "question": "合理选择导线和电缆截面在技术上和经济上都是必要的，导线截面选择过小则会出现 （ ）。P134",
+    "options": [
+      "有色金属的消耗量增加",
+      "初始投资显著增加",
+      "电能损耗降低",
+      "电能损耗大"
+    ],
+    "correctAnswer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 111,
+    "chapter": "第6章 电力线路",
+    "origNum": "14",
+    "question": "合理选择导线和电缆截面在技术上和经济上都是必要的，导线截面选择过大则会出现（ ）。P134",
+    "options": [
+      "运行时会产生过大的电压损耗和电能损耗。",
+      "难以保证供电质量和增加运行费用。",
+      "可能会出现接头温度过高而引起事故。",
+      "有色金属的消耗量增加，初始投资显著增加。"
+    ],
+    "correctAnswer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 112,
+    "chapter": "第6章 电力线路",
+    "origNum": "15",
+    "question": "某一段电力线路两端电压的向量差称为（ ），线路两端电压的幅值差称为（ ），而工厂用电设备上所加的电压偏离电网额定电压的幅度称为（ ）。P129",
+    "options": [
+      "电压损失，电压降，电压偏移",
+      "电压偏移，电压降，电压损失",
+      "电压降，电压偏移，电压损失",
+      "电压降，电压损失，电压偏移"
+    ],
+    "correctAnswer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 113,
+    "chapter": "第6章 电力线路",
+    "origNum": "16",
+    "question": "高压配电系统宜采用放射式、树干式、环式或其他组合方式配电，其放射式配电的特点在下列表述中哪一项是正确的? （ ）",
+    "options": [
+      "投资少、事故影响范围大",
+      "投资较高、事故影响范围较小",
+      "切换操作方便、保护配置复杂",
+      "运行比较灵活、切换操作不便"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 114,
+    "chapter": "第9章 电气安全、防雷和接地",
+    "origNum": "1",
+    "question": "各国规定的安全电流值并不一致，我国规定值为（ ）。P232",
+    "options": [
+      "30mA.s",
+      "50mA.s",
+      "100mA.s",
+      "10mA.s"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 115,
+    "chapter": "第9章 电气安全、防雷和接地",
+    "origNum": "2",
+    "question": "电器失火后若要带电灭火，不能使用（ ）。P232",
+    "options": [
+      "CO<sub>2</sub>灭火器",
+      "CCl<sub>4</sub>灭火器",
+      "1211灭火器",
+      "泡沫灭火器"
+    ],
+    "correctAnswer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 116,
+    "chapter": "第9章 电气安全、防雷和接地",
+    "origNum": "3",
+    "question": "防雷设备的接地属于（ ）。P249",
+    "options": [
+      "重复接地",
+      "保护接地",
+      "工作接地",
+      "安全接地"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 117,
+    "chapter": "第9章 电气安全、防雷和接地",
+    "origNum": "4",
+    "question": "不属于内部过电压的是（ ）。P233",
+    "options": [
+      "操作过电压",
+      "谐振过电压",
+      "大气过电压",
+      "弧光接地过电压"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 118,
+    "chapter": "第9章 电气安全、防雷和接地",
+    "origNum": "5",
+    "question": "阀型避雷器由火花间隙和阀片构成，阀片的非线性特性是（ ）。P239",
+    "options": [
+      "正常工作电压下呈高电阻，雷电过电压下呈低电阻",
+      "正常工作电压下呈高电阻，雷电过电压下也呈高电阻",
+      "正常工作电压下呈低电阻，雷电过电压下呈高电阻",
+      "正常工作电压和雷电过电压下均呈低电阻"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 119,
+    "chapter": "第9章 电气安全、防雷和接地",
+    "origNum": "6",
+    "question": "我们一般在直接和架空线路连接的旋转电机母线上装设（ ）来限制入侵雷电波陡度。P243",
+    "options": [
+      "FCD型磁吹阀型避雷器",
+      "FS型阀型避雷器",
+      "FZ型阀型避雷器",
+      "管型避雷器"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 120,
+    "chapter": "第9章 电气安全、防雷和接地",
+    "origNum": "7",
+    "question": "人们俗称的“地线”实际上是 （ ）。P249",
+    "options": [
+      "中性线",
+      "保护线",
+      "保护中性线",
+      "相线"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 121,
+    "chapter": "第9章 电气安全、防雷和接地",
+    "origNum": "8",
+    "question": "如果系统中的N线与PE线全部分开，则此系统称为（ ）系统。P249",
+    "options": [
+      "TN-C",
+      "TN-S",
+      "TN-C-S",
+      "TT"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 122,
+    "chapter": "第9章 电气安全、防雷和接地",
+    "origNum": "9",
+    "question": "PEN线是指（ ）。P249",
+    "options": [
+      "中性线",
+      "保护线",
+      "保护中性线",
+      "避雷线"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 123,
+    "chapter": "第9章 电气安全、防雷和接地",
+    "origNum": "10",
+    "question": "试验证明，在距单根接地体或故障点（ ）左右的地方，电位趋近于零，称为电气上的大地。P248",
+    "options": [
+      "5m",
+      "10m",
+      "20m",
+      "25m"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 124,
+    "chapter": "第9章 电气安全、防雷和接地",
+    "origNum": "11",
+    "question": "1kV以下的低压系统中性点直接接地的三相四线制系统中变压器中性点接地装置的接地电阻一般不宜大于（ ）。P254",
+    "options": [
+      "0.5Ω",
+      "4Ω",
+      "10Ω",
+      "30Ω"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 125,
+    "chapter": "第9章 电气安全、防雷和接地",
+    "origNum": "12",
+    "question": "变电所通常采用（ ）对直接击雷进行保护。P242",
+    "options": [
+      "避雷针",
+      "管型避雷器",
+      "阀型避雷器",
+      "消雷器"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 126,
+    "chapter": "第9章 电气安全、防雷和接地",
+    "origNum": "13",
+    "question": "变压器的避雷装置应该装设（ ）。P253",
+    "options": [
+      "管型避雷器",
+      "阀型避雷器",
+      "氧化锌避雷器",
+      "消雷器"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 127,
+    "chapter": "第9章 电气安全、防雷和接地",
+    "origNum": "14",
+    "question": "下列不属于工厂供电系统和电气设备接地的是（ ）。P249",
+    "options": [
+      "工作接地",
+      "重复接地",
+      "保护接地",
+      "PEN接地"
+    ],
+    "correctAnswer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 128,
+    "chapter": "第9章 电气安全、防雷和接地",
+    "origNum": "15",
+    "question": "“防间接电击保护”是针对人接触下面哪一部分? （ ）",
+    "options": [
+      "电气装置的带电部分",
+      "在故障情况下电气装置的外露可导电部分",
+      "电气装置外(外部)可导电部分",
+      "电气装置的接地导体"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 129,
+    "chapter": "第9章 电气安全、防雷和接地",
+    "origNum": "16",
+    "question": "一建筑物高90m、宽25 m、长180m，建筑物为金属屋面的砖木结构，该地区年平均雷暴日为80天，求该建筑物年预计雷击次数为下列哪一项数值? （ ）",
+    "options": [
+      "1 .039次/年",
+      "0. 928次/年",
+      "0.671次/年",
+      "0. 546次/年"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 130,
+    "chapter": "第9章 电气安全、防雷和接地",
+    "origNum": "17",
+    "question": "六层中学教学楼，经计算预计雷击次数为0. 07次/年，按建筑物的防雷分类，属下列哪类防雷建筑物?（ ）",
+    "options": [
+      "第一类防雷建筑物",
+      "第二类防雷建筑物",
+      "第三类防雷建筑物",
+      "以上都不是"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 131,
+    "chapter": "第9章 电气安全、防雷和接地",
+    "origNum": "18",
+    "question": "建筑物采取的防直击雷的措施，下列哪一项说法是正确的?（ ）",
+    "options": [
+      "第三类防雷建筑物不宜在建筑物上装设避雷针",
+      "第一、二类防雷建筑物宜设独立避雷针",
+      "第一类防雷建筑物不得在建筑物上装设避雷带",
+      "第二类防雷建筑物宜在建筑物上装设避雷带和避雷针的组合"
+    ],
+    "correctAnswer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 132,
+    "chapter": "第9章 电气安全、防雷和接地",
+    "origNum": "19",
+    "question": "规范规定下列哪项电气装置的外露可导电部分可不接地?（ ）",
+    "options": [
+      "交流额定电压110V及以下的电气装置",
+      "直流额定电压110V及以下的电气装置",
+      "手持式或移动式电气装置",
+      "I类照明灯具的金属外壳"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 133,
+    "chapter": "第9章 电气安全、防雷和接地",
+    "origNum": "20",
+    "question": "在建筑物内实施总等电位联结的目的是下列哪一项? （ ）",
+    "options": [
+      "为了减小跨步电压",
+      "为了降低接地电阻值",
+      "为了防止感应电压",
+      "为了减小接触电压"
+    ],
+    "correctAnswer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 134,
+    "chapter": "第9章 电气安全、防雷和接地",
+    "origNum": "21",
+    "question": "下列哪一项不可以用作低压配电装置的接地极? （ ）",
+    "options": [
+      "埋于地下混凝土内的非预应力钢筋",
+      "条件允许的埋地敷设的金属水管",
+      "埋地敷设输送可燃液体或气体的金属管道",
+      "埋于基础周围的金属物，如护坡桩等"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 135,
+    "chapter": "第9章 电气安全、防雷和接地",
+    "origNum": "22",
+    "question": "下面哪种属于防直接电击的保护措施?（ ）",
+    "options": [
+      "自动切断供电",
+      "等电位联结",
+      "接地",
+      "将裸露导体包以合适的绝缘防护"
+    ],
+    "correctAnswer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 136,
+    "chapter": "第10章 电气照明",
+    "origNum": "1",
+    "question": "照明线路的电压允许损耗为（ ）。",
+    "options": [
+      "2%-3%",
+      "5%",
+      "7%",
+      "10%"
+    ],
+    "correctAnswer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 137,
+    "chapter": "第10章 电气照明",
+    "origNum": "2",
+    "question": "机床上的低压照明灯，其电压不应超过（ ）。",
+    "options": [
+      "110V",
+      "36V",
+      "12V",
+      "220V"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 138,
+    "chapter": "第10章 电气照明",
+    "origNum": "3",
+    "question": "光的描述可以用以下指标错误的是（ ）。",
+    "options": [
+      "光通量",
+      "光强",
+      "照度",
+      "功率"
+    ],
+    "correctAnswer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 139,
+    "chapter": "第10章 电气照明",
+    "origNum": "4",
+    "question": "下列不属于白炽灯的特点是（ ）。",
+    "options": [
+      "效率高",
+      "效率低",
+      "结构简单",
+      "寿命短"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 140,
+    "chapter": "第10章 电气照明",
+    "origNum": "5",
+    "question": "工厂常用灯具结构特点中，光源被灯罩封闭，内外空气不能流通属于（ ）。",
+    "options": [
+      "开启型",
+      "闭合型",
+      "密闭型",
+      "防爆型"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 141,
+    "chapter": "第10章 电气照明",
+    "origNum": "6",
+    "question": "按现行国家标准规定，设计照度值与照度标准值比较，允许的偏差是哪一项?（2013年）（ ）",
+    "options": [
+      "-5%~+5%",
+      "-7.5%~+7.5%",
+      "-10%~+10%",
+      "-15% ~+15%"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 142,
+    "chapter": "第10章 电气照明",
+    "origNum": "7",
+    "question": "请问下列哪款光源必须选配电子镇流器? （2013年）（ ）",
+    "options": [
+      "T8,36W直管荧光灯",
+      "400W高压钠灯",
+      "T5,28W超细管荧光灯",
+      "250W金属卤化灯"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 143,
+    "chapter": "第10章 电气照明",
+    "origNum": "8",
+    "question": "室内外一般环境污染场所灯具污染的维护系数取值与灯具擦拭周期的关系，下列哪一项表述与国家标准规范的要求一致?（ 2012年）（ ）",
+    "options": [
+      "与灯具擦拭周期有关，规定最少1次/年",
+      "与灯具擦拭周期有关，规定最少2次/年",
+      "与灯具擦拭周期有关，规定最少3次/年",
+      "与灯具擦拭周期无关"
+    ],
+    "correctAnswer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 144,
+    "chapter": "第10章 电气照明",
+    "origNum": "9",
+    "question": "在低压配电系统变压器选择中，一般情况下，动力和照明宜共用变压器，在下列关于设置专用照明变压器的表述中哪一项是正确的? （ 2012年）（ ）",
+    "options": [
+      "在TN系统的低压电网中，照明负荷应设专用变压器",
+      "当单台变压器的容量小于1250kV·A时，可设照明专用变压器",
+      "当照明负荷较大或动力和照明采用共用变压器严重影响照明质量及灯泡寿命时，可设照明专用变压器",
+      "负荷随季节性负荷变化不大时，宜设照明专用变压器"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 145,
+    "chapter": "第11章 供配电系统的运行和管理",
+    "origNum": "1",
+    "question": "变配电所的倒闸操作要由（ ）填写。",
+    "options": [
+      "值班调度员",
+      "值班负责人",
+      "操作人",
+      "班长"
+    ],
+    "correctAnswer": 2,
+    "explanation": ""
+  }
+]
