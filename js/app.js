@@ -692,7 +692,9 @@ class GongpeidianApp {
         $('questionNumberBtn').textContent = isNarrow
             ? `${this.currentIndex + 1}/${this.order.length}`
             : `第 ${this.currentIndex + 1} / ${this.order.length} 题`;
-        const ptsLabel = Number.isInteger(item.points) ? item.points : item.points.toFixed(1);
+        const ptsLabel = typeof item.points === 'number'
+            ? (Number.isInteger(item.points) ? item.points : item.points.toFixed(1))
+            : '';
         $('questionTypeTag').textContent = isExam
             ? (isNarrow ? `${meta.icon} ${meta.short}` : `${meta.icon} ${meta.name} (${ptsLabel}分)`)
             : (isNarrow ? `${meta.icon} ${meta.short}` : `${meta.icon} ${meta.name}`);
@@ -1540,7 +1542,9 @@ class GongpeidianApp {
                 const isNarrow = window.innerWidth <= 768;
                 const meta = TYPE_META[item.type];
                 const isExam = this.sessionKind === 'exam';
-                const ptsLabel = Number.isInteger(item.points) ? item.points : item.points.toFixed(1);
+                const ptsLabel = typeof item.points === 'number'
+                    ? (Number.isInteger(item.points) ? item.points : item.points.toFixed(1))
+                    : '';
                 $('questionNumberBtn').textContent = isNarrow
                     ? `${this.currentIndex + 1}/${this.order.length}`
                     : `第 ${this.currentIndex + 1} / ${this.order.length} 题`;
