@@ -102,6 +102,11 @@ class GongpeidianApp {
         this.lastExamSnapshot = null;
         this.reportFilter = 'all';
 
+        // 云同步状态
+        this.cloud = window.CloudSyncClient ? new window.CloudSyncClient() : null;
+        this.authMode = 'login'; // 'login' | 'register'
+        this.syncStatus = 'idle'; // 'idle' | 'syncing' | 'synced' | 'table_missing' | 'error'
+
         this.bindEvents();
         this.setupDialogLightDismissFallback();
         this.init();
@@ -113,6 +118,214 @@ class GongpeidianApp {
         await this.loadAllBanks();
         this.renderHomeStats();
         this.showView('home');
+
+        // 异步初始化云同步（不阻塞本地刷题）
+        if (this.cloud) {
+            const { user } = await this.cloud.init(async (event, nextUser) => {
+                this.updateAuthUI();
+                if (event === 'SIGNED_IN' && nextUser) {
+                    await this.syncWithCloud('merge');
+                }
+            });
+            this.updateAuthUI();
+            if (user) {
+                await this.syncWithCloud('merge', { silent: true });
+            }
+        }
+    }
+
+    getLocalSyncPayload() {
+        return {
+            favorites: this.favorites,
+            wrongs: this.wrongs,
+            practiceStates: this.practiceStates,
+            settings: this.settings,
+        };
+    }
+
+    applyMergedPayload(merged) {
+        this.favorites = merged.favorites || {};
+        this.wrongs = merged.wrongs || {};
+        this.practiceStates = merged.practiceStates || {};
+        this.settings = { ...this.settings, ...(merged.settings || {}) };
+
+        this.store.set('favorites', this.favorites);
+        this.store.set('wrongs', this.wrongs);
+        this.store.set('practice_states', this.practiceStates);
+        this.store.set('settings', this.settings);
+
+        $('autoNextCheckbox').checked = !!this.settings.autoNext;
+        this.applyCompactMode(!!this.settings.compactMode);
+
+        // 同步刷新当前视图状态
+        if (this.view === 'home') {
+            this.renderHomeStats();
+        } else if (this.view === 'collection') {
+            this.renderCollectionView();
+        } else if (this.view === 'quiz' && this.sessionKind === 'practice') {
+            const st = this.practiceStates[this.currentType];
+            if (st) {
+                this.drafts = { ...(st.drafts || {}) };
+                this.results = { ...(st.results || {}) };
+            }
+            if (this.mode === 'review') this.renderReviewMode();
+            else this.renderQuestion();
+            this.updateStatsBar();
+        }
+    }
+
+    scheduleCloudPush() {
+        if (!this.cloud || !this.cloud.user) return;
+        this.cloud.schedulePush(
+            () => this.getLocalSyncPayload(),
+            (status, err) => {
+                this.syncStatus = status;
+                this.updateAuthUI();
+                if (status === 'error' && err) {
+                    console.warn('云同步上传失败:', err);
+                }
+            },
+        );
+    }
+
+    async syncWithCloud(mode = 'merge', { silent = false } = {}) {
+        if (!this.cloud || !this.cloud.user) return;
+        this.syncStatus = 'syncing';
+        this.updateAuthUI();
+        this.setAuthFeedback($('authLoggedInFeedback'), '', false);
+
+        if (mode === 'push') {
+            const res = await this.cloud.push(this.getLocalSyncPayload());
+            if (res.tableMissing) {
+                this.syncStatus = 'table_missing';
+                this.updateAuthUI();
+                this.setAuthFeedback($('authLoggedInFeedback'), '云端数据表 user_study_data 尚未创建，请先在 Supabase SQL Editor 运行建表 SQL。', false);
+                return;
+            }
+            if (res.error) {
+                this.syncStatus = 'error';
+                this.updateAuthUI();
+                this.setAuthFeedback($('authLoggedInFeedback'), `上传失败：${res.error.message || res.error}`, false);
+                return;
+            }
+            this.syncStatus = 'synced';
+            this.updateAuthUI();
+            if (!silent) this.toast('已将本地进度覆盖至云端', 'success');
+            return;
+        }
+
+        const pullRes = await this.cloud.pull();
+        if (pullRes.tableMissing) {
+            this.syncStatus = 'table_missing';
+            this.updateAuthUI();
+            this.setAuthFeedback($('authLoggedInFeedback'), '云端数据表 user_study_data 尚未创建，请先在 Supabase SQL Editor 运行建表 SQL。', false);
+            return;
+        }
+        if (pullRes.error) {
+            this.syncStatus = 'error';
+            this.updateAuthUI();
+            if (!silent) this.setAuthFeedback($('authLoggedInFeedback'), `拉取失败：${pullRes.error.message || pullRes.error}`, false);
+            return;
+        }
+
+        if (mode === 'pull') {
+            if (pullRes.data) {
+                this.applyMergedPayload(pullRes.data);
+                this.syncStatus = 'synced';
+                this.updateAuthUI();
+                if (!silent) this.toast('已用云端进度覆盖本地', 'success');
+            } else {
+                this.syncStatus = 'synced';
+                this.updateAuthUI();
+                if (!silent) this.toast('云端暂无备份数据');
+            }
+            return;
+        }
+
+        // 默认双向智能合并
+        if (pullRes.data) {
+            const merged = window.CloudSyncClient.mergeData(this.getLocalSyncPayload(), pullRes.data);
+            this.applyMergedPayload(merged);
+            const pushRes = await this.cloud.push(merged);
+            this.syncStatus = pushRes.error ? (pushRes.tableMissing ? 'table_missing' : 'error') : 'synced';
+        } else {
+            const pushRes = await this.cloud.push(this.getLocalSyncPayload());
+            this.syncStatus = pushRes.error ? (pushRes.tableMissing ? 'table_missing' : 'error') : 'synced';
+        }
+        this.updateAuthUI();
+        if (!silent && this.syncStatus === 'synced') {
+            this.toast('云同步完成 ✅', 'success');
+        }
+    }
+
+    updateAuthUI() {
+        const btn = $('authBtn');
+        const txt = $('authBtnText');
+        const user = this.cloud?.user;
+        const loggedIn = !!user;
+
+        btn.classList.toggle('is-logged-in', loggedIn);
+        btn.classList.toggle('is-syncing', loggedIn && this.syncStatus === 'syncing');
+        btn.classList.toggle('is-error', loggedIn && (this.syncStatus === 'error' || this.syncStatus === 'table_missing'));
+
+        if (loggedIn) {
+            const shortName = (user.email || '已登录').split('@')[0];
+            txt.textContent = shortName;
+            btn.title = `已登录 ${user.email}（点击查看同步状态）`;
+        } else {
+            txt.textContent = '登录同步';
+            btn.title = '账号登录与多端同步';
+        }
+
+        $('authLoggedOutPane').hidden = loggedIn;
+        $('authLoggedInPane').hidden = !loggedIn;
+        if (loggedIn) {
+            $('authUserEmail').textContent = user.email || '';
+            const badge = $('authSyncStatusBadge');
+            badge.className = 'auth-status-badge';
+            if (this.syncStatus === 'syncing') {
+                badge.textContent = '同步中...';
+                badge.classList.add('is-warn');
+            } else if (this.syncStatus === 'table_missing') {
+                badge.textContent = '待建数据表';
+                badge.classList.add('is-warn');
+            } else if (this.syncStatus === 'error') {
+                badge.textContent = '同步异常';
+                badge.classList.add('is-error');
+            } else if (this.syncStatus === 'synced') {
+                badge.textContent = '已同步';
+            } else {
+                badge.textContent = '已连接';
+            }
+            const t = this.cloud.lastSyncAt;
+            $('authLastSyncText').textContent = t
+                ? `上次同步：${t.toLocaleString('zh-CN', { hour12: false })}`
+                : '上次同步：尚未同步';
+        }
+    }
+
+    setAuthFeedback(el, msg, isSuccess = false) {
+        if (!el) return;
+        if (!msg) {
+            el.hidden = true;
+            el.textContent = '';
+            return;
+        }
+        el.hidden = false;
+        el.textContent = msg;
+        el.classList.toggle('is-success', !!isSuccess);
+    }
+
+    setAuthMode(mode) {
+        this.authMode = mode;
+        const isLogin = mode === 'login';
+        $('authTabLogin').classList.toggle('active', isLogin);
+        $('authTabLogin').setAttribute('aria-selected', isLogin ? 'true' : 'false');
+        $('authTabRegister').classList.toggle('active', !isLogin);
+        $('authTabRegister').setAttribute('aria-selected', !isLogin ? 'true' : 'false');
+        $('authSubmitBtn').textContent = isLogin ? '登录并同步' : '注册并开启同步';
+        $('authPasswordInput').autocomplete = isLogin ? 'current-password' : 'new-password';
+        this.setAuthFeedback($('authFeedback'), '');
     }
 
     applyCompactMode(on) {
@@ -386,11 +599,13 @@ class GongpeidianApp {
             results: this.results,
         };
         this.store.set('practice_states', this.practiceStates);
+        this.scheduleCloudPush();
     }
 
     saveCollections() {
         this.store.set('favorites', this.favorites);
         this.store.set('wrongs', this.wrongs);
+        this.scheduleCloudPush();
     }
 
     setMode(newMode) {
@@ -1294,10 +1509,85 @@ class GongpeidianApp {
         $('reportBackHomeBtn').addEventListener('click', () => this.showView('home'));
         $('themeToggleBtn').addEventListener('click', () => this.toggleTheme());
 
+        // 账号登录与云同步弹窗
+        $('authBtn').addEventListener('click', () => {
+            this.updateAuthUI();
+            this.setAuthFeedback($('authFeedback'), '');
+            this.setAuthFeedback($('authLoggedInFeedback'), '');
+            $('authDialog').showModal();
+        });
+        $('closeAuthDialogBtn').addEventListener('click', () => $('authDialog').close());
+        $('authTabLogin').addEventListener('click', () => this.setAuthMode('login'));
+        $('authTabRegister').addEventListener('click', () => this.setAuthMode('register'));
+        $('authForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            if (!this.cloud || !this.cloud.ready) {
+                this.setAuthFeedback($('authFeedback'), '云同步组件未加载成功，请检查网络或刷新页面重试');
+                return;
+            }
+            const email = $('authEmailInput').value.trim();
+            const password = $('authPasswordInput').value;
+            const submitBtn = $('authSubmitBtn');
+            submitBtn.disabled = true;
+            submitBtn.textContent = this.authMode === 'login' ? '登录中...' : '注册中...';
+            this.setAuthFeedback($('authFeedback'), '');
+
+            try {
+                if (this.authMode === 'login') {
+                    const { error } = await this.cloud.signIn(email, password);
+                    if (error) {
+                        this.setAuthFeedback($('authFeedback'), `登录失败：${error.message}`);
+                    } else {
+                        this.toast('登录成功，正在同步数据...', 'success');
+                        this.updateAuthUI();
+                        await this.syncWithCloud('merge');
+                    }
+                } else {
+                    const { error, needsEmailConfirm } = await this.cloud.signUp(email, password);
+                    if (error) {
+                        this.setAuthFeedback($('authFeedback'), `注册失败：${error.message}`);
+                    } else if (needsEmailConfirm) {
+                        this.setAuthFeedback($('authFeedback'), '注册成功！请前往邮箱点击验证链接后再登录。', true);
+                    } else {
+                        this.toast('注册成功，已开启多端同步', 'success');
+                        this.updateAuthUI();
+                        await this.syncWithCloud('merge');
+                    }
+                }
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.textContent = this.authMode === 'login' ? '登录并同步' : '注册并开启同步';
+            }
+        });
+        $('syncNowBtn').addEventListener('click', () => this.syncWithCloud('merge'));
+        $('forcePushBtn').addEventListener('click', async () => {
+            const ok = await this.confirm('覆盖云端', '确定用当前设备的错题、收藏和进度覆盖云端数据吗？', '确认覆盖');
+            if (ok) await this.syncWithCloud('push');
+        });
+        $('forcePullBtn').addEventListener('click', async () => {
+            const ok = await this.confirm('覆盖本地', '确定用云端数据覆盖当前设备的本地记录吗？', '确认覆盖');
+            if (ok) await this.syncWithCloud('pull');
+        });
+        $('signOutBtn').addEventListener('click', async () => {
+            if (!this.cloud) return;
+            await this.cloud.signOut();
+            this.syncStatus = 'idle';
+            this.updateAuthUI();
+            this.toast('已退出登录（本地数据仍保留）');
+        });
+
+        // 切回页面时静默拉取最新云端数据（距上次拉取超过 15 秒）
+        document.addEventListener('visibilitychange', () => {
+            if (!document.hidden && this.cloud?.user && Date.now() - this.cloud.lastPullAt > 15000) {
+                this.syncWithCloud('merge', { silent: true });
+            }
+        });
+
         // 精简 / 展开顶部工具栏
         $('compactToggleBtn').addEventListener('click', () => {
             this.applyCompactMode(!this.settings.compactMode);
             this.store.set('settings', this.settings);
+            this.scheduleCloudPush();
         });
 
         // 首页错题本 / 收藏夹入口
@@ -1371,6 +1661,7 @@ class GongpeidianApp {
         $('autoNextCheckbox').addEventListener('change', (e) => {
             this.settings.autoNext = e.target.checked;
             this.store.set('settings', this.settings);
+            this.scheduleCloudPush();
             if (!e.target.checked) this.cancelAutoNext();
             this.toast(e.target.checked ? '已开启答对自动跳转' : '已关闭自动跳转，请点击“下一题”切换');
         });

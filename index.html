@@ -29,6 +29,11 @@
                     </span>
                 </button>
                 <div class="header-actions">
+                    <button type="button" class="icon-pill-btn auth-pill-btn" id="authBtn" aria-label="登录或云同步" title="账号登录与多端同步">
+                        <span class="auth-dot" aria-hidden="true"></span>
+                        <span class="auth-btn-icon" aria-hidden="true">☁️</span>
+                        <span class="auth-btn-text" id="authBtnText">登录同步</span>
+                    </button>
                     <button type="button" class="icon-pill-btn" id="themeToggleBtn" aria-label="切换浅色或深色主题" title="切换主题">
                         <span class="theme-icon-light" aria-hidden="true">☀️</span>
                         <span class="theme-icon-dark" aria-hidden="true">🌙</span>
@@ -427,9 +432,68 @@
         <img id="lightboxImg" src="" alt="放大图片">
     </dialog>
 
+    <!-- 登录与云同步弹窗 -->
+    <dialog id="authDialog" class="app-dialog auth-dialog" closedby="any" aria-labelledby="authDialogTitle">
+        <div class="dialog-header">
+            <div>
+                <h1 id="authDialogTitle">☁️ 账号与云同步</h1>
+                <p class="dialog-subtitle">手机与电脑登录同一账号，自动同步错题、收藏与进度</p>
+            </div>
+            <button type="button" class="dialog-close-btn" id="closeAuthDialogBtn" aria-label="关闭弹窗">✕</button>
+        </div>
+
+        <div class="auth-body">
+            <!-- 未登录状态 -->
+            <div id="authLoggedOutPane">
+                <div class="auth-tabs" role="tablist">
+                    <button type="button" class="auth-tab active" id="authTabLogin" role="tab" aria-selected="true">登录</button>
+                    <button type="button" class="auth-tab" id="authTabRegister" role="tab" aria-selected="false">注册账号</button>
+                </div>
+                <form id="authForm" class="auth-form" autocomplete="on">
+                    <label class="auth-field">
+                        <span>邮箱</span>
+                        <input type="email" id="authEmailInput" placeholder="请输入邮箱，如 name@qq.com" required autocomplete="email">
+                    </label>
+                    <label class="auth-field">
+                        <span>密码</span>
+                        <input type="password" id="authPasswordInput" placeholder="至少 6 位密码" minlength="6" required autocomplete="current-password">
+                    </label>
+                    <p class="auth-feedback" id="authFeedback" hidden></p>
+                    <button type="submit" class="btn btn-primary auth-submit-btn" id="authSubmitBtn">登录并同步</button>
+                </form>
+                <p class="auth-hint">💡 不登录也可正常本地刷题；登录后将自动合并当前设备与云端记录。</p>
+            </div>
+
+            <!-- 已登录状态 -->
+            <div id="authLoggedInPane" hidden>
+                <div class="auth-account-card">
+                    <div class="auth-account-info">
+                        <strong id="authUserEmail">user@example.com</strong>
+                        <span class="auth-status-badge" id="authSyncStatusBadge">已连接云端</span>
+                    </div>
+                    <p class="auth-last-sync" id="authLastSyncText">上次同步：尚未同步</p>
+                </div>
+                <p class="auth-feedback" id="authLoggedInFeedback" hidden></p>
+                <div class="auth-actions-row">
+                    <button type="button" class="btn btn-primary" id="syncNowBtn">🔄 立即双向同步</button>
+                    <button type="button" class="btn btn-danger-outline" id="signOutBtn">退出登录</button>
+                </div>
+                <details class="auth-advanced">
+                    <summary>高级同步选项</summary>
+                    <div class="auth-advanced-btns">
+                        <button type="button" class="btn btn-outline btn-sm" id="forcePushBtn">用本地覆盖云端</button>
+                        <button type="button" class="btn btn-outline btn-sm" id="forcePullBtn">用云端覆盖本地</button>
+                    </div>
+                </details>
+            </div>
+        </div>
+    </dialog>
+
     <!-- 非阻塞 Toast 容器 -->
     <div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="true"></div>
 
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js" defer></script>
+    <script src="js/supabase-sync.js" defer></script>
     <script src="js/app.js" defer></script>
 </body>
 </html>
