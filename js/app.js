@@ -402,6 +402,21 @@ class GongpeidianApp {
         $('lightboxDialog').showModal();
     }
 
+    renderMath(el) {
+        if (!el || typeof window.renderMathInElement !== 'function') return;
+        try {
+            window.renderMathInElement(el, {
+                delimiters: [
+                    { left: '$$', right: '$$', display: true },
+                    { left: '\\(', right: '\\)', display: false },
+                ],
+                throwOnError: false,
+            });
+        } catch (err) {
+            console.warn('KaTeX 渲染异常:', err);
+        }
+    }
+
     setupDialogLightDismissFallback() {
         // 遵循 Modern Web Guidance: 为不支持 closedby 的浏览器补充指针位置判断
         if (!('closedBy' in HTMLDialogElement.prototype)) {
@@ -883,6 +898,7 @@ class GongpeidianApp {
                 </article>
             `;
         }).join('');
+        this.renderMath($('reportList'));
     }
 
     /* ---------------- 渲染单题 ---------------- */
@@ -980,6 +996,7 @@ class GongpeidianApp {
             this.renderResultPanel(type, q, res);
         }
 
+        this.renderMath($('questionCard'));
         this.updateControls();
         this.updateProgress();
         this.updateStatsBar();
@@ -1426,6 +1443,7 @@ class GongpeidianApp {
         $('collectionContent').innerHTML = sections.length
             ? sections.join('')
             : `<div class="empty-state">${isWrong ? '太棒了，当前没有待巩固错题 🎉' : '当前还没有收藏题目，刷题时点击右上角星标即可收藏 ⭐'}</div>`;
+        this.renderMath($('collectionContent'));
     }
 
     jumpToFirstUnanswered() {
@@ -1499,6 +1517,7 @@ class GongpeidianApp {
                 </article>
             `;
         }).join('');
+        this.renderMath($('reviewList'));
     }
 
     /* ---------------- 事件绑定 ---------------- */
@@ -1888,4 +1907,14 @@ class GongpeidianApp {
 
 document.addEventListener('DOMContentLoaded', () => {
     window.app = new GongpeidianApp();
+});
+window.addEventListener('load', () => {
+    if (!window.app) return;
+    if (window.app.view === 'quiz') {
+        window.app.renderMath(window.app.mode === 'review' ? $('reviewList') : $('questionCard'));
+    } else if (window.app.view === 'collection') {
+        window.app.renderMath($('collectionContent'));
+    } else if (window.app.view === 'report') {
+        window.app.renderMath($('reportList'));
+    }
 });

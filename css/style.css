@@ -1548,46 +1548,23 @@ img.inline-formula {
     border-radius: 4px;
 }
 
-img.formula-block {
-    display: block;
-    max-width: 100%;
-    height: auto;
-    margin: 8px 0;
-    background: transparent;
-    padding: 4px 2px;
-    border-radius: 6px;
-    border: none;
-    cursor: zoom-in;
-    transition: opacity 0.15s ease;
+/* KaTeX 矢量公式排版（自动适配深浅色主题、高清可复制、左对齐） */
+.katex-display {
+    margin: 0.65em 0 !important;
+    text-align: left !important;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 4px 0;
 }
 
-img.formula-block:hover {
-    opacity: 0.88;
+.katex-display > .katex {
+    text-align: left !important;
+    white-space: nowrap;
 }
 
-img.formula-jpg {
-    background: transparent;
-    mix-blend-mode: multiply;
-}
-
-/* 浅色/深色模式下纯公式图自动融合，消除刺眼白框 */
-@media (prefers-color-scheme: dark) {
-    :root:not(:has(> head > meta[name="color-scheme"][content="light"])) img.formula-png {
-        filter: grayscale(1) invert(0.92) contrast(1.08);
-    }
-    :root:not(:has(> head > meta[name="color-scheme"][content="light"])) img.formula-jpg {
-        filter: grayscale(1) invert(0.96) contrast(1.1);
-        mix-blend-mode: screen;
-    }
-}
-
-:root:has(> head > meta[name="color-scheme"][content="dark"]) img.formula-png {
-    filter: grayscale(1) invert(0.92) contrast(1.08);
-}
-
-:root:has(> head > meta[name="color-scheme"][content="dark"]) img.formula-jpg {
-    filter: grayscale(1) invert(0.96) contrast(1.1);
-    mix-blend-mode: screen;
+.katex {
+    font-size: 1.06em;
+    color: var(--text-main);
 }
 
 /* 电路配图保留干净白底确保读图清晰 */
@@ -1614,19 +1591,6 @@ img.circuit-diagram:hover {
 .solution-content img.question-figure,
 .review-solution img.question-figure {
     margin: 10px 0;
-}
-
-/* 计算题勘误提示框 */
-.calc-errata {
-    margin-top: 12px;
-    padding: 11px 14px;
-    border-radius: 10px;
-    background: var(--warning-soft);
-    border: 1px solid color-mix(in srgb, var(--warning) 45%, transparent);
-    border-left: 4px solid var(--warning);
-    font-size: 13.5px;
-    line-height: 1.65;
-    color: var(--text-main);
 }
 
 /* 选择题选项 */
