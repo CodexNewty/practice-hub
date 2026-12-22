@@ -35,8 +35,8 @@
     "options": [
       "升高为原来的3倍",
       "降低为原来的3倍",
-      "降低为原来的<math class=\"inline-math\"><msqrt><mn>3</mn></msqrt></math>倍",
-      "升高为原来的<math class=\"inline-math\"><msqrt><mn>3</mn></msqrt></math>倍"
+      "降低为原来的<svg class=\"sqrt-svg\" viewBox=\"0 0 24 22\" role=\"img\" aria-label=\"根号3\"><path d=\"M1.5 11.2 L4.2 10.2 L7.6 19.2 L12.2 2.4 L22.6 2.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.45\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text class=\"sqrt-num\" x=\"17.2\" y=\"17.6\" text-anchor=\"middle\" fill=\"currentColor\">3</text></svg>倍",
+      "升高为原来的<svg class=\"sqrt-svg\" viewBox=\"0 0 24 22\" role=\"img\" aria-label=\"根号3\"><path d=\"M1.5 11.2 L4.2 10.2 L7.6 19.2 L12.2 2.4 L22.6 2.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.45\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text class=\"sqrt-num\" x=\"17.2\" y=\"17.6\" text-anchor=\"middle\" fill=\"currentColor\">3</text></svg>倍"
     ],
     "correctAnswer": 3,
     "explanation": ""
@@ -118,8 +118,8 @@
     "question": "中性点不接地系统，当一相故障直接接地，另外两相对地电压为原有电压的（ ）倍。",
     "options": [
       "1倍",
-      "<math class=\"inline-math\"><msqrt><mn>2</mn></msqrt></math>倍",
-      "<math class=\"inline-math\"><msqrt><mn>3</mn></msqrt></math>倍",
+      "<svg class=\"sqrt-svg\" viewBox=\"0 0 24 22\" role=\"img\" aria-label=\"根号2\"><path d=\"M1.5 11.2 L4.2 10.2 L7.6 19.2 L12.2 2.4 L22.6 2.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.45\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text class=\"sqrt-num\" x=\"17.2\" y=\"17.6\" text-anchor=\"middle\" fill=\"currentColor\">2</text></svg>倍",
+      "<svg class=\"sqrt-svg\" viewBox=\"0 0 24 22\" role=\"img\" aria-label=\"根号3\"><path d=\"M1.5 11.2 L4.2 10.2 L7.6 19.2 L12.2 2.4 L22.6 2.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.45\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text class=\"sqrt-num\" x=\"17.2\" y=\"17.6\" text-anchor=\"middle\" fill=\"currentColor\">3</text></svg>倍",
       "2倍"
     ],
     "correctAnswer": 2,
@@ -133,7 +133,7 @@
     "options": [
       "3",
       "2",
-      "<math class=\"inline-math\"><msqrt><mn>3</mn></msqrt></math>",
+      "<svg class=\"sqrt-svg\" viewBox=\"0 0 24 22\" role=\"img\" aria-label=\"根号3\"><path d=\"M1.5 11.2 L4.2 10.2 L7.6 19.2 L12.2 2.4 L22.6 2.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.45\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text class=\"sqrt-num\" x=\"17.2\" y=\"17.6\" text-anchor=\"middle\" fill=\"currentColor\">3</text></svg>",
       "1"
     ],
     "correctAnswer": 2,
@@ -146,8 +146,8 @@
     "question": "中性点不接地的电力系统，发生单相接地故障时，非故障相电压（ ）。",
     "options": [
       "不变",
-      "升高<math class=\"inline-math\"><msqrt><mn>2</mn></msqrt></math>倍",
-      "升高<math class=\"inline-math\"><msqrt><mn>3</mn></msqrt></math>倍",
+      "升高<svg class=\"sqrt-svg\" viewBox=\"0 0 24 22\" role=\"img\" aria-label=\"根号2\"><path d=\"M1.5 11.2 L4.2 10.2 L7.6 19.2 L12.2 2.4 L22.6 2.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.45\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text class=\"sqrt-num\" x=\"17.2\" y=\"17.6\" text-anchor=\"middle\" fill=\"currentColor\">2</text></svg>倍",
+      "升高<svg class=\"sqrt-svg\" viewBox=\"0 0 24 22\" role=\"img\" aria-label=\"根号3\"><path d=\"M1.5 11.2 L4.2 10.2 L7.6 19.2 L12.2 2.4 L22.6 2.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.45\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text class=\"sqrt-num\" x=\"17.2\" y=\"17.6\" text-anchor=\"middle\" fill=\"currentColor\">3</text></svg>倍",
       "升高2倍"
     ],
     "correctAnswer": 2,

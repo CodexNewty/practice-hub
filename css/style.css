@@ -1513,18 +1513,27 @@ dialog.auth-dialog {
     word-break: break-word;
 }
 
-/* 原生 MathML 行内公式（使用标准数学字体 + 顶线呼吸间距） */
-math.inline-math {
-    font-family: "Cambria Math", "STIX Two Math", "Latin Modern Math", "Times New Roman", serif;
-    font-size: 1.12em;
-    vertical-align: -0.04em;
+/* 矢量内联根号公式（全平台比例与顶线间距完全一致，自动适配深浅色主题） */
+.sqrt-svg {
+    display: inline-block;
+    width: 1.32em;
+    height: 1.2em;
+    vertical-align: -0.22em;
     margin: 0 2px;
+    overflow: visible;
     color: inherit;
 }
 
-math.inline-math mn {
-    display: inline-block;
-    padding: 0.14em 0.08em 0 0.06em;
+.sqrt-svg .sqrt-num {
+    font-family: "Cambria Math", "STIX Two Math", "Times New Roman", Georgia, serif;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* 解答区的公式图片统一左对齐，与文字步骤和 formula-block 保持整齐 */
+.solution-content img.question-figure,
+.review-solution img.question-figure {
+    margin: 10px 0;
 }
 
 /* 公式图与配图（深色模式加白底保证可读性） */
