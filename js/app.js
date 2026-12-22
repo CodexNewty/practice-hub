@@ -1509,6 +1509,12 @@ class GongpeidianApp {
         $('reportBackHomeBtn').addEventListener('click', () => this.showView('home'));
         $('themeToggleBtn').addEventListener('click', () => this.toggleTheme());
 
+        // 使用说明弹窗
+        $('guideBtn').addEventListener('click', () => $('guideDialog').showModal());
+        $('footerGuideBtn').addEventListener('click', () => $('guideDialog').showModal());
+        $('closeGuideDialogBtn').addEventListener('click', () => $('guideDialog').close());
+        $('guideOkBtn').addEventListener('click', () => $('guideDialog').close());
+
         // 账号登录与云同步弹窗
         $('authBtn').addEventListener('click', () => {
             this.updateAuthUI();

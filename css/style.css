@@ -224,6 +224,68 @@ code {
     50% { opacity: 0.45; transform: scale(0.8); }
 }
 
+.footer-link-btn {
+    border: none;
+    background: none;
+    color: var(--primary);
+    font-size: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    padding: 0;
+}
+
+/* 使用说明弹窗 */
+dialog.guide-dialog {
+    max-width: min(92vw, 620px);
+}
+
+.guide-body {
+    padding: 16px 22px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    display: grid;
+    gap: 14px;
+}
+
+.guide-section {
+    padding: 13px 15px;
+    border-radius: 12px;
+    background: var(--bg-surface-2);
+    border: 1px solid var(--border);
+}
+
+.guide-section h2 {
+    font-size: 14.5px;
+    font-weight: 700;
+    margin-bottom: 7px;
+    color: var(--text-main);
+}
+
+.guide-section ul {
+    padding-left: 18px;
+    display: grid;
+    gap: 5px;
+    font-size: 13.5px;
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+
+.guide-chip {
+    display: inline-block;
+    padding: 0 6px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    background: var(--nav-unanswered-bg);
+    color: var(--nav-unanswered-text);
+}
+
+.guide-chip.is-blue { background: var(--primary); color: #fff; }
+.guide-chip.is-green { background: var(--success); color: #fff; }
+.guide-chip.is-red { background: var(--danger); color: #fff; }
+
 /* 登录与云同步弹窗 */
 dialog.auth-dialog {
     max-width: min(92vw, 440px);
@@ -837,11 +899,21 @@ dialog.auth-dialog {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 10px;
     margin-bottom: 10px;
 }
 
+.type-card-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+}
+
 .type-emoji {
-    font-size: 30px;
+    font-size: 23px;
+    line-height: 1;
+    flex-shrink: 0;
 }
 
 .type-count-pill {
@@ -852,11 +924,15 @@ dialog.auth-dialog {
     background: var(--primary-soft);
     color: var(--primary);
     font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+    flex-shrink: 0;
 }
 
 .type-card h3 {
-    font-size: 20px;
-    margin-bottom: 6px;
+    font-size: 19px;
+    line-height: 1.2;
+    margin: 0;
+    white-space: nowrap;
 }
 
 .type-card p {

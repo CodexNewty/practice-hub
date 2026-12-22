@@ -29,6 +29,10 @@
                     </span>
                 </button>
                 <div class="header-actions">
+                    <button type="button" class="icon-pill-btn" id="guideBtn" aria-label="打开使用说明" title="使用说明">
+                        <span aria-hidden="true">📖</span>
+                        <span class="theme-label">说明</span>
+                    </button>
                     <button type="button" class="icon-pill-btn auth-pill-btn" id="authBtn" aria-label="登录或云同步" title="账号登录与多端同步">
                         <span class="auth-dot" aria-hidden="true"></span>
                         <span class="auth-btn-icon" aria-hidden="true">☁️</span>
@@ -98,10 +102,12 @@
                 <div class="type-grid">
                     <button type="button" class="type-card" data-start-type="choice">
                         <div class="type-card-top">
-                            <span class="type-emoji" aria-hidden="true">📝</span>
+                            <div class="type-card-title">
+                                <span class="type-emoji" aria-hidden="true">📝</span>
+                                <h3>选择题</h3>
+                            </div>
                             <span class="type-count-pill" id="countChoice">145 题</span>
                         </div>
-                        <h3>选择题</h3>
                         <p>覆盖第1~6、9~11章，单选题即选即评或整卷模拟</p>
                         <div class="type-card-progress">
                             <div class="mini-progress-track"><div class="mini-progress-fill" id="progChoice"></div></div>
@@ -111,10 +117,12 @@
 
                     <button type="button" class="type-card" data-start-type="fill">
                         <div class="type-card-top">
-                            <span class="type-emoji" aria-hidden="true">✏️</span>
+                            <div class="type-card-title">
+                                <span class="type-emoji" aria-hidden="true">✏️</span>
+                                <h3>填空题</h3>
+                            </div>
                             <span class="type-count-pill" id="countFill">96 题</span>
                         </div>
-                        <h3>填空题</h3>
                         <p>关键参数与核心概念填空，支持智能判分与答案对比</p>
                         <div class="type-card-progress">
                             <div class="mini-progress-track"><div class="mini-progress-fill" id="progFill"></div></div>
@@ -124,10 +132,12 @@
 
                     <button type="button" class="type-card" data-start-type="short_answer">
                         <div class="type-card-top">
-                            <span class="type-emoji" aria-hidden="true">💡</span>
+                            <div class="type-card-title">
+                                <span class="type-emoji" aria-hidden="true">💡</span>
+                                <h3>简答题</h3>
+                            </div>
                             <span class="type-count-pill" id="countShort">15 题</span>
                         </div>
-                        <h3>简答题</h3>
                         <p>核心原理、设备作用与选择原则，支持自检与背诵浏览</p>
                         <div class="type-card-progress">
                             <div class="mini-progress-track"><div class="mini-progress-fill" id="progShort"></div></div>
@@ -137,10 +147,12 @@
 
                     <button type="button" class="type-card" data-start-type="calculation">
                         <div class="type-card-top">
-                            <span class="type-emoji" aria-hidden="true">🧮</span>
+                            <div class="type-card-title">
+                                <span class="type-emoji" aria-hidden="true">🧮</span>
+                                <h3>计算题</h3>
+                            </div>
                             <span class="type-count-pill" id="countCalc">10 题</span>
                         </div>
-                        <h3>计算题</h3>
                         <p>完整保留电路图与高清公式推导步骤，点击图片可放大</p>
                         <div class="type-card-progress">
                             <div class="mini-progress-track"><div class="mini-progress-fill" id="progCalc"></div></div>
@@ -175,7 +187,7 @@
             </section>
 
             <footer class="home-footer">
-                <p>快捷键提示：练习时按 <code>A–D</code> / <code>1–4</code> 选择，<code>Enter</code> 提交或下一题，<code>← / →</code> 切题，<code>G</code> 打开答题卡</p>
+                <p>快捷键提示：练习时按 <code>A–D</code> / <code>1–4</code> 选择，<code>Enter</code> 提交或下一题，<code>← / →</code> 切题，<code>G</code> 打开答题卡 · <button type="button" class="footer-link-btn" id="footerGuideBtn">查看完整使用说明</button></p>
             </footer>
         </main>
 
@@ -430,6 +442,68 @@
     <dialog id="lightboxDialog" class="app-dialog lightbox-dialog" closedby="any" aria-label="放大查看图片">
         <button type="button" class="lightbox-close-btn" id="closeLightboxBtn" aria-label="关闭大图">✕</button>
         <img id="lightboxImg" src="" alt="放大图片">
+    </dialog>
+
+    <!-- 使用说明弹窗 -->
+    <dialog id="guideDialog" class="app-dialog guide-dialog" closedby="any" aria-labelledby="guideDialogTitle">
+        <div class="dialog-header">
+            <div>
+                <h1 id="guideDialogTitle">📖 使用说明</h1>
+                <p class="dialog-subtitle">快速上手刷题、模拟考试与多端同步</p>
+            </div>
+            <button type="button" class="dialog-close-btn" id="closeGuideDialogBtn" aria-label="关闭使用说明">✕</button>
+        </div>
+        <div class="guide-body">
+            <section class="guide-section">
+                <h2>📚 专项练习 & 手机精简模式</h2>
+                <ul>
+                    <li>首页上方可直接选择 <strong>选择题、填空题、简答题、计算题</strong>，进入后支持按章节筛选、随机练习和浏览背题搜索。</li>
+                    <li>选中答案或填入内容后，点击底部 <strong>提交答案</strong> 即可立即批改；不管是否开启「答对自动跳转」，<strong>下一题</strong> 按钮都始终可见。</li>
+                    <li>手机刷题时可点击顶栏 <strong>🔼 精简</strong>，将工具栏收拢成极简一行，打开就能直达题目与选项。</li>
+                </ul>
+            </section>
+            <section class="guide-section">
+                <h2>📋 答题卡颜色与快速跳题</h2>
+                <ul>
+                    <li>点击顶栏 <strong>答题卡</strong> 或题号徽章（电脑端按 <code>G</code>）即可打开序号面板快速跳题。</li>
+                    <li>状态颜色：<span class="guide-chip">灰色</span> 未作答 · <span class="guide-chip is-blue">蓝色</span> 已选/已填 · <span class="guide-chip is-green">绿色</span> 答对 · <span class="guide-chip is-red">红色</span> 答错 · <strong>橙框</strong> 当前题 · <strong>星标</strong> 已收藏。</li>
+                    <li>模拟考试答题卡会按题型分段并标出题号范围，方便随时检查漏题。</li>
+                </ul>
+            </section>
+            <section class="guide-section">
+                <h2>🎯 全真模拟考试</h2>
+                <ul>
+                    <li>提供 <strong>标准综合模拟卷</strong>（按复习文档结构组卷：选择 15 + 填空 10 + 简答 5 + 计算 3）和 <strong>客观题速测卷</strong>（纯自动判分）。</li>
+                    <li>作答期间不显示对错并实时计时，全部答完点击 <strong>交卷评分</strong> 统一出分与逐题解析。</li>
+                    <li>简答/计算题可在成绩报告中对照参考答案点击 <strong>我答对了 / 未掌握</strong> 自评并实时更新总分，错题支持一键加入错题本。</li>
+                </ul>
+            </section>
+            <section class="guide-section">
+                <h2>📕 错题本与 ⭐ 收藏夹</h2>
+                <ul>
+                    <li>做错的题会自动进入错题本，做对后自动移出；点击题目右上角星标即可收藏重点题。</li>
+                    <li>在首页点击 <strong>我的错题本 / 我的收藏夹</strong> 可按题型分类查看答案、移出记录，或一键进入专项重刷。</li>
+                </ul>
+            </section>
+            <section class="guide-section">
+                <h2>☁️ 手机 / 电脑云同步</h2>
+                <ul>
+                    <li>不登录也可直接本地刷题（数据保存在当前浏览器）。</li>
+                    <li>点击右上角 <strong>登录同步</strong> 注册并登录同一账号后，错题、收藏、进度与偏好会在手机和电脑间自动双向合并同步。</li>
+                </ul>
+            </section>
+            <section class="guide-section">
+                <h2>⌨️ 快捷键与看图技巧</h2>
+                <ul>
+                    <li>电脑端：<code>A–D</code> / <code>1–4</code> 选择选项，<code>Enter</code> 提交或切下一题，<code>← / →</code> 上下题，<code>G</code> 打开答题卡。</li>
+                    <li>计算题中的电路图与公式步骤图，<strong>点击图片即可放大</strong> 查看细节，深色模式下已自动保留白底防模糊。</li>
+                    <li>右上角 <strong>主题</strong> 按钮可切换浅色 / 深色（默认跟随手机或电脑系统主题）。</li>
+                </ul>
+            </section>
+        </div>
+        <div class="dialog-footer">
+            <button type="button" class="btn btn-primary btn-sm" id="guideOkBtn">我知道了</button>
+        </div>
     </dialog>
 
     <!-- 登录与云同步弹窗 -->
