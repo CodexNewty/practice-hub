@@ -1572,6 +1572,12 @@ img.inline-formula {
     color: var(--text-main);
 }
 
+/* 防止手机 WebView 亚像素舍入导致分数横线消失 */
+.katex .frac-line {
+    border-bottom-width: max(0.04em, 1px) !important;
+    min-height: 1px;
+}
+
 /* 电路配图保留干净白底确保读图清晰 */
 img.question-figure,
 img.circuit-diagram {
@@ -2463,7 +2469,7 @@ dialog.lightbox-dialog {
     }
 
     .katex {
-        font-size: 1.06em;
+        font-size: 16px;
     }
 
     .option-item {
