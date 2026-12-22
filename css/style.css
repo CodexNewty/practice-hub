@@ -1513,12 +1513,18 @@ dialog.auth-dialog {
     word-break: break-word;
 }
 
-/* 原生 MathML 行内公式（如带顶线的根号 3） */
+/* 原生 MathML 行内公式（使用标准数学字体 + 顶线呼吸间距） */
 math.inline-math {
-    font-size: 1.06em;
-    vertical-align: -0.05em;
+    font-family: "Cambria Math", "STIX Two Math", "Latin Modern Math", "Times New Roman", serif;
+    font-size: 1.12em;
+    vertical-align: -0.04em;
     margin: 0 2px;
     color: inherit;
+}
+
+math.inline-math mn {
+    display: inline-block;
+    padding: 0.14em 0.08em 0 0.06em;
 }
 
 /* 公式图与配图（深色模式加白底保证可读性） */
