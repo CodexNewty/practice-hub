@@ -1513,6 +1513,14 @@ dialog.auth-dialog {
     word-break: break-word;
 }
 
+/* 原生 MathML 行内公式（如带顶线的根号 3） */
+math.inline-math {
+    font-size: 1.06em;
+    vertical-align: -0.05em;
+    margin: 0 2px;
+    color: inherit;
+}
+
 /* 公式图与配图（深色模式加白底保证可读性） */
 img.inline-formula {
     display: inline-block;

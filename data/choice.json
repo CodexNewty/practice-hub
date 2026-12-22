@@ -35,8 +35,8 @@
     "options": [
       "升高为原来的3倍",
       "降低为原来的3倍",
-      "降低为原来的√3倍",
-      "升高为原来的√3倍"
+      "降低为原来的<math class=\"inline-math\"><msqrt><mn>3</mn></msqrt></math>倍",
+      "升高为原来的<math class=\"inline-math\"><msqrt><mn>3</mn></msqrt></math>倍"
     ],
     "correctAnswer": 3,
     "explanation": ""
@@ -118,8 +118,8 @@
     "question": "中性点不接地系统，当一相故障直接接地，另外两相对地电压为原有电压的（ ）倍。",
     "options": [
       "1倍",
-      "√2倍",
-      "√3倍",
+      "<math class=\"inline-math\"><msqrt><mn>2</mn></msqrt></math>倍",
+      "<math class=\"inline-math\"><msqrt><mn>3</mn></msqrt></math>倍",
       "2倍"
     ],
     "correctAnswer": 2,
@@ -133,7 +133,7 @@
     "options": [
       "3",
       "2",
-      "√3",
+      "<math class=\"inline-math\"><msqrt><mn>3</mn></msqrt></math>",
       "1"
     ],
     "correctAnswer": 2,
@@ -146,8 +146,8 @@
     "question": "中性点不接地的电力系统，发生单相接地故障时，非故障相电压（ ）。",
     "options": [
       "不变",
-      "升高√2倍",
-      "升高√3倍",
+      "升高<math class=\"inline-math\"><msqrt><mn>2</mn></msqrt></math>倍",
+      "升高<math class=\"inline-math\"><msqrt><mn>3</mn></msqrt></math>倍",
       "升高2倍"
     ],
     "correctAnswer": 2,

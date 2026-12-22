@@ -124,7 +124,7 @@ class GongpeidianApp {
             const { user } = await this.cloud.init(async (event, nextUser) => {
                 this.updateAuthUI();
                 if (event === 'SIGNED_IN' && nextUser) {
-                    await this.syncWithCloud('merge');
+                    await this.syncWithCloud('merge', { silent: true });
                 }
             });
             this.updateAuthUI();
@@ -1544,9 +1544,11 @@ class GongpeidianApp {
                     if (error) {
                         this.setAuthFeedback($('authFeedback'), `登录失败：${error.message}`);
                     } else {
-                        this.toast('登录成功，正在同步数据...', 'success');
                         this.updateAuthUI();
-                        await this.syncWithCloud('merge');
+                        await this.syncWithCloud('merge', { silent: true });
+                        if (this.syncStatus === 'synced') {
+                            this.toast('登录成功，云端数据已同步 ✅', 'success');
+                        }
                     }
                 } else {
                     const { error, needsEmailConfirm } = await this.cloud.signUp(email, password);
@@ -1555,9 +1557,9 @@ class GongpeidianApp {
                     } else if (needsEmailConfirm) {
                         this.setAuthFeedback($('authFeedback'), '注册成功！请前往邮箱点击验证链接后再登录。', true);
                     } else {
-                        this.toast('注册成功，已开启多端同步', 'success');
                         this.updateAuthUI();
-                        await this.syncWithCloud('merge');
+                        await this.syncWithCloud('merge', { silent: true });
+                        this.toast('注册成功，已开启多端同步 ✅', 'success');
                     }
                 }
             } finally {
