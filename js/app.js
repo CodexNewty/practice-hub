@@ -434,6 +434,29 @@ class GongpeidianApp {
         }
     }
 
+    renderMathInBatches(container) {
+        if (!container || typeof window.renderMathInElement !== 'function') return;
+        const token = (this._mathRenderToken = (this._mathRenderToken || 0) + 1);
+        const cards = [...container.querySelectorAll('.review-card, .collection-item-card, .report-item')];
+        if (cards.length === 0) {
+            this.renderMath(container);
+            return;
+        }
+        // 首屏先让按钮切换完成绘制，再分帧渲染公式，彻底消除点击卡顿
+        let i = 0;
+        const step = () => {
+            if (token !== this._mathRenderToken) return;
+            const end = Math.min(i + (i === 0 ? 2 : 3), cards.length);
+            for (; i < end; i++) {
+                this.renderMath(cards[i]);
+            }
+            if (i < cards.length) {
+                requestAnimationFrame(step);
+            }
+        };
+        requestAnimationFrame(step);
+    }
+
     setupDialogLightDismissFallback() {
         // 遵循 Modern Web Guidance: 为不支持 closedby 的浏览器补充指针位置判断
         if (!('closedBy' in HTMLDialogElement.prototype)) {
@@ -949,7 +972,7 @@ class GongpeidianApp {
                 </article>
             `;
         }).join('');
-        this.renderMath($('reportList'));
+        this.renderMathInBatches($('reportList'));
     }
 
     /* ---------------- 渲染单题 ---------------- */
@@ -1506,7 +1529,7 @@ class GongpeidianApp {
         $('collectionContent').innerHTML = sections.length
             ? sections.join('')
             : `<div class="empty-state">${isWrong ? '太棒了，当前没有待巩固错题 🎉' : '当前还没有收藏题目，刷题时点击右上角星标即可收藏 ⭐'}</div>`;
-        this.renderMath($('collectionContent'));
+        this.renderMathInBatches($('collectionContent'));
     }
 
     jumpToFirstUnanswered() {
@@ -1580,7 +1603,7 @@ class GongpeidianApp {
                 </article>
             `;
         }).join('');
-        this.renderMath($('reviewList'));
+        this.renderMathInBatches($('reviewList'));
     }
 
     /* ---------------- 事件绑定 ---------------- */
