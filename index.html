@@ -51,42 +51,40 @@
                         <strong id="homeTotalAll">266</strong>
                         <span>题库总量</span>
                     </div>
-                    <div class="hero-stat">
+                    <button type="button" class="hero-stat hero-stat-btn" data-open-collection="wrong" title="查看我的错题本">
                         <strong id="homeWrongCount">0</strong>
                         <span>待巩固错题</span>
-                    </div>
-                    <div class="hero-stat">
+                    </button>
+                    <button type="button" class="hero-stat hero-stat-btn" data-open-collection="favorites" title="查看我的收藏夹">
                         <strong id="homeFavCount">0</strong>
                         <span>已收藏题目</span>
-                    </div>
-                </div>
-            </section>
-
-            <!-- 模拟考试入口 -->
-            <section class="exam-banner" aria-label="模拟考试入口">
-                <div class="exam-banner-header">
-                    <div>
-                        <h2>🎯 全真模拟考试</h2>
-                        <p>全部作答完成后统一交卷出分与解析，模拟真实考场节奏。</p>
-                    </div>
-                </div>
-                <div class="exam-preset-grid">
-                    <button type="button" class="exam-preset-card primary" data-exam-preset="standard">
-                        <span class="preset-tag">推荐 · 按复习题分值</span>
-                        <strong>标准综合模拟卷</strong>
-                        <span>选择15题(30分) + 填空10题(10分) + 简答5题(25分) + 计算3题(25分)</span>
-                        <small>客观题自动批改 · 主观题支持自评计分</small>
-                    </button>
-                    <button type="button" class="exam-preset-card" data-exam-preset="objective">
-                        <span class="preset-tag">纯自动判分</span>
-                        <strong>客观题速测卷</strong>
-                        <span>随机抽取 选择20题 + 填空10题</span>
-                        <small>适合考前快速检测基础概念</small>
                     </button>
                 </div>
             </section>
 
-            <!-- 分题型专项练习 -->
+            <!-- 错题本 / 收藏夹快捷入口 -->
+            <section class="collection-shortcuts" aria-label="错题本与收藏夹">
+                <button type="button" class="shortcut-card wrong" data-open-collection="wrong">
+                    <span class="shortcut-icon" aria-hidden="true">📕</span>
+                    <div class="shortcut-copy">
+                        <strong>我的错题本</strong>
+                        <span id="shortcutWrongDesc">按题型分类复习错题</span>
+                    </div>
+                    <span class="shortcut-count" id="shortcutWrongCount">0 题</span>
+                </button>
+                <button type="button" class="shortcut-card fav" data-open-collection="favorites">
+                    <span class="shortcut-icon" aria-hidden="true">
+                        <svg class="fav-star-svg is-solid" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
+                    </span>
+                    <div class="shortcut-copy">
+                        <strong>我的收藏夹</strong>
+                        <span id="shortcutFavDesc">按题型分类查看收藏</span>
+                    </div>
+                    <span class="shortcut-count" id="shortcutFavCount">0 题</span>
+                </button>
+            </section>
+
+            <!-- 分题型专项练习（主入口放在上方） -->
             <section class="section-block" aria-labelledby="practiceTypesHeading">
                 <div class="section-heading">
                     <h2 id="practiceTypesHeading">📚 分题型专项练习</h2>
@@ -147,6 +145,30 @@
                 </div>
             </section>
 
+            <!-- 模拟考试入口（放到专项练习下方） -->
+            <section class="exam-banner" aria-label="模拟考试入口">
+                <div class="exam-banner-header">
+                    <div>
+                        <h2>🎯 全真模拟考试</h2>
+                        <p>全部作答完成后统一交卷出分与解析，模拟真实考场节奏。</p>
+                    </div>
+                </div>
+                <div class="exam-preset-grid">
+                    <button type="button" class="exam-preset-card primary" data-exam-preset="standard">
+                        <span class="preset-tag">推荐 · 按复习题分值</span>
+                        <strong>标准综合模拟卷</strong>
+                        <span>选择15题(30分) + 填空10题(10分) + 简答5题(25分) + 计算3题(25分)</span>
+                        <small>客观题自动批改 · 主观题支持自评计分</small>
+                    </button>
+                    <button type="button" class="exam-preset-card" data-exam-preset="objective">
+                        <span class="preset-tag">纯自动判分</span>
+                        <strong>客观题速测卷</strong>
+                        <span>随机抽取 选择20题 + 填空10题</span>
+                        <small>适合考前快速检测基础概念</small>
+                    </button>
+                </div>
+            </section>
+
             <footer class="home-footer">
                 <p>快捷键提示：练习时按 <code>A–D</code> / <code>1–4</code> 选择，<code>Enter</code> 提交或下一题，<code>← / →</code> 切题，<code>G</code> 打开答题卡</p>
             </footer>
@@ -154,18 +176,30 @@
 
         <!-- 练习与模拟考试视图 -->
         <main class="view-container" id="quizView" hidden>
-            <!-- 视图顶栏 -->
+            <!-- 视图顶栏（支持一键精简为单行） -->
             <div class="quiz-topbar">
                 <div class="quiz-topbar-left">
-                    <button type="button" class="btn btn-ghost btn-sm" id="backHomeBtn">← 返回首页</button>
+                    <button type="button" class="btn btn-ghost btn-sm" id="backHomeBtn" aria-label="返回首页">
+                        <span class="back-label-full">← 返回首页</span>
+                        <span class="back-label-compact" aria-hidden="true">←</span>
+                    </button>
                     <h1 class="quiz-title" id="quizTitle">选择题练习</h1>
+                    <span class="compact-inline-meta" id="compactInlineMeta" hidden></span>
                 </div>
                 <div class="quiz-topbar-right">
                     <div class="quick-type-tabs" id="quickTypeTabs" aria-label="快速切换题型"></div>
                     <button type="button" class="btn btn-nav-card btn-sm" id="openNavBtn">
-                        📋 答题卡 <span class="badge-pill" id="navBtnBadge">1/1</span>
+                        <span class="nav-label-text">📋 答题卡</span>
+                        <span class="badge-pill" id="navBtnBadge">1/1</span>
                     </button>
-                    <button type="button" class="btn btn-exam-submit btn-sm" id="topExamSubmitBtn" hidden>📤 交卷评分</button>
+                    <button type="button" class="btn btn-exam-submit btn-sm" id="topExamSubmitBtn" hidden>
+                        <span class="submit-label-full">📤 交卷评分</span>
+                        <span class="submit-label-compact">交卷</span>
+                    </button>
+                    <button type="button" class="btn btn-outline btn-sm btn-compact-toggle" id="compactToggleBtn" aria-pressed="false" title="精简或展开顶部工具栏">
+                        <span class="compact-btn-icon" aria-hidden="true">🔼</span>
+                        <span class="compact-btn-text">精简</span>
+                    </button>
                 </div>
             </div>
 
@@ -301,6 +335,22 @@
                     <button type="button" class="btn btn-secondary" id="nextBtn">➡️ 下一题</button>
                 </div>
             </section>
+        </main>
+
+        <!-- 错题本 / 收藏夹分类型视图 -->
+        <main class="view-container" id="collectionView" hidden>
+            <div class="collection-topbar">
+                <div class="quiz-topbar-left">
+                    <button type="button" class="btn btn-ghost btn-sm" id="collectionBackHomeBtn">← 返回首页</button>
+                    <h1 class="quiz-title" id="collectionTitle">📕 我的错题本</h1>
+                </div>
+                <div class="quick-type-tabs" id="collectionKindTabs" aria-label="切换错题本或收藏夹">
+                    <button type="button" class="quick-tab-btn active" data-col-kind="wrong">📕 错题本</button>
+                    <button type="button" class="quick-tab-btn" data-col-kind="favorites">⭐ 收藏夹</button>
+                </div>
+            </div>
+            <div class="collection-filter-bar" id="collectionTypePills" role="group" aria-label="按题型筛选"></div>
+            <div class="collection-content" id="collectionContent"></div>
         </main>
 
         <!-- 模拟考试成绩报告视图 -->

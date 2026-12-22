@@ -376,6 +376,115 @@ code {
     text-align: center;
 }
 
+.hero-stat-btn {
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.hero-stat-btn:hover {
+    background: rgba(255, 255, 255, 0.24);
+    transform: translateY(-2px);
+}
+
+/* 首页错题本 / 收藏夹双列快捷入口 */
+.collection-shortcuts {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin-bottom: 24px;
+}
+
+.shortcut-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 20px;
+    border-radius: var(--radius-md);
+    border: 1.5px solid var(--border);
+    background: var(--bg-surface);
+    box-shadow: var(--shadow-sm);
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.18s ease;
+}
+
+.shortcut-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.shortcut-card.wrong:hover {
+    border-color: var(--danger);
+}
+
+.shortcut-card.fav:hover {
+    border-color: #f59e0b;
+}
+
+.shortcut-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    font-size: 22px;
+    flex-shrink: 0;
+}
+
+.shortcut-card.wrong .shortcut-icon {
+    background: var(--danger-soft);
+}
+
+.shortcut-card.fav .shortcut-icon {
+    background: rgba(245, 158, 11, 0.14);
+    color: #f59e0b;
+}
+
+.fav-star-svg.is-solid {
+    width: 22px;
+    height: 22px;
+    fill: #f59e0b;
+    stroke: #f59e0b;
+}
+
+.shortcut-copy {
+    flex: 1;
+    min-width: 0;
+}
+
+.shortcut-copy strong {
+    display: block;
+    font-size: 16px;
+    line-height: 1.3;
+}
+
+.shortcut-copy span {
+    display: block;
+    font-size: 12.5px;
+    color: var(--text-subtle);
+}
+
+.shortcut-count {
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+.shortcut-card.wrong .shortcut-count {
+    background: var(--danger-soft);
+    color: var(--danger);
+}
+
+.shortcut-card.fav .shortcut-count {
+    background: rgba(245, 158, 11, 0.14);
+    color: light-dark(#b45309, #fbbf24);
+}
+
 .hero-stat strong {
     display: block;
     font-size: 24px;
@@ -598,6 +707,170 @@ code {
 .quiz-title {
     font-size: 20px;
     font-weight: 700;
+}
+
+.back-label-compact,
+.submit-label-compact,
+.compact-inline-meta {
+    display: none;
+}
+
+.btn-compact-toggle {
+    gap: 4px;
+    padding: 6px 10px;
+}
+
+/* 精简模式：顶部收拢为紧凑一行，题目直达首屏 */
+#quizView.is-compact {
+    padding-top: 10px;
+}
+
+#quizView.is-compact .stats-bar,
+#quizView.is-compact #practiceToolbar,
+#quizView.is-compact #quickTypeTabs,
+#quizView.is-compact #examInfoBar {
+    display: none !important;
+}
+
+#quizView.is-compact .quiz-topbar {
+    flex-wrap: nowrap;
+    gap: 8px;
+    margin-bottom: 10px;
+    padding: 6px 10px;
+    background: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+}
+
+#quizView.is-compact .quiz-topbar-left {
+    flex-wrap: nowrap;
+    min-width: 0;
+    flex: 1;
+    gap: 6px;
+}
+
+#quizView.is-compact .quiz-topbar-right {
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 6px;
+}
+
+#quizView.is-compact .back-label-full,
+#quizView.is-compact .submit-label-full,
+#quizView.is-compact .nav-label-text {
+    display: none;
+}
+
+#quizView.is-compact .back-label-compact,
+#quizView.is-compact .submit-label-compact {
+    display: inline;
+}
+
+#quizView.is-compact #backHomeBtn {
+    padding: 6px 9px;
+    font-size: 16px;
+}
+
+#quizView.is-compact .quiz-title {
+    font-size: 14.5px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+#quizView.is-compact .compact-inline-meta {
+    display: inline-block;
+    font-size: 12px;
+    color: var(--text-subtle);
+    white-space: nowrap;
+    flex-shrink: 0;
+    font-variant-numeric: tabular-nums;
+}
+
+#quizView.is-compact #openNavBtn {
+    padding: 6px 8px;
+}
+
+#quizView.is-compact #openNavBtn::before {
+    content: "📋";
+    font-size: 13px;
+}
+
+#quizView.is-compact .progress-wrap {
+    margin-bottom: 10px;
+    height: 5px;
+}
+
+/* 错题本 / 收藏夹分类型页面 */
+.collection-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+}
+
+.collection-filter-bar {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+}
+
+.collection-content {
+    display: grid;
+    gap: 20px;
+}
+
+.collection-group {
+    display: grid;
+    gap: 12px;
+}
+
+.collection-group-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 14px;
+    border-radius: 12px;
+    background: var(--bg-surface);
+    border: 1px solid var(--border);
+}
+
+.collection-group-header h2 {
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.collection-group-count {
+    font-size: 12px;
+    font-weight: 700;
+    padding: 2px 9px;
+    border-radius: 999px;
+    background: var(--primary-soft);
+    color: var(--primary);
+    font-variant-numeric: tabular-nums;
+}
+
+.collection-item-card {
+    background: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 16px 18px;
+    box-shadow: var(--shadow-sm);
+}
+
+.collection-item-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 10px;
 }
 
 .quick-type-tabs {
@@ -834,26 +1107,33 @@ code {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 10px;
-    margin-bottom: 18px;
+    flex-wrap: nowrap;
+    gap: 8px;
+    margin-bottom: 16px;
 }
 
 .question-meta-left {
     display: flex;
     align-items: center;
-    gap: 8px;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
+    gap: 6px;
+    min-width: 0;
+    flex: 1;
+    overflow: hidden;
 }
 
 .q-num-badge {
     border: none;
     background: var(--primary);
     color: #fff;
-    padding: 4px 12px;
+    padding: 4px 11px;
     border-radius: 999px;
-    font-size: 13px;
+    font-size: 12.5px;
     font-weight: 700;
     cursor: pointer;
+    white-space: nowrap;
+    flex-shrink: 0;
+    font-variant-numeric: tabular-nums;
     transition: background 0.15s ease;
 }
 
@@ -861,13 +1141,28 @@ code {
     background: var(--primary-strong);
 }
 
-.q-type-tag, .q-chapter-tag {
+.q-type-tag {
     font-size: 12px;
-    padding: 3px 10px;
+    padding: 3px 9px;
     border-radius: 999px;
     background: var(--bg-surface-2);
     border: 1px solid var(--border);
     color: var(--text-muted);
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.q-chapter-tag {
+    font-size: 12px;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--bg-surface-2);
+    border: 1px solid var(--border);
+    color: var(--text-muted);
+    white-space: nowrap;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 .btn-fav {
@@ -1537,12 +1832,39 @@ dialog::backdrop {
 .legend-dot.is-current { background: var(--bg-surface); border: 2px solid var(--warning); }
 
 .nav-grid {
-    padding: 18px 22px;
+    padding: 16px 22px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.nav-section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 6px 10px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    background: var(--bg-surface-2);
+    border: 1px solid var(--border);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.nav-section-range {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-subtle);
+    font-variant-numeric: tabular-nums;
+}
+
+.nav-section-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(46px, 1fr));
     gap: 9px;
-    overflow-y: auto;
-    overscroll-behavior: contain;
 }
 
 .nav-num-btn {
@@ -1714,39 +2036,90 @@ dialog.lightbox-dialog {
         padding: 10px 8px;
     }
 
-    .exam-preset-grid, .type-grid {
+    .exam-preset-grid, .type-grid, .collection-shortcuts {
         grid-template-columns: 1fr;
+    }
+
+    .shortcut-card {
+        padding: 13px 16px;
     }
 
     .stats-bar {
         grid-template-columns: repeat(4, 1fr);
         gap: 6px;
+        margin-bottom: 10px;
     }
 
     .stat-box {
-        padding: 8px 6px;
+        padding: 8px 4px;
+    }
+
+    .stat-label {
+        font-size: 11px;
     }
 
     .stat-value {
-        font-size: 18px;
+        font-size: 17px;
+    }
+
+    .toolbar {
+        padding: 10px 12px;
+        gap: 10px;
+        margin-bottom: 10px;
     }
 
     .question-card {
-        padding: 18px 16px;
+        padding: 15px 14px;
+    }
+
+    .question-meta {
+        gap: 5px;
+        margin-bottom: 12px;
+    }
+
+    .question-meta-left {
+        gap: 5px;
+    }
+
+    .q-num-badge {
+        padding: 3px 9px;
+        font-size: 11.5px;
+    }
+
+    .q-type-tag, .q-chapter-tag {
+        padding: 2px 7px;
+        font-size: 11px;
+    }
+
+    .btn-fav {
+        width: 32px;
+        height: 32px;
+    }
+
+    .fav-star-svg {
+        width: 17px;
+        height: 17px;
     }
 
     .question-stem {
-        font-size: 16.5px;
+        font-size: 16px;
+        line-height: 1.65;
+        margin-bottom: 14px;
+    }
+
+    .option-item {
+        padding: 11px 13px;
+        font-size: 15px;
     }
 
     .controls-bar {
-        padding: 12px;
+        padding: 10px 12px;
         gap: 8px;
     }
 
     .controls-bar .btn {
-        padding: 10px 12px;
-        font-size: 13.5px;
+        padding: 9px 11px;
+        font-size: 13px;
     }
 
     .controls-center {
@@ -1762,6 +2135,15 @@ dialog.lightbox-dialog {
     .quick-tab-btn {
         flex: 1;
         text-align: center;
+        padding: 5px 6px;
+    }
+
+    .quiz-topbar-right {
+        width: 100%;
+    }
+
+    #quizView.is-compact .quiz-topbar-right {
+        width: auto;
     }
 
     .theme-label {
@@ -1769,8 +2151,12 @@ dialog.lightbox-dialog {
     }
 
     .nav-grid {
-        grid-template-columns: repeat(auto-fill, minmax(42px, 1fr));
         padding: 14px 16px;
+    }
+
+    .nav-section-grid {
+        grid-template-columns: repeat(auto-fill, minmax(42px, 1fr));
+        gap: 8px;
     }
 
     .report-hero {

@@ -77,10 +77,12 @@ class GongpeidianApp {
         this.favorites = this.store.get('favorites', {}); // key: `${type}_${id}` -> true
         this.wrongs = this.store.get('wrongs', {});       // key: `${type}_${id}` -> true
         this.practiceStates = this.store.get('practice_states', {});
-        this.settings = this.store.get('settings', { autoNext: true });
+        this.settings = this.store.get('settings', { autoNext: true, compactMode: false });
 
         // 当前会话
-        this.view = 'home'; // 'home' | 'quiz' | 'report'
+        this.view = 'home'; // 'home' | 'quiz' | 'collection' | 'report'
+        this.collectionKind = 'wrong'; // 'wrong' | 'favorites'
+        this.collectionTypeFilter = 'all';
         this.sessionKind = 'practice'; // 'practice' | 'exam'
         this.currentType = 'choice';
         this.mode = 'sequential'; // 'sequential' | 'random' | 'wrong' | 'favorites' | 'review' | 'type_exam'
@@ -107,9 +109,32 @@ class GongpeidianApp {
 
     async init() {
         $('autoNextCheckbox').checked = !!this.settings.autoNext;
+        this.applyCompactMode(!!this.settings.compactMode);
         await this.loadAllBanks();
         this.renderHomeStats();
         this.showView('home');
+    }
+
+    applyCompactMode(on) {
+        this.settings.compactMode = !!on;
+        $('quizView').classList.toggle('is-compact', !!on);
+        const btn = $('compactToggleBtn');
+        if (btn) {
+            btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+            btn.querySelector('.compact-btn-icon').textContent = on ? '🔽' : '🔼';
+            btn.querySelector('.compact-btn-text').textContent = on ? '展开' : '精简';
+        }
+        this.updateCompactMeta();
+    }
+
+    updateCompactMeta() {
+        const el = $('compactInlineMeta');
+        if (!el) return;
+        if (this.sessionKind === 'exam') {
+            el.textContent = formatDuration(this.examElapsedSec);
+        } else {
+            el.textContent = '';
+        }
     }
 
     async loadAllBanks() {
@@ -204,6 +229,7 @@ class GongpeidianApp {
         this.view = name;
         $('homeView').hidden = name !== 'home';
         $('quizView').hidden = name !== 'quiz';
+        $('collectionView').hidden = name !== 'collection';
         $('examResultView').hidden = name !== 'report';
         if (name === 'home') {
             this.stopExamTimer();
@@ -226,9 +252,15 @@ class GongpeidianApp {
 
     renderHomeStats() {
         const totalAll = TYPE_KEYS.reduce((s, k) => s + this.bank[k].length, 0);
+        const wrongCount = Object.keys(this.wrongs).length;
+        const favCount = Object.keys(this.favorites).length;
         $('homeTotalAll').textContent = totalAll;
-        $('homeWrongCount').textContent = Object.keys(this.wrongs).length;
-        $('homeFavCount').textContent = Object.keys(this.favorites).length;
+        $('homeWrongCount').textContent = wrongCount;
+        $('homeFavCount').textContent = favCount;
+        $('shortcutWrongCount').textContent = `${wrongCount} 题`;
+        $('shortcutFavCount').textContent = `${favCount} 题`;
+        $('shortcutWrongDesc').textContent = wrongCount > 0 ? '点击按题型查看与巩固' : '暂无错题，继续保持';
+        $('shortcutFavDesc').textContent = favCount > 0 ? '点击按题型浏览收藏' : '做题时点右上角星标收藏';
 
         const map = {
             choice: ['countChoice', 'progChoice', 'progTextChoice', '已练'],
@@ -455,6 +487,7 @@ class GongpeidianApp {
             this.examElapsedSec++;
             if (this.sessionKind === 'exam' && this.view === 'quiz') {
                 $('statVal4').textContent = formatDuration(this.examElapsedSec);
+                this.updateCompactMeta();
             }
         }, 1000);
     }
@@ -654,13 +687,18 @@ class GongpeidianApp {
         const res = isExam ? null : (this.results[key] || null);
         const isSubmitted = !!res?.submitted;
 
-        // 顶部标签
-        $('questionNumberBtn').textContent = `第 ${this.currentIndex + 1} / ${this.order.length} 题`;
+        // 顶部标签（移动端保持简洁单行）
+        const isNarrow = window.innerWidth <= 768;
+        $('questionNumberBtn').textContent = isNarrow
+            ? `${this.currentIndex + 1}/${this.order.length}`
+            : `第 ${this.currentIndex + 1} / ${this.order.length} 题`;
+        const ptsLabel = Number.isInteger(item.points) ? item.points : item.points.toFixed(1);
         $('questionTypeTag').textContent = isExam
-            ? `${meta.icon} ${meta.name} (${Number.isInteger(item.points) ? item.points : item.points.toFixed(1)}分)`
-            : `${meta.icon} ${meta.name}`;
+            ? (isNarrow ? `${meta.icon} ${meta.short}` : `${meta.icon} ${meta.name} (${ptsLabel}分)`)
+            : (isNarrow ? `${meta.icon} ${meta.short}` : `${meta.icon} ${meta.name}`);
         $('questionChapterTag').textContent = q.chapter || (type === 'short_answer' ? '综合简答' : '综合计算');
         $('questionChapterTag').hidden = false;
+        this.updateCompactMeta();
 
         this.updateFavoriteButton(key);
         $('fillAnswerBox').hidden = true;
@@ -1008,7 +1046,7 @@ class GongpeidianApp {
         this.savePracticeState();
     }
 
-    /* ---------------- 答题卡弹窗 ---------------- */
+    /* ---------------- 答题卡弹窗（模拟考按题型分组提示） ---------------- */
     openNavigator() {
         const isExam = this.sessionKind === 'exam';
         const dlg = $('navigatorDialog');
@@ -1021,32 +1059,156 @@ class GongpeidianApp {
         document.querySelectorAll('.practice-only-legend').forEach((el) => { el.hidden = isExam; });
 
         let doneCount = 0;
-        const buttons = list.map((it, idx) => {
+        const makeBtn = (it, idx) => {
             const key = this.qKey(it.type, it.q);
             const classes = ['nav-num-btn'];
             if (idx === this.currentIndex && this.mode !== 'review') classes.push('is-current');
             if (this.favorites[key]) classes.push('is-fav');
 
+            let isDone = false;
             if (isExam) {
                 if (this.isItemAnsweredInDraft(it)) {
                     classes.push('is-selected');
-                    doneCount++;
+                    isDone = true;
                 }
             } else {
                 const r = this.results[key];
                 if (r?.submitted) {
                     classes.push(r.isCorrect ? 'is-correct' : 'is-incorrect');
-                    doneCount++;
+                    isDone = true;
                 } else if (this.isItemAnsweredInDraft(it)) {
                     classes.push('is-selected');
                 }
             }
-            return `<button type="button" class="${classes.join(' ')}" data-nav-idx="${idx}" title="第 ${idx + 1} 题">${idx + 1}</button>`;
+            if (isDone) doneCount++;
+            return { html: `<button type="button" class="${classes.join(' ')}" data-nav-idx="${idx}" title="第 ${idx + 1} 题">${idx + 1}</button>`, isDone };
+        };
+
+        // 按题型连续区间分组（模拟考或混合题单显示题型范围提示）
+        const groups = [];
+        list.forEach((it, idx) => {
+            const last = groups[groups.length - 1];
+            const rendered = makeBtn(it, idx);
+            if (!last || last.type !== it.type) {
+                groups.push({ type: it.type, start: idx + 1, end: idx + 1, done: rendered.isDone ? 1 : 0, btns: [rendered.html] });
+            } else {
+                last.end = idx + 1;
+                if (rendered.isDone) last.done++;
+                last.btns.push(rendered.html);
+            }
+        });
+
+        const gridHtml = groups.map((g) => {
+            const meta = TYPE_META[g.type];
+            const totalInGroup = g.btns.length;
+            const rangeText = g.start === g.end ? `第 ${g.start} 题` : `第 ${g.start}–${g.end} 题`;
+            const headerHtml = (isExam || groups.length > 1)
+                ? `<div class="nav-section-header"><span>${meta.icon} ${meta.name}</span><span class="nav-section-range">${rangeText} · 已答 ${g.done}/${totalInGroup}</span></div>`
+                : '';
+            return `<div class="nav-section">${headerHtml}<div class="nav-section-grid">${g.btns.join('')}</div></div>`;
         }).join('');
 
         $('navDialogSubtitle').textContent = `已完成 ${doneCount} / ${list.length} 题，点击序号快速跳转`;
-        $('navGrid').innerHTML = buttons;
+        $('navGrid').innerHTML = gridHtml;
         dlg.showModal();
+    }
+
+    /* ---------------- 错题本 / 收藏夹分类型视图 ---------------- */
+    openCollection(kind = 'wrong', typeFilter = 'all') {
+        this.collectionKind = kind;
+        this.collectionTypeFilter = typeFilter;
+        this.renderCollectionView();
+        this.showView('collection');
+    }
+
+    renderCollectionView() {
+        const isWrong = this.collectionKind === 'wrong';
+        const dict = isWrong ? this.wrongs : this.favorites;
+        $('collectionTitle').textContent = isWrong ? '📕 我的错题本' : '⭐ 我的收藏夹';
+        document.querySelectorAll('#collectionKindTabs .quick-tab-btn').forEach((btn) => {
+            btn.classList.toggle('active', btn.dataset.colKind === this.collectionKind);
+        });
+
+        const grouped = {};
+        let total = 0;
+        TYPE_KEYS.forEach((k) => {
+            const items = this.bank[k].filter((q) => dict[this.qKey(k, q)]);
+            grouped[k] = items;
+            total += items.length;
+        });
+
+        // 题型筛选胶囊
+        const pills = [
+            `<button type="button" class="mode-pill ${this.collectionTypeFilter === 'all' ? 'active' : ''}" data-col-type="all">全部 (${total})</button>`,
+            ...TYPE_KEYS.map((k) => `
+                <button type="button" class="mode-pill ${this.collectionTypeFilter === k ? 'active' : ''}" data-col-type="${k}">
+                    ${TYPE_META[k].icon} ${TYPE_META[k].name} (${grouped[k].length})
+                </button>
+            `),
+        ];
+        $('collectionTypePills').innerHTML = pills.join('');
+
+        const visibleTypes = this.collectionTypeFilter === 'all' ? TYPE_KEYS : [this.collectionTypeFilter];
+        const sections = visibleTypes
+            .filter((k) => grouped[k].length > 0)
+            .map((k) => {
+                const meta = TYPE_META[k];
+                const cards = grouped[k].map((q, idx) => {
+                    const key = this.qKey(k, q);
+                    let body = '';
+                    if (k === 'choice') {
+                        const ansLetter = String.fromCharCode(65 + q.correctAnswer);
+                        body = `
+                            <div class="review-card-stem">${q.question}</div>
+                            <ul class="review-opt-list">
+                                ${q.options.map((opt, i) => `
+                                    <li class="review-opt-item ${i === q.correctAnswer ? 'correct' : ''}">
+                                        <strong>${String.fromCharCode(65 + i)}.</strong> ${opt}
+                                    </li>
+                                `).join('')}
+                            </ul>
+                            <div class="report-ans-compare"><span>正确答案：<strong>${ansLetter}</strong></span></div>
+                        `;
+                    } else if (k === 'fill') {
+                        body = `<div class="review-card-stem">${q.displayAnswerText || q.question}</div>`;
+                    } else {
+                        body = `
+                            <div class="review-card-stem">${q.problem}</div>
+                            <div class="review-solution"><strong>参考答案：</strong><br>${q.solution}</div>
+                        `;
+                    }
+                    return `
+                        <article class="collection-item-card">
+                            <div class="collection-item-head">
+                                <div class="question-meta-left">
+                                    <span class="q-num-badge">${idx + 1}</span>
+                                    ${q.chapter ? `<span class="q-chapter-tag">${escapeHtml(q.chapter)}</span>` : ''}
+                                </div>
+                                <button type="button" class="btn btn-outline btn-sm" data-col-remove="${key}">
+                                    ${isWrong ? '✓ 移出错题本' : '取消收藏'}
+                                </button>
+                            </div>
+                            ${body}
+                        </article>
+                    `;
+                }).join('');
+
+                return `
+                    <section class="collection-group">
+                        <div class="collection-group-header">
+                            <h2>${meta.icon} ${meta.name} <span class="collection-group-count">${grouped[k].length} 题</span></h2>
+                            <button type="button" class="btn btn-primary btn-sm" data-col-practice="${k}:${isWrong ? 'wrong' : 'favorites'}">
+                                开始刷这类题 →
+                            </button>
+                        </div>
+                        ${cards}
+                    </section>
+                `;
+            });
+
+        $('collectionContent').innerHTML = sections.length
+            ? sections.join('')
+            : `<div class="empty-state">${isWrong ? '太棒了，当前没有待巩固错题 🎉' : '当前还没有收藏题目，刷题时点击右上角星标即可收藏 ⭐'}</div>`;
     }
 
     jumpToFirstUnanswered() {
@@ -1126,8 +1288,50 @@ class GongpeidianApp {
     bindEvents() {
         $('brandHomeBtn').addEventListener('click', () => this.showView('home'));
         $('backHomeBtn').addEventListener('click', () => this.showView('home'));
+        $('collectionBackHomeBtn').addEventListener('click', () => this.showView('home'));
         $('reportBackHomeBtn').addEventListener('click', () => this.showView('home'));
         $('themeToggleBtn').addEventListener('click', () => this.toggleTheme());
+
+        // 精简 / 展开顶部工具栏
+        $('compactToggleBtn').addEventListener('click', () => {
+            this.applyCompactMode(!this.settings.compactMode);
+            this.store.set('settings', this.settings);
+        });
+
+        // 首页错题本 / 收藏夹入口
+        document.querySelectorAll('[data-open-collection]').forEach((btn) => {
+            btn.addEventListener('click', () => this.openCollection(btn.dataset.openCollection));
+        });
+
+        // 错题本 / 收藏夹视图交互
+        $('collectionKindTabs').addEventListener('click', (e) => {
+            const btn = e.target.closest('[data-col-kind]');
+            if (btn) this.openCollection(btn.dataset.colKind, 'all');
+        });
+        $('collectionTypePills').addEventListener('click', (e) => {
+            const btn = e.target.closest('[data-col-type]');
+            if (btn) {
+                this.collectionTypeFilter = btn.dataset.colType;
+                this.renderCollectionView();
+            }
+        });
+        $('collectionContent').addEventListener('click', (e) => {
+            const rmBtn = e.target.closest('[data-col-remove]');
+            if (rmBtn) {
+                const key = rmBtn.dataset.colRemove;
+                if (this.collectionKind === 'wrong') delete this.wrongs[key];
+                else delete this.favorites[key];
+                this.saveCollections();
+                this.renderCollectionView();
+                this.toast(this.collectionKind === 'wrong' ? '已移出错题本' : '已取消收藏');
+                return;
+            }
+            const goBtn = e.target.closest('[data-col-practice]');
+            if (goBtn) {
+                const [type, mode] = goBtn.dataset.colPractice.split(':');
+                this.startPractice(type, mode);
+            }
+        });
 
         // 首页题型入口
         document.querySelectorAll('[data-start-type]').forEach((btn) => {
@@ -1328,6 +1532,23 @@ class GongpeidianApp {
             if (img && img.src) this.openLightbox(img.src);
         });
         $('closeLightboxBtn').addEventListener('click', () => $('lightboxDialog').close());
+
+        window.addEventListener('resize', () => {
+            if (this.view === 'quiz' && this.order.length && this.mode !== 'review') {
+                const item = this.order[this.currentIndex];
+                if (!item) return;
+                const isNarrow = window.innerWidth <= 768;
+                const meta = TYPE_META[item.type];
+                const isExam = this.sessionKind === 'exam';
+                const ptsLabel = Number.isInteger(item.points) ? item.points : item.points.toFixed(1);
+                $('questionNumberBtn').textContent = isNarrow
+                    ? `${this.currentIndex + 1}/${this.order.length}`
+                    : `第 ${this.currentIndex + 1} / ${this.order.length} 题`;
+                $('questionTypeTag').textContent = isExam
+                    ? (isNarrow ? `${meta.icon} ${meta.short}` : `${meta.icon} ${meta.name} (${ptsLabel}分)`)
+                    : (isNarrow ? `${meta.icon} ${meta.short}` : `${meta.icon} ${meta.name}`);
+            }
+        });
 
         // 键盘快捷键（输入框聚焦时跳过）
         document.addEventListener('keydown', (e) => {
