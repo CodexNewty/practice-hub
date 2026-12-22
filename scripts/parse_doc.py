@@ -514,6 +514,14 @@ def parse_doc_html(html_path: Path):
     ]:
         (DATA_DIR / fname).write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
 
+    # 如有解析警告，导出为可见清单便于人工复核
+    warn_file = DATA_DIR / "parse_warnings.json"
+    if warnings:
+        warn_file.write_text(json.dumps(warnings, ensure_ascii=False, indent=2), encoding="utf-8")
+        print(f"已导出待复核警告清单: {warn_file}")
+    elif warn_file.exists():
+        warn_file.unlink()
+
     # 统计报告
     print("=== 解析完成 ===")
     print(f"选择题: {len(choice_all)} 道")

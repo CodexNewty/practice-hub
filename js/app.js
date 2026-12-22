@@ -741,7 +741,7 @@ class GongpeidianApp {
         if (preset === 'standard') {
             items = [
                 ...pick('choice', 15, 30),
-                ...pick('fill', 10, 10),
+                ...pick('fill', 10, 20),
                 ...pick('short_answer', 5, 25),
                 ...pick('calculation', 3, 25),
             ];
@@ -823,10 +823,24 @@ class GongpeidianApp {
 
     evaluateFillAnswers(q, userArr) {
         const expected = q.answers || [];
+        const negateRe = /[不非无未没禁否]/;
         const details = expected.map((ans, idx) => {
             const u = normalizeAnswer(userArr?.[idx] ?? '');
             const e = normalizeAnswer(ans);
-            const ok = u !== '' && (u === e || (e.length >= 2 && (u.includes(e) && u.length <= e.length + 2)));
+            let ok = false;
+            if (u !== '') {
+                if (u === e) {
+                    ok = true;
+                } else if (!/\d/.test(e) && e.length >= 2) {
+                    // 纯文字答案才允许轻微后缀容错；拒绝含数字的模糊子串（如 110 vs 10 / 15% vs 5%）和否定前缀（如 不直接接地 vs 直接接地）
+                    const pos = u.indexOf(e);
+                    if (pos !== -1) {
+                        const prefix = u.slice(0, pos);
+                        const suffix = u.slice(pos + e.length);
+                        ok = (prefix.length + suffix.length <= 2) && !negateRe.test(prefix) && !negateRe.test(suffix);
+                    }
+                }
+            }
             return { user: String(userArr?.[idx] ?? '').trim(), expected: ans, ok };
         });
         const allOk = details.length > 0 && details.every((d) => d.ok);
