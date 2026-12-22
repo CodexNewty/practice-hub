@@ -506,26 +506,50 @@ class GongpeidianApp {
         });
     }
 
-    /* ---------------- 练习模式 ---------------- */
+    /* ---------------- 练习模式（顺序/错题本/收藏夹各自独立进度） ---------------- */
+    getStateBucketKey(type = this.currentType, mode = this.mode) {
+        if (mode === 'wrong') return `${type}__wrong`;
+        if (mode === 'favorites') return `${type}__favorites`;
+        return type;
+    }
+
+    clearWrongDrillItem(key) {
+        const type = key.split('_')[0] === 'short' ? 'short_answer' : key.split('_')[0];
+        const bucket = this.practiceStates[`${type}__wrong`];
+        if (bucket) {
+            if (bucket.drafts) delete bucket.drafts[key];
+            if (bucket.results) delete bucket.results[key];
+        }
+        // 若当前就在错题本且刚好重置了非当前正在查看的项，不干扰当前视图
+    }
+
+    loadStateBucket(type, mode) {
+        const bucketKey = this.getStateBucketKey(type, mode);
+        const saved = this.practiceStates[bucketKey] || {};
+        this.chapter = saved.chapter || 'all';
+        this.drafts = { ...(saved.drafts || {}) };
+        this.results = { ...(saved.results || {}) };
+        return saved;
+    }
+
     startPractice(type, preferredMode = null) {
         this.cancelAutoNext();
         this.stopExamTimer();
         this.sessionKind = 'practice';
         this.currentType = type;
 
-        const saved = this.practiceStates[type] || {};
-        this.mode = preferredMode || (saved.mode && saved.mode !== 'type_exam' ? saved.mode : 'sequential');
+        const baseSaved = this.practiceStates[type] || {};
+        this.mode = preferredMode || (baseSaved.mode && baseSaved.mode !== 'type_exam' ? baseSaved.mode : 'sequential');
         if (this.mode === 'review') this.mode = 'sequential';
-        this.chapter = saved.chapter || 'all';
-        this.drafts = { ...(saved.drafts || {}) };
-        this.results = { ...(saved.results || {}) };
 
+        const saved = this.loadStateBucket(type, this.mode);
         this.setupChapterOptions();
         this.renderQuickTypeTabs();
         this.buildPracticeOrder(saved.currentIndex || 0);
         this.updateModePills();
 
-        $('quizTitle').textContent = `${TYPE_META[type].icon} ${TYPE_META[type].name}练习`;
+        const modeTitle = this.mode === 'wrong' ? '错题练习' : this.mode === 'favorites' ? '收藏练习' : '练习';
+        $('quizTitle').textContent = `${TYPE_META[type].icon} ${TYPE_META[type].name}${modeTitle}`;
         $('practiceToolbar').hidden = false;
         $('examInfoBar').hidden = true;
         $('topExamSubmitBtn').hidden = true;
@@ -606,7 +630,8 @@ class GongpeidianApp {
 
     savePracticeState() {
         if (this.sessionKind !== 'practice') return;
-        this.practiceStates[this.currentType] = {
+        const bucketKey = this.getStateBucketKey(this.currentType, this.mode);
+        this.practiceStates[bucketKey] = {
             mode: this.mode === 'review' ? 'sequential' : this.mode,
             chapter: this.chapter,
             currentIndex: this.currentIndex,
@@ -629,8 +654,17 @@ class GongpeidianApp {
             this.startExam('type', this.currentType);
             return;
         }
+        // 切换模式前先保存当前桶进度
+        if (this.sessionKind === 'practice' && this.mode !== 'review') {
+            this.savePracticeState();
+        }
         this.mode = newMode;
+        const saved = this.loadStateBucket(this.currentType, newMode);
+        this.setupChapterOptions();
         this.updateModePills();
+        const modeTitle = newMode === 'wrong' ? '错题练习' : newMode === 'favorites' ? '收藏练习' : '练习';
+        $('quizTitle').textContent = `${TYPE_META[this.currentType].icon} ${TYPE_META[this.currentType].name}${modeTitle}`;
+
         if (newMode === 'review') {
             $('singleModeSection').hidden = true;
             $('reviewModeSection').hidden = false;
@@ -638,7 +672,7 @@ class GongpeidianApp {
         } else {
             $('reviewModeSection').hidden = true;
             $('singleModeSection').hidden = false;
-            this.buildPracticeOrder(0);
+            this.buildPracticeOrder(saved.currentIndex || 0);
             this.renderQuestion();
             this.savePracticeState();
         }
@@ -1052,8 +1086,12 @@ class GongpeidianApp {
             }
             const isCorrect = selected === q.correctAnswer;
             this.results[key] = { submitted: true, isCorrect };
-            if (isCorrect) delete this.wrongs[key];
-            else this.wrongs[key] = true;
+            if (isCorrect) {
+                delete this.wrongs[key];
+            } else {
+                this.wrongs[key] = true;
+                if (this.mode !== 'wrong') this.clearWrongDrillItem(key);
+            }
             this.saveCollections();
             this.savePracticeState();
             this.renderQuestion();
@@ -1071,8 +1109,12 @@ class GongpeidianApp {
             }
             const { allOk, details } = this.evaluateFillAnswers(q, arr);
             this.results[key] = { submitted: true, isCorrect: allOk, details };
-            if (allOk) delete this.wrongs[key];
-            else this.wrongs[key] = true;
+            if (allOk) {
+                delete this.wrongs[key];
+            } else {
+                this.wrongs[key] = true;
+                if (this.mode !== 'wrong') this.clearWrongDrillItem(key);
+            }
             this.saveCollections();
             this.savePracticeState();
             this.renderQuestion();
@@ -1090,8 +1132,12 @@ class GongpeidianApp {
         if (!item) return;
         const key = this.qKey(item.type, item.q);
         this.results[key] = { submitted: true, isCorrect: known };
-        if (known) delete this.wrongs[key];
-        else this.wrongs[key] = true;
+        if (known) {
+            delete this.wrongs[key];
+        } else {
+            this.wrongs[key] = true;
+            if (this.mode !== 'wrong') this.clearWrongDrillItem(key);
+        }
         this.saveCollections();
         this.savePracticeState();
         this.updateStatsBar();
@@ -1693,9 +1739,14 @@ class GongpeidianApp {
             this.toast(e.target.checked ? '已开启答对自动跳转' : '已关闭自动跳转，请点击“下一题”切换');
         });
 
-        // 重置进度
+        // 重置进度（仅重置当前所在模式桶：普通练习 / 错题本 / 收藏夹互不影响）
         $('resetQuizBtn').addEventListener('click', async () => {
-            const ok = await this.confirm('重置练习进度', `确定要清空「${TYPE_META[this.currentType].name}」的作答记录吗？（不会删除收藏和错题本）`, '确认重置');
+            const label = this.mode === 'wrong'
+                ? `${TYPE_META[this.currentType].name}错题本`
+                : this.mode === 'favorites'
+                    ? `${TYPE_META[this.currentType].name}收藏夹`
+                    : TYPE_META[this.currentType].name;
+            const ok = await this.confirm('重置练习进度', `确定要清空「${label}」的当前刷题记录吗？（不会删除收藏和错题本列表）`, '确认重置');
             if (!ok) return;
             this.drafts = {};
             this.results = {};
@@ -1703,7 +1754,7 @@ class GongpeidianApp {
             this.savePracticeState();
             this.renderQuestion();
             this.updateStatsBar();
-            this.toast('已重置本题型练习进度');
+            this.toast(`已重置「${label}」刷题进度`);
         });
 
         // 答题卡入口
@@ -1800,6 +1851,7 @@ class GongpeidianApp {
             this.lastExamSnapshot.records.forEach((r) => {
                 if (r.status === 'incorrect' || r.selfGraded === 'zero') {
                     this.wrongs[r.key] = true;
+                    this.clearWrongDrillItem(r.key);
                     added++;
                 }
             });

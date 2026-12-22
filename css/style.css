@@ -1107,12 +1107,15 @@ dialog.auth-dialog {
 
 .collection-content {
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: 20px;
 }
 
 .collection-group {
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: 12px;
+    min-width: 0;
 }
 
 .collection-group-header {
@@ -1548,12 +1551,14 @@ img.inline-formula {
     border-radius: 4px;
 }
 
-/* KaTeX 矢量公式排版（自动适配深浅色主题、高清可复制、左对齐） */
+/* KaTeX 矢量公式排版（自动适配深浅色主题、高清可复制、左对齐且不撑破屏幕） */
 .katex-display {
-    margin: 0.65em 0 !important;
+    margin: 0.6em 0 !important;
     text-align: left !important;
+    max-width: 100%;
     overflow-x: auto;
     overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
     padding: 4px 0;
 }
 
@@ -1563,7 +1568,7 @@ img.inline-formula {
 }
 
 .katex {
-    font-size: 1.06em;
+    font-size: 1.05em;
     color: var(--text-main);
 }
 
@@ -1848,6 +1853,7 @@ img.circuit-diagram:hover {
 
 .review-list {
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: 14px;
 }
 
@@ -1857,6 +1863,9 @@ img.circuit-diagram:hover {
     border-radius: var(--radius-md);
     padding: 20px 22px;
     box-shadow: var(--shadow-sm);
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: break-word;
 }
 
 .review-card-head {
@@ -2016,6 +2025,7 @@ img.circuit-diagram:hover {
 
 .report-list {
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: 14px;
 }
 
@@ -2025,6 +2035,8 @@ img.circuit-diagram:hover {
     border-radius: var(--radius-md);
     padding: 18px 22px;
     border-left: 5px solid var(--border-strong);
+    min-width: 0;
+    max-width: 100%;
 }
 
 .report-item.is-correct { border-left-color: var(--success); }
@@ -2429,9 +2441,29 @@ dialog.lightbox-dialog {
     }
 
     .question-stem {
-        font-size: 16px;
+        font-size: 15.5px;
         line-height: 1.65;
         margin-bottom: 14px;
+    }
+
+    .review-card {
+        padding: 15px 14px;
+    }
+
+    .review-card-stem {
+        font-size: 15px;
+        line-height: 1.65;
+    }
+
+    .review-solution {
+        padding: 11px 12px;
+        font-size: 14px;
+        min-width: 0;
+        overflow-x: hidden;
+    }
+
+    .katex {
+        font-size: 0.94em;
     }
 
     .option-item {
