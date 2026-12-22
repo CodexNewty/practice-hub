@@ -54,6 +54,23 @@ function formatDuration(sec) {
     return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
 }
 
+function resolveResponsiveMath(html) {
+    if (typeof html !== 'string' || !html.includes('@@')) return html;
+    const isNarrow = window.innerWidth <= 768;
+    if (isNarrow) {
+        return html
+            .replace(/@@\\approx/g, '\\\\ &\\approx')
+            .replace(/@@=/g, '\\\\ &=')
+            .replace(/@@\+/g, '\\\\ &\\quad +')
+            .replace(/@@-/g, '\\\\ &\\quad -');
+    }
+    return html
+        .replace(/@@\\approx/g, '\\approx')
+        .replace(/@@=/g, '=')
+        .replace(/@@\+/g, '+')
+        .replace(/@@-/g, '-');
+}
+
 class StorageStore {
     get(key, fallback) {
         try {
@@ -907,7 +924,7 @@ class GongpeidianApp {
                 bodyHtml = `
                     <div class="review-card-stem">${r.q.problem}</div>
                     ${r.draft ? `<div class="review-solution"><strong>你的草稿：</strong><br>${escapeHtml(r.draft).replace(/\n/g, '<br>')}</div>` : ''}
-                    <div class="review-solution"><strong>参考答案：</strong><br>${r.q.solution}</div>
+                    <div class="review-solution"><strong>参考答案：</strong><br>${resolveResponsiveMath(r.q.solution)}</div>
                     <div class="subjective-actions" style="margin-top: 12px;">
                         <span style="font-size:13px;color:var(--text-subtle);">对照答案自我评估：</span>
                         <div class="self-grade-group">
@@ -1009,7 +1026,7 @@ class GongpeidianApp {
             // 简答题 / 计算题
             $('questionStem').innerHTML = q.problem;
             $('subjectiveWrap').hidden = false;
-            $('solutionContent').innerHTML = q.solution || '暂无参考答案';
+            $('solutionContent').innerHTML = resolveResponsiveMath(q.solution) || '暂无参考答案';
             if (isExam) {
                 $('toggleSolutionBtn').hidden = true;
                 $('selfGradeGroup').hidden = true;
@@ -1454,7 +1471,7 @@ class GongpeidianApp {
                     } else {
                         body = `
                             <div class="review-card-stem">${q.problem}</div>
-                            <div class="review-solution"><strong>参考答案：</strong><br>${q.solution}</div>
+                            <div class="review-solution"><strong>参考答案：</strong><br>${resolveResponsiveMath(q.solution)}</div>
                         `;
                     }
                     return `
@@ -1547,7 +1564,7 @@ class GongpeidianApp {
             } else {
                 body = `
                     <div class="review-card-stem">${q.problem}</div>
-                    <div class="review-solution"><strong>参考答案：</strong><br>${q.solution}</div>
+                    <div class="review-solution"><strong>参考答案：</strong><br>${resolveResponsiveMath(q.solution)}</div>
                 `;
             }
             return `
@@ -1905,11 +1922,27 @@ class GongpeidianApp {
         });
         $('closeLightboxBtn').addEventListener('click', () => $('lightboxDialog').close());
 
+        this._lastNarrow = window.innerWidth <= 768;
         window.addEventListener('resize', () => {
+            const isNarrow = window.innerWidth <= 768;
+            const crossed = isNarrow !== this._lastNarrow;
+            this._lastNarrow = isNarrow;
+
+            if (crossed) {
+                if (this.view === 'quiz') {
+                    if (this.mode === 'review') this.renderReviewMode();
+                    else if (this.order.length) this.renderQuestion();
+                } else if (this.view === 'collection') {
+                    this.renderCollectionView();
+                } else if (this.view === 'report') {
+                    this.renderExamReport();
+                }
+                return;
+            }
+
             if (this.view === 'quiz' && this.order.length && this.mode !== 'review') {
                 const item = this.order[this.currentIndex];
                 if (!item) return;
-                const isNarrow = window.innerWidth <= 768;
                 const meta = TYPE_META[item.type];
                 const isExam = this.sessionKind === 'exam';
                 const ptsLabel = typeof item.points === 'number'

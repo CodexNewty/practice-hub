@@ -1553,7 +1553,7 @@ img.inline-formula {
 
 /* KaTeX 矢量公式排版（自动适配深浅色主题、高清可复制、左对齐且不撑破屏幕） */
 .katex-display {
-    margin: 0.6em 0 !important;
+    margin: 0.7em 0 !important;
     text-align: left !important;
     max-width: 100%;
     overflow-x: auto;
@@ -1568,7 +1568,7 @@ img.inline-formula {
 }
 
 .katex {
-    font-size: 1.05em;
+    font-size: 1.18em;
     color: var(--text-main);
 }
 
@@ -2463,7 +2463,7 @@ dialog.lightbox-dialog {
     }
 
     .katex {
-        font-size: 0.94em;
+        font-size: 1.06em;
     }
 
     .option-item {
